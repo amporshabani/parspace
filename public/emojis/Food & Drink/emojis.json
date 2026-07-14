@@ -1,0 +1,912 @@
+[
+    {
+        "id": "emoji_ljrn06ucf",
+        "name": "grapes_1f347",
+        "category": "Food & Drink",
+        "unicode": "1f347",
+        "url": "./emojis/Food & Drink/grapes_1f347.webp"
+    },
+    {
+        "id": "emoji_nnoq3euih",
+        "name": "melon_1f348",
+        "category": "Food & Drink",
+        "unicode": "1f348",
+        "url": "./emojis/Food & Drink/melon_1f348.webp"
+    },
+    {
+        "id": "emoji_gwuk88tjw",
+        "name": "watermelon_1f349",
+        "category": "Food & Drink",
+        "unicode": "1f349",
+        "url": "./emojis/Food & Drink/watermelon_1f349.webp"
+    },
+    {
+        "id": "emoji_slobiz8fw",
+        "name": "tangerine_1f34a",
+        "category": "Food & Drink",
+        "unicode": "1f34a",
+        "url": "./emojis/Food & Drink/tangerine_1f34a.webp"
+    },
+    {
+        "id": "emoji_3gmtwyib5",
+        "name": "lemon_1f34b",
+        "category": "Food & Drink",
+        "unicode": "1f34b",
+        "url": "./emojis/Food & Drink/lemon_1f34b.webp"
+    },
+    {
+        "id": "emoji_nrrcs8rwn",
+        "name": "lime_1f34b-200d-1f7e9",
+        "category": "Food & Drink",
+        "unicode": "1f34b-200d-1f7e9",
+        "url": "./emojis/Food & Drink/lime_1f34b-200d-1f7e9.webp"
+    },
+    {
+        "id": "emoji_ry6eg9owt",
+        "name": "banana_1f34c",
+        "category": "Food & Drink",
+        "unicode": "1f34c",
+        "url": "./emojis/Food & Drink/banana_1f34c.webp"
+    },
+    {
+        "id": "emoji_dj1y5iqdc",
+        "name": "pineapple_1f34d",
+        "category": "Food & Drink",
+        "unicode": "1f34d",
+        "url": "./emojis/Food & Drink/pineapple_1f34d.webp"
+    },
+    {
+        "id": "emoji_t2l5wpppt",
+        "name": "mango_1f96d",
+        "category": "Food & Drink",
+        "unicode": "1f96d",
+        "url": "./emojis/Food & Drink/mango_1f96d.webp"
+    },
+    {
+        "id": "emoji_9jbl88m74",
+        "name": "red-apple_1f34e",
+        "category": "Food & Drink",
+        "unicode": "1f34e",
+        "url": "./emojis/Food & Drink/red-apple_1f34e.webp"
+    },
+    {
+        "id": "emoji_5a5ypaj1d",
+        "name": "green-apple_1f34f",
+        "category": "Food & Drink",
+        "unicode": "1f34f",
+        "url": "./emojis/Food & Drink/green-apple_1f34f.webp"
+    },
+    {
+        "id": "emoji_v8ydq0seo",
+        "name": "pear_1f350",
+        "category": "Food & Drink",
+        "unicode": "1f350",
+        "url": "./emojis/Food & Drink/pear_1f350.webp"
+    },
+    {
+        "id": "emoji_dlwdf5nrn",
+        "name": "peach_1f351",
+        "category": "Food & Drink",
+        "unicode": "1f351",
+        "url": "./emojis/Food & Drink/peach_1f351.webp"
+    },
+    {
+        "id": "emoji_2on9emj0k",
+        "name": "cherries_1f352",
+        "category": "Food & Drink",
+        "unicode": "1f352",
+        "url": "./emojis/Food & Drink/cherries_1f352.webp"
+    },
+    {
+        "id": "emoji_z8vrgvf72",
+        "name": "strawberry_1f353",
+        "category": "Food & Drink",
+        "unicode": "1f353",
+        "url": "./emojis/Food & Drink/strawberry_1f353.webp"
+    },
+    {
+        "id": "emoji_gmdgl1twn",
+        "name": "blueberries_1fad0",
+        "category": "Food & Drink",
+        "unicode": "1fad0",
+        "url": "./emojis/Food & Drink/blueberries_1fad0.webp"
+    },
+    {
+        "id": "emoji_en5rcd1ya",
+        "name": "kiwi-fruit_1f95d",
+        "category": "Food & Drink",
+        "unicode": "1f95d",
+        "url": "./emojis/Food & Drink/kiwi-fruit_1f95d.webp"
+    },
+    {
+        "id": "emoji_osactgntn",
+        "name": "tomato_1f345",
+        "category": "Food & Drink",
+        "unicode": "1f345",
+        "url": "./emojis/Food & Drink/tomato_1f345.webp"
+    },
+    {
+        "id": "emoji_yi3w25q3n",
+        "name": "olive_1fad2",
+        "category": "Food & Drink",
+        "unicode": "1fad2",
+        "url": "./emojis/Food & Drink/olive_1fad2.webp"
+    },
+    {
+        "id": "emoji_mnyxwls3f",
+        "name": "coconut_1f965",
+        "category": "Food & Drink",
+        "unicode": "1f965",
+        "url": "./emojis/Food & Drink/coconut_1f965.webp"
+    },
+    {
+        "id": "emoji_9lnnvb6xo",
+        "name": "avocado_1f951",
+        "category": "Food & Drink",
+        "unicode": "1f951",
+        "url": "./emojis/Food & Drink/avocado_1f951.webp"
+    },
+    {
+        "id": "emoji_iuzwsct2w",
+        "name": "eggplant_1f346",
+        "category": "Food & Drink",
+        "unicode": "1f346",
+        "url": "./emojis/Food & Drink/eggplant_1f346.webp"
+    },
+    {
+        "id": "emoji_xa85bgb26",
+        "name": "potato_1f954",
+        "category": "Food & Drink",
+        "unicode": "1f954",
+        "url": "./emojis/Food & Drink/potato_1f954.webp"
+    },
+    {
+        "id": "emoji_4mffbxicc",
+        "name": "carrot_1f955",
+        "category": "Food & Drink",
+        "unicode": "1f955",
+        "url": "./emojis/Food & Drink/carrot_1f955.webp"
+    },
+    {
+        "id": "emoji_xz6s7u321",
+        "name": "ear-of-corn_1f33d",
+        "category": "Food & Drink",
+        "unicode": "1f33d",
+        "url": "./emojis/Food & Drink/ear-of-corn_1f33d.webp"
+    },
+    {
+        "id": "emoji_ap75dmq3e",
+        "name": "hot-pepper_1f336-fe0f",
+        "category": "Food & Drink",
+        "unicode": "1f336-fe0f",
+        "url": "./emojis/Food & Drink/hot-pepper_1f336-fe0f.webp"
+    },
+    {
+        "id": "emoji_mi7t51mle",
+        "name": "bell-pepper_1fad1",
+        "category": "Food & Drink",
+        "unicode": "1fad1",
+        "url": "./emojis/Food & Drink/bell-pepper_1fad1.webp"
+    },
+    {
+        "id": "emoji_h30qb4wfk",
+        "name": "cucumber_1f952",
+        "category": "Food & Drink",
+        "unicode": "1f952",
+        "url": "./emojis/Food & Drink/cucumber_1f952.webp"
+    },
+    {
+        "id": "emoji_ve201evx5",
+        "name": "leafy-green_1f96c",
+        "category": "Food & Drink",
+        "unicode": "1f96c",
+        "url": "./emojis/Food & Drink/leafy-green_1f96c.webp"
+    },
+    {
+        "id": "emoji_qt1q22bdu",
+        "name": "broccoli_1f966",
+        "category": "Food & Drink",
+        "unicode": "1f966",
+        "url": "./emojis/Food & Drink/broccoli_1f966.webp"
+    },
+    {
+        "id": "emoji_51fn9cv79",
+        "name": "garlic_1f9c4",
+        "category": "Food & Drink",
+        "unicode": "1f9c4",
+        "url": "./emojis/Food & Drink/garlic_1f9c4.webp"
+    },
+    {
+        "id": "emoji_4rbpktmds",
+        "name": "onion_1f9c5",
+        "category": "Food & Drink",
+        "unicode": "1f9c5",
+        "url": "./emojis/Food & Drink/onion_1f9c5.webp"
+    },
+    {
+        "id": "emoji_qg45vsc7m",
+        "name": "peanuts_1f95c",
+        "category": "Food & Drink",
+        "unicode": "1f95c",
+        "url": "./emojis/Food & Drink/peanuts_1f95c.webp"
+    },
+    {
+        "id": "emoji_9e69oy4kg",
+        "name": "beans_1fad8",
+        "category": "Food & Drink",
+        "unicode": "1fad8",
+        "url": "./emojis/Food & Drink/beans_1fad8.webp"
+    },
+    {
+        "id": "emoji_yzc3t8u5w",
+        "name": "chestnut_1f330",
+        "category": "Food & Drink",
+        "unicode": "1f330",
+        "url": "./emojis/Food & Drink/chestnut_1f330.webp"
+    },
+    {
+        "id": "emoji_5uiofpyis",
+        "name": "ginger_1fada",
+        "category": "Food & Drink",
+        "unicode": "1fada",
+        "url": "./emojis/Food & Drink/ginger_1fada.webp"
+    },
+    {
+        "id": "emoji_jlxkcnydx",
+        "name": "pea-pod_1fadb",
+        "category": "Food & Drink",
+        "unicode": "1fadb",
+        "url": "./emojis/Food & Drink/pea-pod_1fadb.webp"
+    },
+    {
+        "id": "emoji_qw8gbi1qk",
+        "name": "brown-mushroom_1f344-200d-1f7eb",
+        "category": "Food & Drink",
+        "unicode": "1f344-200d-1f7eb",
+        "url": "./emojis/Food & Drink/brown-mushroom_1f344-200d-1f7eb.webp"
+    },
+    {
+        "id": "emoji_72m9dyrwd",
+        "name": "bread_1f35e",
+        "category": "Food & Drink",
+        "unicode": "1f35e",
+        "url": "./emojis/Food & Drink/bread_1f35e.webp"
+    },
+    {
+        "id": "emoji_gg0q61r9p",
+        "name": "croissant_1f950",
+        "category": "Food & Drink",
+        "unicode": "1f950",
+        "url": "./emojis/Food & Drink/croissant_1f950.webp"
+    },
+    {
+        "id": "emoji_gdfzuhzwh",
+        "name": "baguette-bread_1f956",
+        "category": "Food & Drink",
+        "unicode": "1f956",
+        "url": "./emojis/Food & Drink/baguette-bread_1f956.webp"
+    },
+    {
+        "id": "emoji_uw22aoy9h",
+        "name": "flatbread_1fad3",
+        "category": "Food & Drink",
+        "unicode": "1fad3",
+        "url": "./emojis/Food & Drink/flatbread_1fad3.webp"
+    },
+    {
+        "id": "emoji_ey5pe91dw",
+        "name": "pretzel_1f968",
+        "category": "Food & Drink",
+        "unicode": "1f968",
+        "url": "./emojis/Food & Drink/pretzel_1f968.webp"
+    },
+    {
+        "id": "emoji_3o840fd8z",
+        "name": "bagel_1f96f",
+        "category": "Food & Drink",
+        "unicode": "1f96f",
+        "url": "./emojis/Food & Drink/bagel_1f96f.webp"
+    },
+    {
+        "id": "emoji_sc1erjavo",
+        "name": "pancakes_1f95e",
+        "category": "Food & Drink",
+        "unicode": "1f95e",
+        "url": "./emojis/Food & Drink/pancakes_1f95e.webp"
+    },
+    {
+        "id": "emoji_3gsp6fqv4",
+        "name": "waffle_1f9c7",
+        "category": "Food & Drink",
+        "unicode": "1f9c7",
+        "url": "./emojis/Food & Drink/waffle_1f9c7.webp"
+    },
+    {
+        "id": "emoji_gox6pr1u0",
+        "name": "cheese-wedge_1f9c0",
+        "category": "Food & Drink",
+        "unicode": "1f9c0",
+        "url": "./emojis/Food & Drink/cheese-wedge_1f9c0.webp"
+    },
+    {
+        "id": "emoji_9y7tujqlf",
+        "name": "meat-on-bone_1f356",
+        "category": "Food & Drink",
+        "unicode": "1f356",
+        "url": "./emojis/Food & Drink/meat-on-bone_1f356.webp"
+    },
+    {
+        "id": "emoji_wr95493cp",
+        "name": "poultry-leg_1f357",
+        "category": "Food & Drink",
+        "unicode": "1f357",
+        "url": "./emojis/Food & Drink/poultry-leg_1f357.webp"
+    },
+    {
+        "id": "emoji_fe8lhyxg7",
+        "name": "cut-of-meat_1f969",
+        "category": "Food & Drink",
+        "unicode": "1f969",
+        "url": "./emojis/Food & Drink/cut-of-meat_1f969.webp"
+    },
+    {
+        "id": "emoji_7zh05k10d",
+        "name": "bacon_1f953",
+        "category": "Food & Drink",
+        "unicode": "1f953",
+        "url": "./emojis/Food & Drink/bacon_1f953.webp"
+    },
+    {
+        "id": "emoji_qggi0n6iq",
+        "name": "hamburger_1f354",
+        "category": "Food & Drink",
+        "unicode": "1f354",
+        "url": "./emojis/Food & Drink/hamburger_1f354.webp"
+    },
+    {
+        "id": "emoji_pfv46kesc",
+        "name": "french-fries_1f35f",
+        "category": "Food & Drink",
+        "unicode": "1f35f",
+        "url": "./emojis/Food & Drink/french-fries_1f35f.webp"
+    },
+    {
+        "id": "emoji_avv6gf9vh",
+        "name": "pizza_1f355",
+        "category": "Food & Drink",
+        "unicode": "1f355",
+        "url": "./emojis/Food & Drink/pizza_1f355.webp"
+    },
+    {
+        "id": "emoji_fv1lthw3f",
+        "name": "hot-dog_1f32d",
+        "category": "Food & Drink",
+        "unicode": "1f32d",
+        "url": "./emojis/Food & Drink/hot-dog_1f32d.webp"
+    },
+    {
+        "id": "emoji_rjn1wo62o",
+        "name": "sandwich_1f96a",
+        "category": "Food & Drink",
+        "unicode": "1f96a",
+        "url": "./emojis/Food & Drink/sandwich_1f96a.webp"
+    },
+    {
+        "id": "emoji_exdmvda35",
+        "name": "taco_1f32e",
+        "category": "Food & Drink",
+        "unicode": "1f32e",
+        "url": "./emojis/Food & Drink/taco_1f32e.webp"
+    },
+    {
+        "id": "emoji_yh8kmisu4",
+        "name": "burrito_1f32f",
+        "category": "Food & Drink",
+        "unicode": "1f32f",
+        "url": "./emojis/Food & Drink/burrito_1f32f.webp"
+    },
+    {
+        "id": "emoji_28odn36r7",
+        "name": "tamale_1fad4",
+        "category": "Food & Drink",
+        "unicode": "1fad4",
+        "url": "./emojis/Food & Drink/tamale_1fad4.webp"
+    },
+    {
+        "id": "emoji_yq3uiy0r9",
+        "name": "stuffed-flatbread_1f959",
+        "category": "Food & Drink",
+        "unicode": "1f959",
+        "url": "./emojis/Food & Drink/stuffed-flatbread_1f959.webp"
+    },
+    {
+        "id": "emoji_jz7xlitp4",
+        "name": "falafel_1f9c6",
+        "category": "Food & Drink",
+        "unicode": "1f9c6",
+        "url": "./emojis/Food & Drink/falafel_1f9c6.webp"
+    },
+    {
+        "id": "emoji_ugi7iolyg",
+        "name": "egg_1f95a",
+        "category": "Food & Drink",
+        "unicode": "1f95a",
+        "url": "./emojis/Food & Drink/egg_1f95a.webp"
+    },
+    {
+        "id": "emoji_zzjlv7c1h",
+        "name": "cooking_1f373",
+        "category": "Food & Drink",
+        "unicode": "1f373",
+        "url": "./emojis/Food & Drink/cooking_1f373.webp"
+    },
+    {
+        "id": "emoji_0pzu0wgm3",
+        "name": "shallow-pan-of-food_1f958",
+        "category": "Food & Drink",
+        "unicode": "1f958",
+        "url": "./emojis/Food & Drink/shallow-pan-of-food_1f958.webp"
+    },
+    {
+        "id": "emoji_zw2i5zs8p",
+        "name": "pot-of-food_1f372",
+        "category": "Food & Drink",
+        "unicode": "1f372",
+        "url": "./emojis/Food & Drink/pot-of-food_1f372.webp"
+    },
+    {
+        "id": "emoji_ioc5mn1t5",
+        "name": "fondue_1fad5",
+        "category": "Food & Drink",
+        "unicode": "1fad5",
+        "url": "./emojis/Food & Drink/fondue_1fad5.webp"
+    },
+    {
+        "id": "emoji_hd2r3btaj",
+        "name": "bowl-with-spoon_1f963",
+        "category": "Food & Drink",
+        "unicode": "1f963",
+        "url": "./emojis/Food & Drink/bowl-with-spoon_1f963.webp"
+    },
+    {
+        "id": "emoji_5v79oqg20",
+        "name": "green-salad_1f957",
+        "category": "Food & Drink",
+        "unicode": "1f957",
+        "url": "./emojis/Food & Drink/green-salad_1f957.webp"
+    },
+    {
+        "id": "emoji_4fwu0avod",
+        "name": "popcorn_1f37f",
+        "category": "Food & Drink",
+        "unicode": "1f37f",
+        "url": "./emojis/Food & Drink/popcorn_1f37f.webp"
+    },
+    {
+        "id": "emoji_4hr2gx73q",
+        "name": "butter_1f9c8",
+        "category": "Food & Drink",
+        "unicode": "1f9c8",
+        "url": "./emojis/Food & Drink/butter_1f9c8.webp"
+    },
+    {
+        "id": "emoji_n15ibof4z",
+        "name": "salt_1f9c2",
+        "category": "Food & Drink",
+        "unicode": "1f9c2",
+        "url": "./emojis/Food & Drink/salt_1f9c2.webp"
+    },
+    {
+        "id": "emoji_j1ila9kry",
+        "name": "canned-food_1f96b",
+        "category": "Food & Drink",
+        "unicode": "1f96b",
+        "url": "./emojis/Food & Drink/canned-food_1f96b.webp"
+    },
+    {
+        "id": "emoji_wxy9attlg",
+        "name": "bento-box_1f371",
+        "category": "Food & Drink",
+        "unicode": "1f371",
+        "url": "./emojis/Food & Drink/bento-box_1f371.webp"
+    },
+    {
+        "id": "emoji_swfu5zbi9",
+        "name": "rice-cracker_1f358",
+        "category": "Food & Drink",
+        "unicode": "1f358",
+        "url": "./emojis/Food & Drink/rice-cracker_1f358.webp"
+    },
+    {
+        "id": "emoji_lt7fi7uk3",
+        "name": "rice-ball_1f359",
+        "category": "Food & Drink",
+        "unicode": "1f359",
+        "url": "./emojis/Food & Drink/rice-ball_1f359.webp"
+    },
+    {
+        "id": "emoji_80t8nh9an",
+        "name": "cooked-rice_1f35a",
+        "category": "Food & Drink",
+        "unicode": "1f35a",
+        "url": "./emojis/Food & Drink/cooked-rice_1f35a.webp"
+    },
+    {
+        "id": "emoji_ge5n7sn87",
+        "name": "curry-rice_1f35b",
+        "category": "Food & Drink",
+        "unicode": "1f35b",
+        "url": "./emojis/Food & Drink/curry-rice_1f35b.webp"
+    },
+    {
+        "id": "emoji_07q2clglt",
+        "name": "steaming-bowl_1f35c",
+        "category": "Food & Drink",
+        "unicode": "1f35c",
+        "url": "./emojis/Food & Drink/steaming-bowl_1f35c.webp"
+    },
+    {
+        "id": "emoji_7nip6qq9k",
+        "name": "spaghetti_1f35d",
+        "category": "Food & Drink",
+        "unicode": "1f35d",
+        "url": "./emojis/Food & Drink/spaghetti_1f35d.webp"
+    },
+    {
+        "id": "emoji_18u3sczjx",
+        "name": "roasted-sweet-potato_1f360",
+        "category": "Food & Drink",
+        "unicode": "1f360",
+        "url": "./emojis/Food & Drink/roasted-sweet-potato_1f360.webp"
+    },
+    {
+        "id": "emoji_zv6yxbqnz",
+        "name": "oden_1f362",
+        "category": "Food & Drink",
+        "unicode": "1f362",
+        "url": "./emojis/Food & Drink/oden_1f362.webp"
+    },
+    {
+        "id": "emoji_4k08wh08l",
+        "name": "sushi_1f363",
+        "category": "Food & Drink",
+        "unicode": "1f363",
+        "url": "./emojis/Food & Drink/sushi_1f363.webp"
+    },
+    {
+        "id": "emoji_dmhm40u3g",
+        "name": "fried-shrimp_1f364",
+        "category": "Food & Drink",
+        "unicode": "1f364",
+        "url": "./emojis/Food & Drink/fried-shrimp_1f364.webp"
+    },
+    {
+        "id": "emoji_wzqu3e01o",
+        "name": "fish-cake-with-swirl_1f365",
+        "category": "Food & Drink",
+        "unicode": "1f365",
+        "url": "./emojis/Food & Drink/fish-cake-with-swirl_1f365.webp"
+    },
+    {
+        "id": "emoji_wofyx1b8q",
+        "name": "moon-cake_1f96e",
+        "category": "Food & Drink",
+        "unicode": "1f96e",
+        "url": "./emojis/Food & Drink/moon-cake_1f96e.webp"
+    },
+    {
+        "id": "emoji_9mcebe9hh",
+        "name": "dango_1f361",
+        "category": "Food & Drink",
+        "unicode": "1f361",
+        "url": "./emojis/Food & Drink/dango_1f361.webp"
+    },
+    {
+        "id": "emoji_ff199f1hc",
+        "name": "dumpling_1f95f",
+        "category": "Food & Drink",
+        "unicode": "1f95f",
+        "url": "./emojis/Food & Drink/dumpling_1f95f.webp"
+    },
+    {
+        "id": "emoji_7yvx5wk4j",
+        "name": "fortune-cookie_1f960",
+        "category": "Food & Drink",
+        "unicode": "1f960",
+        "url": "./emojis/Food & Drink/fortune-cookie_1f960.webp"
+    },
+    {
+        "id": "emoji_jghqi5usl",
+        "name": "takeout-box_1f961",
+        "category": "Food & Drink",
+        "unicode": "1f961",
+        "url": "./emojis/Food & Drink/takeout-box_1f961.webp"
+    },
+    {
+        "id": "emoji_vojlty4o7",
+        "name": "soft-ice-cream_1f366",
+        "category": "Food & Drink",
+        "unicode": "1f366",
+        "url": "./emojis/Food & Drink/soft-ice-cream_1f366.webp"
+    },
+    {
+        "id": "emoji_2xkc08zzj",
+        "name": "shaved-ice_1f367",
+        "category": "Food & Drink",
+        "unicode": "1f367",
+        "url": "./emojis/Food & Drink/shaved-ice_1f367.webp"
+    },
+    {
+        "id": "emoji_3nsx8xf0u",
+        "name": "ice-cream_1f368",
+        "category": "Food & Drink",
+        "unicode": "1f368",
+        "url": "./emojis/Food & Drink/ice-cream_1f368.webp"
+    },
+    {
+        "id": "emoji_1ulcqshyk",
+        "name": "doughnut_1f369",
+        "category": "Food & Drink",
+        "unicode": "1f369",
+        "url": "./emojis/Food & Drink/doughnut_1f369.webp"
+    },
+    {
+        "id": "emoji_irn2imz99",
+        "name": "cookie_1f36a",
+        "category": "Food & Drink",
+        "unicode": "1f36a",
+        "url": "./emojis/Food & Drink/cookie_1f36a.webp"
+    },
+    {
+        "id": "emoji_7uzo06ywe",
+        "name": "birthday-cake_1f382",
+        "category": "Food & Drink",
+        "unicode": "1f382",
+        "url": "./emojis/Food & Drink/birthday-cake_1f382.webp"
+    },
+    {
+        "id": "emoji_ofrl04tlo",
+        "name": "shortcake_1f370",
+        "category": "Food & Drink",
+        "unicode": "1f370",
+        "url": "./emojis/Food & Drink/shortcake_1f370.webp"
+    },
+    {
+        "id": "emoji_oyt6g8hme",
+        "name": "cupcake_1f9c1",
+        "category": "Food & Drink",
+        "unicode": "1f9c1",
+        "url": "./emojis/Food & Drink/cupcake_1f9c1.webp"
+    },
+    {
+        "id": "emoji_o8zb75e3n",
+        "name": "pie_1f967",
+        "category": "Food & Drink",
+        "unicode": "1f967",
+        "url": "./emojis/Food & Drink/pie_1f967.webp"
+    },
+    {
+        "id": "emoji_ns5pm23o7",
+        "name": "chocolate-bar_1f36b",
+        "category": "Food & Drink",
+        "unicode": "1f36b",
+        "url": "./emojis/Food & Drink/chocolate-bar_1f36b.webp"
+    },
+    {
+        "id": "emoji_ar9yclsh3",
+        "name": "candy_1f36c",
+        "category": "Food & Drink",
+        "unicode": "1f36c",
+        "url": "./emojis/Food & Drink/candy_1f36c.webp"
+    },
+    {
+        "id": "emoji_4l1gss0tw",
+        "name": "lollipop_1f36d",
+        "category": "Food & Drink",
+        "unicode": "1f36d",
+        "url": "./emojis/Food & Drink/lollipop_1f36d.webp"
+    },
+    {
+        "id": "emoji_tln7mr8ye",
+        "name": "custard_1f36e",
+        "category": "Food & Drink",
+        "unicode": "1f36e",
+        "url": "./emojis/Food & Drink/custard_1f36e.webp"
+    },
+    {
+        "id": "emoji_v2wiyxq1e",
+        "name": "honey-pot_1f36f",
+        "category": "Food & Drink",
+        "unicode": "1f36f",
+        "url": "./emojis/Food & Drink/honey-pot_1f36f.webp"
+    },
+    {
+        "id": "emoji_27nnmygc2",
+        "name": "baby-bottle_1f37c",
+        "category": "Food & Drink",
+        "unicode": "1f37c",
+        "url": "./emojis/Food & Drink/baby-bottle_1f37c.webp"
+    },
+    {
+        "id": "emoji_aoa4mummg",
+        "name": "glass-of-milk_1f95b",
+        "category": "Food & Drink",
+        "unicode": "1f95b",
+        "url": "./emojis/Food & Drink/glass-of-milk_1f95b.webp"
+    },
+    {
+        "id": "emoji_4t36ad4qb",
+        "name": "hot-beverage_2615",
+        "category": "Food & Drink",
+        "unicode": "2615",
+        "url": "./emojis/Food & Drink/hot-beverage_2615.webp"
+    },
+    {
+        "id": "emoji_0b4yrjdk0",
+        "name": "teapot_1fad6",
+        "category": "Food & Drink",
+        "unicode": "1fad6",
+        "url": "./emojis/Food & Drink/teapot_1fad6.webp"
+    },
+    {
+        "id": "emoji_xlvgvaby0",
+        "name": "teacup-without-handle_1f375",
+        "category": "Food & Drink",
+        "unicode": "1f375",
+        "url": "./emojis/Food & Drink/teacup-without-handle_1f375.webp"
+    },
+    {
+        "id": "emoji_70gn050iy",
+        "name": "sake_1f376",
+        "category": "Food & Drink",
+        "unicode": "1f376",
+        "url": "./emojis/Food & Drink/sake_1f376.webp"
+    },
+    {
+        "id": "emoji_gemmh07nz",
+        "name": "bottle-with-popping-cork_1f37e",
+        "category": "Food & Drink",
+        "unicode": "1f37e",
+        "url": "./emojis/Food & Drink/bottle-with-popping-cork_1f37e.webp"
+    },
+    {
+        "id": "emoji_hqwnjz4vn",
+        "name": "wine-glass_1f377",
+        "category": "Food & Drink",
+        "unicode": "1f377",
+        "url": "./emojis/Food & Drink/wine-glass_1f377.webp"
+    },
+    {
+        "id": "emoji_ft6j31pg0",
+        "name": "cocktail-glass_1f378",
+        "category": "Food & Drink",
+        "unicode": "1f378",
+        "url": "./emojis/Food & Drink/cocktail-glass_1f378.webp"
+    },
+    {
+        "id": "emoji_6b9006d8j",
+        "name": "tropical-drink_1f379",
+        "category": "Food & Drink",
+        "unicode": "1f379",
+        "url": "./emojis/Food & Drink/tropical-drink_1f379.webp"
+    },
+    {
+        "id": "emoji_ttilhv8aj",
+        "name": "beer-mug_1f37a",
+        "category": "Food & Drink",
+        "unicode": "1f37a",
+        "url": "./emojis/Food & Drink/beer-mug_1f37a.webp"
+    },
+    {
+        "id": "emoji_1ecpshaj8",
+        "name": "clinking-beer-mugs_1f37b",
+        "category": "Food & Drink",
+        "unicode": "1f37b",
+        "url": "./emojis/Food & Drink/clinking-beer-mugs_1f37b.webp"
+    },
+    {
+        "id": "emoji_kzp3a3l0n",
+        "name": "clinking-glasses_1f942",
+        "category": "Food & Drink",
+        "unicode": "1f942",
+        "url": "./emojis/Food & Drink/clinking-glasses_1f942.webp"
+    },
+    {
+        "id": "emoji_itsd5tijj",
+        "name": "tumbler-glass_1f943",
+        "category": "Food & Drink",
+        "unicode": "1f943",
+        "url": "./emojis/Food & Drink/tumbler-glass_1f943.webp"
+    },
+    {
+        "id": "emoji_q69ev36ba",
+        "name": "pouring-liquid_1fad7",
+        "category": "Food & Drink",
+        "unicode": "1fad7",
+        "url": "./emojis/Food & Drink/pouring-liquid_1fad7.webp"
+    },
+    {
+        "id": "emoji_r2mm8onz5",
+        "name": "cup-with-straw_1f964",
+        "category": "Food & Drink",
+        "unicode": "1f964",
+        "url": "./emojis/Food & Drink/cup-with-straw_1f964.webp"
+    },
+    {
+        "id": "emoji_pavl7np86",
+        "name": "bubble-tea_1f9cb",
+        "category": "Food & Drink",
+        "unicode": "1f9cb",
+        "url": "./emojis/Food & Drink/bubble-tea_1f9cb.webp"
+    },
+    {
+        "id": "emoji_308mp329n",
+        "name": "beverage-box_1f9c3",
+        "category": "Food & Drink",
+        "unicode": "1f9c3",
+        "url": "./emojis/Food & Drink/beverage-box_1f9c3.webp"
+    },
+    {
+        "id": "emoji_xknms7x13",
+        "name": "mate_1f9c9",
+        "category": "Food & Drink",
+        "unicode": "1f9c9",
+        "url": "./emojis/Food & Drink/mate_1f9c9.webp"
+    },
+    {
+        "id": "emoji_gdfbaiiul",
+        "name": "ice_1f9ca",
+        "category": "Food & Drink",
+        "unicode": "1f9ca",
+        "url": "./emojis/Food & Drink/ice_1f9ca.webp"
+    },
+    {
+        "id": "emoji_oom2jw81v",
+        "name": "chopsticks_1f962",
+        "category": "Food & Drink",
+        "unicode": "1f962",
+        "url": "./emojis/Food & Drink/chopsticks_1f962.webp"
+    },
+    {
+        "id": "emoji_405z359nv",
+        "name": "fork-and-knife-with-plate_1f37d-fe0f",
+        "category": "Food & Drink",
+        "unicode": "1f37d-fe0f",
+        "url": "./emojis/Food & Drink/fork-and-knife-with-plate_1f37d-fe0f.webp"
+    },
+    {
+        "id": "emoji_dbncau4fi",
+        "name": "fork-and-knife_1f374",
+        "category": "Food & Drink",
+        "unicode": "1f374",
+        "url": "./emojis/Food & Drink/fork-and-knife_1f374.webp"
+    },
+    {
+        "id": "emoji_bpot0b44p",
+        "name": "spoon_1f944",
+        "category": "Food & Drink",
+        "unicode": "1f944",
+        "url": "./emojis/Food & Drink/spoon_1f944.webp"
+    },
+    {
+        "id": "emoji_zowt6g6zh",
+        "name": "kitchen-knife_1f52a",
+        "category": "Food & Drink",
+        "unicode": "1f52a",
+        "url": "./emojis/Food & Drink/kitchen-knife_1f52a.webp"
+    },
+    {
+        "id": "emoji_ogzs11igl",
+        "name": "jar_1fad9",
+        "category": "Food & Drink",
+        "unicode": "1fad9",
+        "url": "./emojis/Food & Drink/jar_1fad9.webp"
+    },
+    {
+        "id": "emoji_itr6wo1iw",
+        "name": "amphora_1f3fa",
+        "category": "Food & Drink",
+        "unicode": "1f3fa",
+        "url": "./emojis/Food & Drink/amphora_1f3fa.webp"
+    }
+]

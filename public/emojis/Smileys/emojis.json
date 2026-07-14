@@ -1,0 +1,905 @@
+[
+    {
+        "id": "emoji_6veitkiz0",
+        "name": "grinning-face_1f600",
+        "category": "Smileys",
+        "unicode": "1f600",
+        "url": "./emojis/Smileys/grinning-face_1f600.webp"
+    },
+    {
+        "id": "emoji_ip9ih46yf",
+        "name": "grinning-face-with-big-eyes_1f603",
+        "category": "Smileys",
+        "unicode": "1f603",
+        "url": "./emojis/Smileys/grinning-face-with-big-eyes_1f603.webp"
+    },
+    {
+        "id": "emoji_lubv1c8t6",
+        "name": "grinning-face-with-smiling-eyes_1f604",
+        "category": "Smileys",
+        "unicode": "1f604",
+        "url": "./emojis/Smileys/grinning-face-with-smiling-eyes_1f604.webp"
+    },
+    {
+        "id": "emoji_adf4i888m",
+        "name": "beaming-face-with-smiling-eyes_1f601",
+        "category": "Smileys",
+        "unicode": "1f601",
+        "url": "./emojis/Smileys/beaming-face-with-smiling-eyes_1f601.webp"
+    },
+    {
+        "id": "emoji_gx61kkj48",
+        "name": "grinning-squinting-face_1f606",
+        "category": "Smileys",
+        "unicode": "1f606",
+        "url": "./emojis/Smileys/grinning-squinting-face_1f606.webp"
+    },
+    {
+        "id": "emoji_1gbabc0zw",
+        "name": "grinning-face-with-sweat_1f605",
+        "category": "Smileys",
+        "unicode": "1f605",
+        "url": "./emojis/Smileys/grinning-face-with-sweat_1f605.webp"
+    },
+    {
+        "id": "emoji_l2gw99fh7",
+        "name": "rolling-on-the-floor-laughing_1f923",
+        "category": "Smileys",
+        "unicode": "1f923",
+        "url": "./emojis/Smileys/rolling-on-the-floor-laughing_1f923.webp"
+    },
+    {
+        "id": "emoji_1vdj7764q",
+        "name": "face-with-tears-of-joy_1f602",
+        "category": "Smileys",
+        "unicode": "1f602",
+        "url": "./emojis/Smileys/face-with-tears-of-joy_1f602.webp"
+    },
+    {
+        "id": "emoji_j95jeyk41",
+        "name": "slightly-smiling-face_1f642",
+        "category": "Smileys",
+        "unicode": "1f642",
+        "url": "./emojis/Smileys/slightly-smiling-face_1f642.webp"
+    },
+    {
+        "id": "emoji_agfmlukqk",
+        "name": "upside-down-face_1f643",
+        "category": "Smileys",
+        "unicode": "1f643",
+        "url": "./emojis/Smileys/upside-down-face_1f643.webp"
+    },
+    {
+        "id": "emoji_rfoyxvows",
+        "name": "melting-face_1fae0",
+        "category": "Smileys",
+        "unicode": "1fae0",
+        "url": "./emojis/Smileys/melting-face_1fae0.webp"
+    },
+    {
+        "id": "emoji_egnwnn1kx",
+        "name": "winking-face_1f609",
+        "category": "Smileys",
+        "unicode": "1f609",
+        "url": "./emojis/Smileys/winking-face_1f609.webp"
+    },
+    {
+        "id": "emoji_osvr61osd",
+        "name": "smiling-face-with-smiling-eyes_1f60a",
+        "category": "Smileys",
+        "unicode": "1f60a",
+        "url": "./emojis/Smileys/smiling-face-with-smiling-eyes_1f60a.webp"
+    },
+    {
+        "id": "emoji_t0b7x3jes",
+        "name": "smiling-face-with-halo_1f607",
+        "category": "Smileys",
+        "unicode": "1f607",
+        "url": "./emojis/Smileys/smiling-face-with-halo_1f607.webp"
+    },
+    {
+        "id": "emoji_0gb3qi964",
+        "name": "smiling-face-with-hearts_1f970",
+        "category": "Smileys",
+        "unicode": "1f970",
+        "url": "./emojis/Smileys/smiling-face-with-hearts_1f970.webp"
+    },
+    {
+        "id": "emoji_rpxbavzpb",
+        "name": "smiling-face-with-heart-eyes_1f60d",
+        "category": "Smileys",
+        "unicode": "1f60d",
+        "url": "./emojis/Smileys/smiling-face-with-heart-eyes_1f60d.webp"
+    },
+    {
+        "id": "emoji_0qo2qgrbq",
+        "name": "star-struck_1f929",
+        "category": "Smileys",
+        "unicode": "1f929",
+        "url": "./emojis/Smileys/star-struck_1f929.webp"
+    },
+    {
+        "id": "emoji_3q34yweov",
+        "name": "face-blowing-a-kiss_1f618",
+        "category": "Smileys",
+        "unicode": "1f618",
+        "url": "./emojis/Smileys/face-blowing-a-kiss_1f618.webp"
+    },
+    {
+        "id": "emoji_y6zsri1f2",
+        "name": "kissing-face_1f617",
+        "category": "Smileys",
+        "unicode": "1f617",
+        "url": "./emojis/Smileys/kissing-face_1f617.webp"
+    },
+    {
+        "id": "emoji_4r16cyn15",
+        "name": "smiling-face_263a-fe0f",
+        "category": "Smileys",
+        "unicode": "263a-fe0f",
+        "url": "./emojis/Smileys/smiling-face_263a-fe0f.webp"
+    },
+    {
+        "id": "emoji_u222a2fl0",
+        "name": "kissing-face-with-closed-eyes_1f61a",
+        "category": "Smileys",
+        "unicode": "1f61a",
+        "url": "./emojis/Smileys/kissing-face-with-closed-eyes_1f61a.webp"
+    },
+    {
+        "id": "emoji_yhmvxnzzl",
+        "name": "kissing-face-with-smiling-eyes_1f619",
+        "category": "Smileys",
+        "unicode": "1f619",
+        "url": "./emojis/Smileys/kissing-face-with-smiling-eyes_1f619.webp"
+    },
+    {
+        "id": "emoji_8f8e9kh0n",
+        "name": "smiling-face-with-tear_1f972",
+        "category": "Smileys",
+        "unicode": "1f972",
+        "url": "./emojis/Smileys/smiling-face-with-tear_1f972.webp"
+    },
+    {
+        "id": "emoji_au2iog9ce",
+        "name": "face-savoring-food_1f60b",
+        "category": "Smileys",
+        "unicode": "1f60b",
+        "url": "./emojis/Smileys/face-savoring-food_1f60b.webp"
+    },
+    {
+        "id": "emoji_ssse1r883",
+        "name": "face-with-tongue_1f61b",
+        "category": "Smileys",
+        "unicode": "1f61b",
+        "url": "./emojis/Smileys/face-with-tongue_1f61b.webp"
+    },
+    {
+        "id": "emoji_y5pke4cqg",
+        "name": "winking-face-with-tongue_1f61c",
+        "category": "Smileys",
+        "unicode": "1f61c",
+        "url": "./emojis/Smileys/winking-face-with-tongue_1f61c.webp"
+    },
+    {
+        "id": "emoji_gt4gdttxm",
+        "name": "zany-face_1f92a",
+        "category": "Smileys",
+        "unicode": "1f92a",
+        "url": "./emojis/Smileys/zany-face_1f92a.webp"
+    },
+    {
+        "id": "emoji_oddiikn2r",
+        "name": "squinting-face-with-tongue_1f61d",
+        "category": "Smileys",
+        "unicode": "1f61d",
+        "url": "./emojis/Smileys/squinting-face-with-tongue_1f61d.webp"
+    },
+    {
+        "id": "emoji_a51npnxzt",
+        "name": "money-mouth-face_1f911",
+        "category": "Smileys",
+        "unicode": "1f911",
+        "url": "./emojis/Smileys/money-mouth-face_1f911.webp"
+    },
+    {
+        "id": "emoji_fvgk8ibd4",
+        "name": "hugging-face_1f917",
+        "category": "Smileys",
+        "unicode": "1f917",
+        "url": "./emojis/Smileys/hugging-face_1f917.webp"
+    },
+    {
+        "id": "emoji_9kf5ci24x",
+        "name": "face-with-hand-over-mouth_1f92d",
+        "category": "Smileys",
+        "unicode": "1f92d",
+        "url": "./emojis/Smileys/face-with-hand-over-mouth_1f92d.webp"
+    },
+    {
+        "id": "emoji_3ohoi3c8r",
+        "name": "face-with-open-eyes-and-hand-over-mouth_1fae2",
+        "category": "Smileys",
+        "unicode": "1fae2",
+        "url": "./emojis/Smileys/face-with-open-eyes-and-hand-over-mouth_1fae2.webp"
+    },
+    {
+        "id": "emoji_kztjka7ts",
+        "name": "face-with-peeking-eye_1fae3",
+        "category": "Smileys",
+        "unicode": "1fae3",
+        "url": "./emojis/Smileys/face-with-peeking-eye_1fae3.webp"
+    },
+    {
+        "id": "emoji_reoj4ck33",
+        "name": "shushing-face_1f92b",
+        "category": "Smileys",
+        "unicode": "1f92b",
+        "url": "./emojis/Smileys/shushing-face_1f92b.webp"
+    },
+    {
+        "id": "emoji_u8g5x0vo7",
+        "name": "thinking-face_1f914",
+        "category": "Smileys",
+        "unicode": "1f914",
+        "url": "./emojis/Smileys/thinking-face_1f914.webp"
+    },
+    {
+        "id": "emoji_vrass951y",
+        "name": "saluting-face_1fae1",
+        "category": "Smileys",
+        "unicode": "1fae1",
+        "url": "./emojis/Smileys/saluting-face_1fae1.webp"
+    },
+    {
+        "id": "emoji_hw4hsk500",
+        "name": "zipper-mouth-face_1f910",
+        "category": "Smileys",
+        "unicode": "1f910",
+        "url": "./emojis/Smileys/zipper-mouth-face_1f910.webp"
+    },
+    {
+        "id": "emoji_valj8b660",
+        "name": "face-with-raised-eyebrow_1f928",
+        "category": "Smileys",
+        "unicode": "1f928",
+        "url": "./emojis/Smileys/face-with-raised-eyebrow_1f928.webp"
+    },
+    {
+        "id": "emoji_ibgs6sdcr",
+        "name": "neutral-face_1f610",
+        "category": "Smileys",
+        "unicode": "1f610",
+        "url": "./emojis/Smileys/neutral-face_1f610.webp"
+    },
+    {
+        "id": "emoji_hpylcp7gy",
+        "name": "expressionless-face_1f611",
+        "category": "Smileys",
+        "unicode": "1f611",
+        "url": "./emojis/Smileys/expressionless-face_1f611.webp"
+    },
+    {
+        "id": "emoji_ljb0ysibg",
+        "name": "face-without-mouth_1f636",
+        "category": "Smileys",
+        "unicode": "1f636",
+        "url": "./emojis/Smileys/face-without-mouth_1f636.webp"
+    },
+    {
+        "id": "emoji_lcjm3b97z",
+        "name": "dotted-line-face_1fae5",
+        "category": "Smileys",
+        "unicode": "1fae5",
+        "url": "./emojis/Smileys/dotted-line-face_1fae5.webp"
+    },
+    {
+        "id": "emoji_ge7k0suo7",
+        "name": "face-in-clouds_1f636-200d-1f32b-fe0f",
+        "category": "Smileys",
+        "unicode": "1f636-200d-1f32b-fe0f",
+        "url": "./emojis/Smileys/face-in-clouds_1f636-200d-1f32b-fe0f.webp"
+    },
+    {
+        "id": "emoji_g75rxnros",
+        "name": "smirking-face_1f60f",
+        "category": "Smileys",
+        "unicode": "1f60f",
+        "url": "./emojis/Smileys/smirking-face_1f60f.webp"
+    },
+    {
+        "id": "emoji_wra16725w",
+        "name": "unamused-face_1f612",
+        "category": "Smileys",
+        "unicode": "1f612",
+        "url": "./emojis/Smileys/unamused-face_1f612.webp"
+    },
+    {
+        "id": "emoji_fy5d8eg6j",
+        "name": "face-with-rolling-eyes_1f644",
+        "category": "Smileys",
+        "unicode": "1f644",
+        "url": "./emojis/Smileys/face-with-rolling-eyes_1f644.webp"
+    },
+    {
+        "id": "emoji_4oc10435x",
+        "name": "grimacing-face_1f62c",
+        "category": "Smileys",
+        "unicode": "1f62c",
+        "url": "./emojis/Smileys/grimacing-face_1f62c.webp"
+    },
+    {
+        "id": "emoji_hskhrw1hm",
+        "name": "face-exhaling_1f62e-200d-1f4a8",
+        "category": "Smileys",
+        "unicode": "1f62e-200d-1f4a8",
+        "url": "./emojis/Smileys/face-exhaling_1f62e-200d-1f4a8.webp"
+    },
+    {
+        "id": "emoji_lmeerit3w",
+        "name": "lying-face_1f925",
+        "category": "Smileys",
+        "unicode": "1f925",
+        "url": "./emojis/Smileys/lying-face_1f925.webp"
+    },
+    {
+        "id": "emoji_a79edfrhp",
+        "name": "shaking-face_1fae8",
+        "category": "Smileys",
+        "unicode": "1fae8",
+        "url": "./emojis/Smileys/shaking-face_1fae8.webp"
+    },
+    {
+        "id": "emoji_l20duy2ia",
+        "name": "head-shaking-horizontally_1f642-200d-2194-fe0f",
+        "category": "Smileys",
+        "unicode": "1f642-200d-2194-fe0f",
+        "url": "./emojis/Smileys/head-shaking-horizontally_1f642-200d-2194-fe0f.webp"
+    },
+    {
+        "id": "emoji_vb5mlkklo",
+        "name": "head-shaking-vertically_1f642-200d-2195-fe0f",
+        "category": "Smileys",
+        "unicode": "1f642-200d-2195-fe0f",
+        "url": "./emojis/Smileys/head-shaking-vertically_1f642-200d-2195-fe0f.webp"
+    },
+    {
+        "id": "emoji_6sn3an690",
+        "name": "relieved-face_1f60c",
+        "category": "Smileys",
+        "unicode": "1f60c",
+        "url": "./emojis/Smileys/relieved-face_1f60c.webp"
+    },
+    {
+        "id": "emoji_nvcsllg6i",
+        "name": "pensive-face_1f614",
+        "category": "Smileys",
+        "unicode": "1f614",
+        "url": "./emojis/Smileys/pensive-face_1f614.webp"
+    },
+    {
+        "id": "emoji_w0rabbr0j",
+        "name": "sleepy-face_1f62a",
+        "category": "Smileys",
+        "unicode": "1f62a",
+        "url": "./emojis/Smileys/sleepy-face_1f62a.webp"
+    },
+    {
+        "id": "emoji_e88cdp7iw",
+        "name": "drooling-face_1f924",
+        "category": "Smileys",
+        "unicode": "1f924",
+        "url": "./emojis/Smileys/drooling-face_1f924.webp"
+    },
+    {
+        "id": "emoji_rthvrocb4",
+        "name": "sleeping-face_1f634",
+        "category": "Smileys",
+        "unicode": "1f634",
+        "url": "./emojis/Smileys/sleeping-face_1f634.webp"
+    },
+    {
+        "id": "emoji_d6alhjp83",
+        "name": "face-with-medical-mask_1f637",
+        "category": "Smileys",
+        "unicode": "1f637",
+        "url": "./emojis/Smileys/face-with-medical-mask_1f637.webp"
+    },
+    {
+        "id": "emoji_fsodtzvdq",
+        "name": "face-with-thermometer_1f912",
+        "category": "Smileys",
+        "unicode": "1f912",
+        "url": "./emojis/Smileys/face-with-thermometer_1f912.webp"
+    },
+    {
+        "id": "emoji_6sbqd07c6",
+        "name": "face-with-head-bandage_1f915",
+        "category": "Smileys",
+        "unicode": "1f915",
+        "url": "./emojis/Smileys/face-with-head-bandage_1f915.webp"
+    },
+    {
+        "id": "emoji_u6oocub5e",
+        "name": "nauseated-face_1f922",
+        "category": "Smileys",
+        "unicode": "1f922",
+        "url": "./emojis/Smileys/nauseated-face_1f922.webp"
+    },
+    {
+        "id": "emoji_kmjea418v",
+        "name": "face-vomiting_1f92e",
+        "category": "Smileys",
+        "unicode": "1f92e",
+        "url": "./emojis/Smileys/face-vomiting_1f92e.webp"
+    },
+    {
+        "id": "emoji_2hup7gosd",
+        "name": "sneezing-face_1f927",
+        "category": "Smileys",
+        "unicode": "1f927",
+        "url": "./emojis/Smileys/sneezing-face_1f927.webp"
+    },
+    {
+        "id": "emoji_y9mlx0ohd",
+        "name": "hot-face_1f975",
+        "category": "Smileys",
+        "unicode": "1f975",
+        "url": "./emojis/Smileys/hot-face_1f975.webp"
+    },
+    {
+        "id": "emoji_8fzb6188e",
+        "name": "cold-face_1f976",
+        "category": "Smileys",
+        "unicode": "1f976",
+        "url": "./emojis/Smileys/cold-face_1f976.webp"
+    },
+    {
+        "id": "emoji_d30lmja6i",
+        "name": "woozy-face_1f974",
+        "category": "Smileys",
+        "unicode": "1f974",
+        "url": "./emojis/Smileys/woozy-face_1f974.webp"
+    },
+    {
+        "id": "emoji_5mbu7e1og",
+        "name": "dizzy-face_1f635",
+        "category": "Smileys",
+        "unicode": "1f635",
+        "url": "./emojis/Smileys/dizzy-face_1f635.webp"
+    },
+    {
+        "id": "emoji_57090yto2",
+        "name": "face-with-spiral-eyes_1f635-200d-1f4ab",
+        "category": "Smileys",
+        "unicode": "1f635-200d-1f4ab",
+        "url": "./emojis/Smileys/face-with-spiral-eyes_1f635-200d-1f4ab.webp"
+    },
+    {
+        "id": "emoji_z3ail32pp",
+        "name": "exploding-head_1f92f",
+        "category": "Smileys",
+        "unicode": "1f92f",
+        "url": "./emojis/Smileys/exploding-head_1f92f.webp"
+    },
+    {
+        "id": "emoji_4txn1lc69",
+        "name": "cowboy-hat-face_1f920",
+        "category": "Smileys",
+        "unicode": "1f920",
+        "url": "./emojis/Smileys/cowboy-hat-face_1f920.webp"
+    },
+    {
+        "id": "emoji_ila7zi6v1",
+        "name": "partying-face_1f973",
+        "category": "Smileys",
+        "unicode": "1f973",
+        "url": "./emojis/Smileys/partying-face_1f973.webp"
+    },
+    {
+        "id": "emoji_bchtwh1oo",
+        "name": "disguised-face_1f978",
+        "category": "Smileys",
+        "unicode": "1f978",
+        "url": "./emojis/Smileys/disguised-face_1f978.webp"
+    },
+    {
+        "id": "emoji_d61btj63g",
+        "name": "smiling-face-with-sunglasses_1f60e",
+        "category": "Smileys",
+        "unicode": "1f60e",
+        "url": "./emojis/Smileys/smiling-face-with-sunglasses_1f60e.webp"
+    },
+    {
+        "id": "emoji_2mn8kjnze",
+        "name": "nerd-face_1f913",
+        "category": "Smileys",
+        "unicode": "1f913",
+        "url": "./emojis/Smileys/nerd-face_1f913.webp"
+    },
+    {
+        "id": "emoji_hseqcclqc",
+        "name": "face-with-monocle_1f9d0",
+        "category": "Smileys",
+        "unicode": "1f9d0",
+        "url": "./emojis/Smileys/face-with-monocle_1f9d0.webp"
+    },
+    {
+        "id": "emoji_6rqor77fd",
+        "name": "confused-face_1f615",
+        "category": "Smileys",
+        "unicode": "1f615",
+        "url": "./emojis/Smileys/confused-face_1f615.webp"
+    },
+    {
+        "id": "emoji_vmmaad7fg",
+        "name": "face-with-diagonal-mouth_1fae4",
+        "category": "Smileys",
+        "unicode": "1fae4",
+        "url": "./emojis/Smileys/face-with-diagonal-mouth_1fae4.webp"
+    },
+    {
+        "id": "emoji_hhh79dk1u",
+        "name": "worried-face_1f61f",
+        "category": "Smileys",
+        "unicode": "1f61f",
+        "url": "./emojis/Smileys/worried-face_1f61f.webp"
+    },
+    {
+        "id": "emoji_ww9wkw076",
+        "name": "slightly-frowning-face_1f641",
+        "category": "Smileys",
+        "unicode": "1f641",
+        "url": "./emojis/Smileys/slightly-frowning-face_1f641.webp"
+    },
+    {
+        "id": "emoji_dhdg8qb3e",
+        "name": "frowning-face_2639-fe0f",
+        "category": "Smileys",
+        "unicode": "2639-fe0f",
+        "url": "./emojis/Smileys/frowning-face_2639-fe0f.webp"
+    },
+    {
+        "id": "emoji_c5afko83h",
+        "name": "face-with-open-mouth_1f62e",
+        "category": "Smileys",
+        "unicode": "1f62e",
+        "url": "./emojis/Smileys/face-with-open-mouth_1f62e.webp"
+    },
+    {
+        "id": "emoji_ybivzzhvg",
+        "name": "hushed-face_1f62f",
+        "category": "Smileys",
+        "unicode": "1f62f",
+        "url": "./emojis/Smileys/hushed-face_1f62f.webp"
+    },
+    {
+        "id": "emoji_do8j2htv6",
+        "name": "astonished-face_1f632",
+        "category": "Smileys",
+        "unicode": "1f632",
+        "url": "./emojis/Smileys/astonished-face_1f632.webp"
+    },
+    {
+        "id": "emoji_wk2fc0l67",
+        "name": "flushed-face_1f633",
+        "category": "Smileys",
+        "unicode": "1f633",
+        "url": "./emojis/Smileys/flushed-face_1f633.webp"
+    },
+    {
+        "id": "emoji_n4gvvcl7t",
+        "name": "pleading-face_1f97a",
+        "category": "Smileys",
+        "unicode": "1f97a",
+        "url": "./emojis/Smileys/pleading-face_1f97a.webp"
+    },
+    {
+        "id": "emoji_r9wyzup2v",
+        "name": "face-holding-back-tears_1f979",
+        "category": "Smileys",
+        "unicode": "1f979",
+        "url": "./emojis/Smileys/face-holding-back-tears_1f979.webp"
+    },
+    {
+        "id": "emoji_43g80z1io",
+        "name": "frowning-face-with-open-mouth_1f626",
+        "category": "Smileys",
+        "unicode": "1f626",
+        "url": "./emojis/Smileys/frowning-face-with-open-mouth_1f626.webp"
+    },
+    {
+        "id": "emoji_te727f6gk",
+        "name": "anguished-face_1f627",
+        "category": "Smileys",
+        "unicode": "1f627",
+        "url": "./emojis/Smileys/anguished-face_1f627.webp"
+    },
+    {
+        "id": "emoji_bb7aqphxh",
+        "name": "fearful-face_1f628",
+        "category": "Smileys",
+        "unicode": "1f628",
+        "url": "./emojis/Smileys/fearful-face_1f628.webp"
+    },
+    {
+        "id": "emoji_7a5sci7j5",
+        "name": "anxious-face-with-sweat_1f630",
+        "category": "Smileys",
+        "unicode": "1f630",
+        "url": "./emojis/Smileys/anxious-face-with-sweat_1f630.webp"
+    },
+    {
+        "id": "emoji_rd4qx5wkp",
+        "name": "sad-but-relieved-face_1f625",
+        "category": "Smileys",
+        "unicode": "1f625",
+        "url": "./emojis/Smileys/sad-but-relieved-face_1f625.webp"
+    },
+    {
+        "id": "emoji_konira1aj",
+        "name": "crying-face_1f622",
+        "category": "Smileys",
+        "unicode": "1f622",
+        "url": "./emojis/Smileys/crying-face_1f622.webp"
+    },
+    {
+        "id": "emoji_xlt8d6j04",
+        "name": "loudly-crying-face_1f62d",
+        "category": "Smileys",
+        "unicode": "1f62d",
+        "url": "./emojis/Smileys/loudly-crying-face_1f62d.webp"
+    },
+    {
+        "id": "emoji_cwfxioc34",
+        "name": "face-screaming-in-fear_1f631",
+        "category": "Smileys",
+        "unicode": "1f631",
+        "url": "./emojis/Smileys/face-screaming-in-fear_1f631.webp"
+    },
+    {
+        "id": "emoji_38omvyasw",
+        "name": "confounded-face_1f616",
+        "category": "Smileys",
+        "unicode": "1f616",
+        "url": "./emojis/Smileys/confounded-face_1f616.webp"
+    },
+    {
+        "id": "emoji_1kud58q08",
+        "name": "persevering-face_1f623",
+        "category": "Smileys",
+        "unicode": "1f623",
+        "url": "./emojis/Smileys/persevering-face_1f623.webp"
+    },
+    {
+        "id": "emoji_gzehdsbz6",
+        "name": "disappointed-face_1f61e",
+        "category": "Smileys",
+        "unicode": "1f61e",
+        "url": "./emojis/Smileys/disappointed-face_1f61e.webp"
+    },
+    {
+        "id": "emoji_eacjgdsa3",
+        "name": "downcast-face-with-sweat_1f613",
+        "category": "Smileys",
+        "unicode": "1f613",
+        "url": "./emojis/Smileys/downcast-face-with-sweat_1f613.webp"
+    },
+    {
+        "id": "emoji_h9orf3vkp",
+        "name": "weary-face_1f629",
+        "category": "Smileys",
+        "unicode": "1f629",
+        "url": "./emojis/Smileys/weary-face_1f629.webp"
+    },
+    {
+        "id": "emoji_yrsnrmbsx",
+        "name": "tired-face_1f62b",
+        "category": "Smileys",
+        "unicode": "1f62b",
+        "url": "./emojis/Smileys/tired-face_1f62b.webp"
+    },
+    {
+        "id": "emoji_jrxnnmoo9",
+        "name": "yawning-face_1f971",
+        "category": "Smileys",
+        "unicode": "1f971",
+        "url": "./emojis/Smileys/yawning-face_1f971.webp"
+    },
+    {
+        "id": "emoji_cgfmx0bi5",
+        "name": "face-with-steam-from-nose_1f624",
+        "category": "Smileys",
+        "unicode": "1f624",
+        "url": "./emojis/Smileys/face-with-steam-from-nose_1f624.webp"
+    },
+    {
+        "id": "emoji_0vzb40n33",
+        "name": "pouting-face_1f621",
+        "category": "Smileys",
+        "unicode": "1f621",
+        "url": "./emojis/Smileys/pouting-face_1f621.webp"
+    },
+    {
+        "id": "emoji_td3532pzm",
+        "name": "angry-face_1f620",
+        "category": "Smileys",
+        "unicode": "1f620",
+        "url": "./emojis/Smileys/angry-face_1f620.webp"
+    },
+    {
+        "id": "emoji_m1kdfozgf",
+        "name": "face-with-symbols-on-mouth_1f92c",
+        "category": "Smileys",
+        "unicode": "1f92c",
+        "url": "./emojis/Smileys/face-with-symbols-on-mouth_1f92c.webp"
+    },
+    {
+        "id": "emoji_i2jqhg1sd",
+        "name": "smiling-face-with-horns_1f608",
+        "category": "Smileys",
+        "unicode": "1f608",
+        "url": "./emojis/Smileys/smiling-face-with-horns_1f608.webp"
+    },
+    {
+        "id": "emoji_4togx5p80",
+        "name": "angry-face-with-horns_1f47f",
+        "category": "Smileys",
+        "unicode": "1f47f",
+        "url": "./emojis/Smileys/angry-face-with-horns_1f47f.webp"
+    },
+    {
+        "id": "emoji_y85kqmiwj",
+        "name": "skull_1f480",
+        "category": "Smileys",
+        "unicode": "1f480",
+        "url": "./emojis/Smileys/skull_1f480.webp"
+    },
+    {
+        "id": "emoji_5gp6ijcdc",
+        "name": "skull-and-crossbones_2620-fe0f",
+        "category": "Smileys",
+        "unicode": "2620-fe0f",
+        "url": "./emojis/Smileys/skull-and-crossbones_2620-fe0f.webp"
+    },
+    {
+        "id": "emoji_5bza7kub3",
+        "name": "pile-of-poo_1f4a9",
+        "category": "Smileys",
+        "unicode": "1f4a9",
+        "url": "./emojis/Smileys/pile-of-poo_1f4a9.webp"
+    },
+    {
+        "id": "emoji_xmdu1co8d",
+        "name": "clown-face_1f921",
+        "category": "Smileys",
+        "unicode": "1f921",
+        "url": "./emojis/Smileys/clown-face_1f921.webp"
+    },
+    {
+        "id": "emoji_v2nplbltl",
+        "name": "ogre_1f479",
+        "category": "Smileys",
+        "unicode": "1f479",
+        "url": "./emojis/Smileys/ogre_1f479.webp"
+    },
+    {
+        "id": "emoji_n5czgr1xe",
+        "name": "goblin_1f47a",
+        "category": "Smileys",
+        "unicode": "1f47a",
+        "url": "./emojis/Smileys/goblin_1f47a.webp"
+    },
+    {
+        "id": "emoji_6i9wwwxe4",
+        "name": "ghost_1f47b",
+        "category": "Smileys",
+        "unicode": "1f47b",
+        "url": "./emojis/Smileys/ghost_1f47b.webp"
+    },
+    {
+        "id": "emoji_8qjf41yai",
+        "name": "alien_1f47d",
+        "category": "Smileys",
+        "unicode": "1f47d",
+        "url": "./emojis/Smileys/alien_1f47d.webp"
+    },
+    {
+        "id": "emoji_c01f6f9f3",
+        "name": "alien-monster_1f47e",
+        "category": "Smileys",
+        "unicode": "1f47e",
+        "url": "./emojis/Smileys/alien-monster_1f47e.webp"
+    },
+    {
+        "id": "emoji_sxupu4g2f",
+        "name": "robot_1f916",
+        "category": "Smileys",
+        "unicode": "1f916",
+        "url": "./emojis/Smileys/robot_1f916.webp"
+    },
+    {
+        "id": "emoji_2er1bayto",
+        "name": "grinning-cat_1f63a",
+        "category": "Smileys",
+        "unicode": "1f63a",
+        "url": "./emojis/Smileys/grinning-cat_1f63a.webp"
+    },
+    {
+        "id": "emoji_nrlixzd65",
+        "name": "grinning-cat-with-smiling-eyes_1f638",
+        "category": "Smileys",
+        "unicode": "1f638",
+        "url": "./emojis/Smileys/grinning-cat-with-smiling-eyes_1f638.webp"
+    },
+    {
+        "id": "emoji_nqlv0lxx2",
+        "name": "cat-with-tears-of-joy_1f639",
+        "category": "Smileys",
+        "unicode": "1f639",
+        "url": "./emojis/Smileys/cat-with-tears-of-joy_1f639.webp"
+    },
+    {
+        "id": "emoji_bq7ftdkck",
+        "name": "smiling-cat-with-heart-eyes_1f63b",
+        "category": "Smileys",
+        "unicode": "1f63b",
+        "url": "./emojis/Smileys/smiling-cat-with-heart-eyes_1f63b.webp"
+    },
+    {
+        "id": "emoji_rmxbyl6rz",
+        "name": "cat-with-wry-smile_1f63c",
+        "category": "Smileys",
+        "unicode": "1f63c",
+        "url": "./emojis/Smileys/cat-with-wry-smile_1f63c.webp"
+    },
+    {
+        "id": "emoji_inektroxc",
+        "name": "kissing-cat_1f63d",
+        "category": "Smileys",
+        "unicode": "1f63d",
+        "url": "./emojis/Smileys/kissing-cat_1f63d.webp"
+    },
+    {
+        "id": "emoji_e4yyem2m6",
+        "name": "weary-cat_1f640",
+        "category": "Smileys",
+        "unicode": "1f640",
+        "url": "./emojis/Smileys/weary-cat_1f640.webp"
+    },
+    {
+        "id": "emoji_e0tht7r9l",
+        "name": "crying-cat_1f63f",
+        "category": "Smileys",
+        "unicode": "1f63f",
+        "url": "./emojis/Smileys/crying-cat_1f63f.webp"
+    },
+    {
+        "id": "emoji_ievsnr27m",
+        "name": "pouting-cat_1f63e",
+        "category": "Smileys",
+        "unicode": "1f63e",
+        "url": "./emojis/Smileys/pouting-cat_1f63e.webp"
+    },
+    {
+        "id": "emoji_tmg6p7j7j",
+        "name": "see-no-evil-monkey_1f648",
+        "category": "Smileys",
+        "unicode": "1f648",
+        "url": "./emojis/Smileys/see-no-evil-monkey_1f648.webp"
+    },
+    {
+        "id": "emoji_23u0isuia",
+        "name": "hear-no-evil-monkey_1f649",
+        "category": "Smileys",
+        "unicode": "1f649",
+        "url": "./emojis/Smileys/hear-no-evil-monkey_1f649.webp"
+    },
+    {
+        "id": "emoji_42moi5ohl",
+        "name": "speak-no-evil-monkey_1f64a",
+        "category": "Smileys",
+        "unicode": "1f64a",
+        "url": "./emojis/Smileys/speak-no-evil-monkey_1f64a.webp"
+    }
+]

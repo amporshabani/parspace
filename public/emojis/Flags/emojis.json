@@ -1,0 +1,1885 @@
+[
+    {
+        "id": "emoji_9a7tbtu39",
+        "name": "chequered-flag_1f3c1",
+        "category": "Flags",
+        "unicode": "1f3c1",
+        "url": "./emojis/Flags/chequered-flag_1f3c1.webp"
+    },
+    {
+        "id": "emoji_od3ef9e7c",
+        "name": "triangular-flag_1f6a9",
+        "category": "Flags",
+        "unicode": "1f6a9",
+        "url": "./emojis/Flags/triangular-flag_1f6a9.webp"
+    },
+    {
+        "id": "emoji_k7qcf6xj9",
+        "name": "crossed-flags_1f38c",
+        "category": "Flags",
+        "unicode": "1f38c",
+        "url": "./emojis/Flags/crossed-flags_1f38c.webp"
+    },
+    {
+        "id": "emoji_9nled9oni",
+        "name": "black-flag_1f3f4",
+        "category": "Flags",
+        "unicode": "1f3f4",
+        "url": "./emojis/Flags/black-flag_1f3f4.webp"
+    },
+    {
+        "id": "emoji_zj5ftc9j5",
+        "name": "white-flag_1f3f3-fe0f",
+        "category": "Flags",
+        "unicode": "1f3f3-fe0f",
+        "url": "./emojis/Flags/white-flag_1f3f3-fe0f.webp"
+    },
+    {
+        "id": "emoji_2e1cp1h5h",
+        "name": "rainbow-flag_1f3f3-fe0f-200d-1f308",
+        "category": "Flags",
+        "unicode": "1f3f3-fe0f-200d-1f308",
+        "url": "./emojis/Flags/rainbow-flag_1f3f3-fe0f-200d-1f308.webp"
+    },
+    {
+        "id": "emoji_ooop9qztj",
+        "name": "transgender-flag_1f3f3-fe0f-200d-26a7-fe0f",
+        "category": "Flags",
+        "unicode": "1f3f3-fe0f-200d-26a7-fe0f",
+        "url": "./emojis/Flags/transgender-flag_1f3f3-fe0f-200d-26a7-fe0f.webp"
+    },
+    {
+        "id": "emoji_o8jbfcqtp",
+        "name": "pirate-flag_1f3f4-200d-2620-fe0f",
+        "category": "Flags",
+        "unicode": "1f3f4-200d-2620-fe0f",
+        "url": "./emojis/Flags/pirate-flag_1f3f4-200d-2620-fe0f.webp"
+    },
+    {
+        "id": "emoji_mddxdnm3p",
+        "name": "flag-ascension-island_1f1e6-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1e8",
+        "url": "./emojis/Flags/flag-ascension-island_1f1e6-1f1e8.webp"
+    },
+    {
+        "id": "emoji_8y736a2av",
+        "name": "flag-andorra_1f1e6-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1e9",
+        "url": "./emojis/Flags/flag-andorra_1f1e6-1f1e9.webp"
+    },
+    {
+        "id": "emoji_i5z0r8wx2",
+        "name": "flag-united-arab-emirates_1f1e6-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1ea",
+        "url": "./emojis/Flags/flag-united-arab-emirates_1f1e6-1f1ea.webp"
+    },
+    {
+        "id": "emoji_i2du4u9pn",
+        "name": "flag-afghanistan_1f1e6-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1eb",
+        "url": "./emojis/Flags/flag-afghanistan_1f1e6-1f1eb.webp"
+    },
+    {
+        "id": "emoji_ync5v1jaz",
+        "name": "flag-antigua-barbuda_1f1e6-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1ec",
+        "url": "./emojis/Flags/flag-antigua-barbuda_1f1e6-1f1ec.webp"
+    },
+    {
+        "id": "emoji_acpjne6vk",
+        "name": "flag-anguilla_1f1e6-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1ee",
+        "url": "./emojis/Flags/flag-anguilla_1f1e6-1f1ee.webp"
+    },
+    {
+        "id": "emoji_ncy11xp4l",
+        "name": "flag-albania_1f1e6-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f1",
+        "url": "./emojis/Flags/flag-albania_1f1e6-1f1f1.webp"
+    },
+    {
+        "id": "emoji_iw1jiqpzx",
+        "name": "flag-armenia_1f1e6-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f2",
+        "url": "./emojis/Flags/flag-armenia_1f1e6-1f1f2.webp"
+    },
+    {
+        "id": "emoji_2zd8l1731",
+        "name": "flag-angola_1f1e6-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f4",
+        "url": "./emojis/Flags/flag-angola_1f1e6-1f1f4.webp"
+    },
+    {
+        "id": "emoji_pz6k7sw1p",
+        "name": "flag-antarctica_1f1e6-1f1f6",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f6",
+        "url": "./emojis/Flags/flag-antarctica_1f1e6-1f1f6.webp"
+    },
+    {
+        "id": "emoji_yrm2zmp3g",
+        "name": "flag-argentina_1f1e6-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f7",
+        "url": "./emojis/Flags/flag-argentina_1f1e6-1f1f7.webp"
+    },
+    {
+        "id": "emoji_raesbtg4b",
+        "name": "flag-american-samoa_1f1e6-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f8",
+        "url": "./emojis/Flags/flag-american-samoa_1f1e6-1f1f8.webp"
+    },
+    {
+        "id": "emoji_8d3gqcsx1",
+        "name": "flag-austria_1f1e6-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1f9",
+        "url": "./emojis/Flags/flag-austria_1f1e6-1f1f9.webp"
+    },
+    {
+        "id": "emoji_3i4gqgzlu",
+        "name": "flag-australia_1f1e6-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1fa",
+        "url": "./emojis/Flags/flag-australia_1f1e6-1f1fa.webp"
+    },
+    {
+        "id": "emoji_kdhx44od3",
+        "name": "flag-aruba_1f1e6-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1fc",
+        "url": "./emojis/Flags/flag-aruba_1f1e6-1f1fc.webp"
+    },
+    {
+        "id": "emoji_sw7er3fv6",
+        "name": "flag-aland-islands_1f1e6-1f1fd",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1fd",
+        "url": "./emojis/Flags/flag-aland-islands_1f1e6-1f1fd.webp"
+    },
+    {
+        "id": "emoji_b3rlyrrzt",
+        "name": "flag-azerbaijan_1f1e6-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1e6-1f1ff",
+        "url": "./emojis/Flags/flag-azerbaijan_1f1e6-1f1ff.webp"
+    },
+    {
+        "id": "emoji_p4wiczr8r",
+        "name": "flag-bosnia-herzegovina_1f1e7-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1e6",
+        "url": "./emojis/Flags/flag-bosnia-herzegovina_1f1e7-1f1e6.webp"
+    },
+    {
+        "id": "emoji_j7ge7lur1",
+        "name": "flag-barbados_1f1e7-1f1e7",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1e7",
+        "url": "./emojis/Flags/flag-barbados_1f1e7-1f1e7.webp"
+    },
+    {
+        "id": "emoji_jtt0bzngt",
+        "name": "flag-bangladesh_1f1e7-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1e9",
+        "url": "./emojis/Flags/flag-bangladesh_1f1e7-1f1e9.webp"
+    },
+    {
+        "id": "emoji_5vbsc7h07",
+        "name": "flag-belgium_1f1e7-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ea",
+        "url": "./emojis/Flags/flag-belgium_1f1e7-1f1ea.webp"
+    },
+    {
+        "id": "emoji_c7pf4d3vi",
+        "name": "flag-burkina-faso_1f1e7-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1eb",
+        "url": "./emojis/Flags/flag-burkina-faso_1f1e7-1f1eb.webp"
+    },
+    {
+        "id": "emoji_w93xch6pt",
+        "name": "flag-bulgaria_1f1e7-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ec",
+        "url": "./emojis/Flags/flag-bulgaria_1f1e7-1f1ec.webp"
+    },
+    {
+        "id": "emoji_9lgajum52",
+        "name": "flag-bahrain_1f1e7-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ed",
+        "url": "./emojis/Flags/flag-bahrain_1f1e7-1f1ed.webp"
+    },
+    {
+        "id": "emoji_p6o7x98pz",
+        "name": "flag-burundi_1f1e7-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ee",
+        "url": "./emojis/Flags/flag-burundi_1f1e7-1f1ee.webp"
+    },
+    {
+        "id": "emoji_j5qa3i0zx",
+        "name": "flag-benin_1f1e7-1f1ef",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ef",
+        "url": "./emojis/Flags/flag-benin_1f1e7-1f1ef.webp"
+    },
+    {
+        "id": "emoji_pzg6ocfx6",
+        "name": "flag-st-barthelemy_1f1e7-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f1",
+        "url": "./emojis/Flags/flag-st-barthelemy_1f1e7-1f1f1.webp"
+    },
+    {
+        "id": "emoji_ejbtmrpbi",
+        "name": "flag-bermuda_1f1e7-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f2",
+        "url": "./emojis/Flags/flag-bermuda_1f1e7-1f1f2.webp"
+    },
+    {
+        "id": "emoji_2b1njwuic",
+        "name": "flag-brunei_1f1e7-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f3",
+        "url": "./emojis/Flags/flag-brunei_1f1e7-1f1f3.webp"
+    },
+    {
+        "id": "emoji_2hrhafgws",
+        "name": "flag-bolivia_1f1e7-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f4",
+        "url": "./emojis/Flags/flag-bolivia_1f1e7-1f1f4.webp"
+    },
+    {
+        "id": "emoji_9pbu2sj58",
+        "name": "flag-caribbean-netherlands_1f1e7-1f1f6",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f6",
+        "url": "./emojis/Flags/flag-caribbean-netherlands_1f1e7-1f1f6.webp"
+    },
+    {
+        "id": "emoji_tamvhsp52",
+        "name": "flag-brazil_1f1e7-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f7",
+        "url": "./emojis/Flags/flag-brazil_1f1e7-1f1f7.webp"
+    },
+    {
+        "id": "emoji_m9aa9quvl",
+        "name": "flag-bahamas_1f1e7-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f8",
+        "url": "./emojis/Flags/flag-bahamas_1f1e7-1f1f8.webp"
+    },
+    {
+        "id": "emoji_dubo8zbrn",
+        "name": "flag-bhutan_1f1e7-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1f9",
+        "url": "./emojis/Flags/flag-bhutan_1f1e7-1f1f9.webp"
+    },
+    {
+        "id": "emoji_971cu28vp",
+        "name": "flag-bouvet-island_1f1e7-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1fb",
+        "url": "./emojis/Flags/flag-bouvet-island_1f1e7-1f1fb.webp"
+    },
+    {
+        "id": "emoji_athelu0kz",
+        "name": "flag-botswana_1f1e7-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1fc",
+        "url": "./emojis/Flags/flag-botswana_1f1e7-1f1fc.webp"
+    },
+    {
+        "id": "emoji_u91eg71sf",
+        "name": "flag-belarus_1f1e7-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1fe",
+        "url": "./emojis/Flags/flag-belarus_1f1e7-1f1fe.webp"
+    },
+    {
+        "id": "emoji_yqher394t",
+        "name": "flag-belize_1f1e7-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1e7-1f1ff",
+        "url": "./emojis/Flags/flag-belize_1f1e7-1f1ff.webp"
+    },
+    {
+        "id": "emoji_hkxqnkynm",
+        "name": "flag-canada_1f1e8-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1e6",
+        "url": "./emojis/Flags/flag-canada_1f1e8-1f1e6.webp"
+    },
+    {
+        "id": "emoji_ro1peubia",
+        "name": "flag-cocos-keeling-islands_1f1e8-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1e8",
+        "url": "./emojis/Flags/flag-cocos-keeling-islands_1f1e8-1f1e8.webp"
+    },
+    {
+        "id": "emoji_3j0hzh45r",
+        "name": "flag-congo-kinshasa_1f1e8-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1e9",
+        "url": "./emojis/Flags/flag-congo-kinshasa_1f1e8-1f1e9.webp"
+    },
+    {
+        "id": "emoji_hkt7q2wt1",
+        "name": "flag-central-african-republic_1f1e8-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1eb",
+        "url": "./emojis/Flags/flag-central-african-republic_1f1e8-1f1eb.webp"
+    },
+    {
+        "id": "emoji_t3wea17lx",
+        "name": "flag-congo-brazzaville_1f1e8-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1ec",
+        "url": "./emojis/Flags/flag-congo-brazzaville_1f1e8-1f1ec.webp"
+    },
+    {
+        "id": "emoji_ox6gfntmj",
+        "name": "flag-switzerland_1f1e8-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1ed",
+        "url": "./emojis/Flags/flag-switzerland_1f1e8-1f1ed.webp"
+    },
+    {
+        "id": "emoji_7vl6dv1zq",
+        "name": "flag-cote-divoire_1f1e8-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1ee",
+        "url": "./emojis/Flags/flag-cote-divoire_1f1e8-1f1ee.webp"
+    },
+    {
+        "id": "emoji_b73kryyj8",
+        "name": "flag-cook-islands_1f1e8-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f0",
+        "url": "./emojis/Flags/flag-cook-islands_1f1e8-1f1f0.webp"
+    },
+    {
+        "id": "emoji_hmg2zwgg4",
+        "name": "flag-chile_1f1e8-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f1",
+        "url": "./emojis/Flags/flag-chile_1f1e8-1f1f1.webp"
+    },
+    {
+        "id": "emoji_j5c4rp9z9",
+        "name": "flag-cameroon_1f1e8-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f2",
+        "url": "./emojis/Flags/flag-cameroon_1f1e8-1f1f2.webp"
+    },
+    {
+        "id": "emoji_bii2m8vqn",
+        "name": "flag-china_1f1e8-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f3",
+        "url": "./emojis/Flags/flag-china_1f1e8-1f1f3.webp"
+    },
+    {
+        "id": "emoji_fjxof08a6",
+        "name": "flag-colombia_1f1e8-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f4",
+        "url": "./emojis/Flags/flag-colombia_1f1e8-1f1f4.webp"
+    },
+    {
+        "id": "emoji_fpsc38tm3",
+        "name": "flag-clipperton-island_1f1e8-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f5",
+        "url": "./emojis/Flags/flag-clipperton-island_1f1e8-1f1f5.webp"
+    },
+    {
+        "id": "emoji_bvepme1be",
+        "name": "flag-costa-rica_1f1e8-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1f7",
+        "url": "./emojis/Flags/flag-costa-rica_1f1e8-1f1f7.webp"
+    },
+    {
+        "id": "emoji_2ywfhvfyf",
+        "name": "flag-cuba_1f1e8-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1fa",
+        "url": "./emojis/Flags/flag-cuba_1f1e8-1f1fa.webp"
+    },
+    {
+        "id": "emoji_11szprqep",
+        "name": "flag-cape-verde_1f1e8-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1fb",
+        "url": "./emojis/Flags/flag-cape-verde_1f1e8-1f1fb.webp"
+    },
+    {
+        "id": "emoji_6tkez9p48",
+        "name": "flag-curacao_1f1e8-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1fc",
+        "url": "./emojis/Flags/flag-curacao_1f1e8-1f1fc.webp"
+    },
+    {
+        "id": "emoji_s38bbz8ft",
+        "name": "flag-christmas-island_1f1e8-1f1fd",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1fd",
+        "url": "./emojis/Flags/flag-christmas-island_1f1e8-1f1fd.webp"
+    },
+    {
+        "id": "emoji_dljrwcvrp",
+        "name": "flag-cyprus_1f1e8-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1fe",
+        "url": "./emojis/Flags/flag-cyprus_1f1e8-1f1fe.webp"
+    },
+    {
+        "id": "emoji_ya2d57913",
+        "name": "flag-czechia_1f1e8-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1e8-1f1ff",
+        "url": "./emojis/Flags/flag-czechia_1f1e8-1f1ff.webp"
+    },
+    {
+        "id": "emoji_dnb6r310z",
+        "name": "flag-germany_1f1e9-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1ea",
+        "url": "./emojis/Flags/flag-germany_1f1e9-1f1ea.webp"
+    },
+    {
+        "id": "emoji_voqgj9eih",
+        "name": "flag-diego-garcia_1f1e9-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1ec",
+        "url": "./emojis/Flags/flag-diego-garcia_1f1e9-1f1ec.webp"
+    },
+    {
+        "id": "emoji_bd6hh183p",
+        "name": "flag-djibouti_1f1e9-1f1ef",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1ef",
+        "url": "./emojis/Flags/flag-djibouti_1f1e9-1f1ef.webp"
+    },
+    {
+        "id": "emoji_dcgdhc12u",
+        "name": "flag-denmark_1f1e9-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1f0",
+        "url": "./emojis/Flags/flag-denmark_1f1e9-1f1f0.webp"
+    },
+    {
+        "id": "emoji_yfyiog1sy",
+        "name": "flag-dominica_1f1e9-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1f2",
+        "url": "./emojis/Flags/flag-dominica_1f1e9-1f1f2.webp"
+    },
+    {
+        "id": "emoji_sqo2vuu8k",
+        "name": "flag-dominican-republic_1f1e9-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1f4",
+        "url": "./emojis/Flags/flag-dominican-republic_1f1e9-1f1f4.webp"
+    },
+    {
+        "id": "emoji_06fjuhnn5",
+        "name": "flag-algeria_1f1e9-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1e9-1f1ff",
+        "url": "./emojis/Flags/flag-algeria_1f1e9-1f1ff.webp"
+    },
+    {
+        "id": "emoji_1trivq9tz",
+        "name": "flag-ceuta-melilla_1f1ea-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1e6",
+        "url": "./emojis/Flags/flag-ceuta-melilla_1f1ea-1f1e6.webp"
+    },
+    {
+        "id": "emoji_0kpsotp4a",
+        "name": "flag-ecuador_1f1ea-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1e8",
+        "url": "./emojis/Flags/flag-ecuador_1f1ea-1f1e8.webp"
+    },
+    {
+        "id": "emoji_omfinhuhn",
+        "name": "flag-estonia_1f1ea-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1ea",
+        "url": "./emojis/Flags/flag-estonia_1f1ea-1f1ea.webp"
+    },
+    {
+        "id": "emoji_ba3tev80n",
+        "name": "flag-egypt_1f1ea-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1ec",
+        "url": "./emojis/Flags/flag-egypt_1f1ea-1f1ec.webp"
+    },
+    {
+        "id": "emoji_6l4q6ok5o",
+        "name": "flag-western-sahara_1f1ea-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1ed",
+        "url": "./emojis/Flags/flag-western-sahara_1f1ea-1f1ed.webp"
+    },
+    {
+        "id": "emoji_buwh8xyhr",
+        "name": "flag-eritrea_1f1ea-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1f7",
+        "url": "./emojis/Flags/flag-eritrea_1f1ea-1f1f7.webp"
+    },
+    {
+        "id": "emoji_5fzwd78ra",
+        "name": "flag-spain_1f1ea-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1f8",
+        "url": "./emojis/Flags/flag-spain_1f1ea-1f1f8.webp"
+    },
+    {
+        "id": "emoji_hvlhrw6yl",
+        "name": "flag-ethiopia_1f1ea-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1f9",
+        "url": "./emojis/Flags/flag-ethiopia_1f1ea-1f1f9.webp"
+    },
+    {
+        "id": "emoji_wpke0qlql",
+        "name": "flag-european-union_1f1ea-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1ea-1f1fa",
+        "url": "./emojis/Flags/flag-european-union_1f1ea-1f1fa.webp"
+    },
+    {
+        "id": "emoji_pl1yyihiu",
+        "name": "flag-finland_1f1eb-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1ee",
+        "url": "./emojis/Flags/flag-finland_1f1eb-1f1ee.webp"
+    },
+    {
+        "id": "emoji_ozyha19bg",
+        "name": "flag-fiji_1f1eb-1f1ef",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1ef",
+        "url": "./emojis/Flags/flag-fiji_1f1eb-1f1ef.webp"
+    },
+    {
+        "id": "emoji_l7ah1eaho",
+        "name": "flag-falkland-islands_1f1eb-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1f0",
+        "url": "./emojis/Flags/flag-falkland-islands_1f1eb-1f1f0.webp"
+    },
+    {
+        "id": "emoji_mumtkkv9b",
+        "name": "flag-micronesia_1f1eb-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1f2",
+        "url": "./emojis/Flags/flag-micronesia_1f1eb-1f1f2.webp"
+    },
+    {
+        "id": "emoji_zfjqo0p0b",
+        "name": "flag-faroe-islands_1f1eb-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1f4",
+        "url": "./emojis/Flags/flag-faroe-islands_1f1eb-1f1f4.webp"
+    },
+    {
+        "id": "emoji_lxuaorx4x",
+        "name": "flag-france_1f1eb-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1eb-1f1f7",
+        "url": "./emojis/Flags/flag-france_1f1eb-1f1f7.webp"
+    },
+    {
+        "id": "emoji_t6jucocpw",
+        "name": "flag-gabon_1f1ec-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1e6",
+        "url": "./emojis/Flags/flag-gabon_1f1ec-1f1e6.webp"
+    },
+    {
+        "id": "emoji_rrf373lvs",
+        "name": "flag-united-kingdom_1f1ec-1f1e7",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1e7",
+        "url": "./emojis/Flags/flag-united-kingdom_1f1ec-1f1e7.webp"
+    },
+    {
+        "id": "emoji_sp2i0t2iw",
+        "name": "flag-grenada_1f1ec-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1e9",
+        "url": "./emojis/Flags/flag-grenada_1f1ec-1f1e9.webp"
+    },
+    {
+        "id": "emoji_xvdvel63h",
+        "name": "flag-georgia_1f1ec-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1ea",
+        "url": "./emojis/Flags/flag-georgia_1f1ec-1f1ea.webp"
+    },
+    {
+        "id": "emoji_1kleyx4ev",
+        "name": "flag-french-guiana_1f1ec-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1eb",
+        "url": "./emojis/Flags/flag-french-guiana_1f1ec-1f1eb.webp"
+    },
+    {
+        "id": "emoji_wncmgistl",
+        "name": "flag-guernsey_1f1ec-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1ec",
+        "url": "./emojis/Flags/flag-guernsey_1f1ec-1f1ec.webp"
+    },
+    {
+        "id": "emoji_h6bmjfnjd",
+        "name": "flag-ghana_1f1ec-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1ed",
+        "url": "./emojis/Flags/flag-ghana_1f1ec-1f1ed.webp"
+    },
+    {
+        "id": "emoji_ja4u21ue6",
+        "name": "flag-gibraltar_1f1ec-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1ee",
+        "url": "./emojis/Flags/flag-gibraltar_1f1ec-1f1ee.webp"
+    },
+    {
+        "id": "emoji_a7793fpo0",
+        "name": "flag-greenland_1f1ec-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f1",
+        "url": "./emojis/Flags/flag-greenland_1f1ec-1f1f1.webp"
+    },
+    {
+        "id": "emoji_f7cx84jmr",
+        "name": "flag-gambia_1f1ec-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f2",
+        "url": "./emojis/Flags/flag-gambia_1f1ec-1f1f2.webp"
+    },
+    {
+        "id": "emoji_mw9wkkd9q",
+        "name": "flag-guinea_1f1ec-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f3",
+        "url": "./emojis/Flags/flag-guinea_1f1ec-1f1f3.webp"
+    },
+    {
+        "id": "emoji_cmtvcsv2k",
+        "name": "flag-guadeloupe_1f1ec-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f5",
+        "url": "./emojis/Flags/flag-guadeloupe_1f1ec-1f1f5.webp"
+    },
+    {
+        "id": "emoji_xkxc4zjgu",
+        "name": "flag-equatorial-guinea_1f1ec-1f1f6",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f6",
+        "url": "./emojis/Flags/flag-equatorial-guinea_1f1ec-1f1f6.webp"
+    },
+    {
+        "id": "emoji_xo71yxjwh",
+        "name": "flag-greece_1f1ec-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f7",
+        "url": "./emojis/Flags/flag-greece_1f1ec-1f1f7.webp"
+    },
+    {
+        "id": "emoji_a0tdvcl77",
+        "name": "flag-south-georgia-south-sandwich-islands_1f1ec-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f8",
+        "url": "./emojis/Flags/flag-south-georgia-south-sandwich-islands_1f1ec-1f1f8.webp"
+    },
+    {
+        "id": "emoji_mn0hqh836",
+        "name": "flag-guatemala_1f1ec-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1f9",
+        "url": "./emojis/Flags/flag-guatemala_1f1ec-1f1f9.webp"
+    },
+    {
+        "id": "emoji_ps0h5zvfz",
+        "name": "flag-guam_1f1ec-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1fa",
+        "url": "./emojis/Flags/flag-guam_1f1ec-1f1fa.webp"
+    },
+    {
+        "id": "emoji_8ymufob8m",
+        "name": "flag-guinea-bissau_1f1ec-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1fc",
+        "url": "./emojis/Flags/flag-guinea-bissau_1f1ec-1f1fc.webp"
+    },
+    {
+        "id": "emoji_g5dstiocq",
+        "name": "flag-guyana_1f1ec-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1ec-1f1fe",
+        "url": "./emojis/Flags/flag-guyana_1f1ec-1f1fe.webp"
+    },
+    {
+        "id": "emoji_dzcc6pgky",
+        "name": "flag-hong-kong-sar-china_1f1ed-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1f0",
+        "url": "./emojis/Flags/flag-hong-kong-sar-china_1f1ed-1f1f0.webp"
+    },
+    {
+        "id": "emoji_uo77ee62x",
+        "name": "flag-heard-mcdonald-islands_1f1ed-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1f2",
+        "url": "./emojis/Flags/flag-heard-mcdonald-islands_1f1ed-1f1f2.webp"
+    },
+    {
+        "id": "emoji_7ffrtz0sp",
+        "name": "flag-honduras_1f1ed-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1f3",
+        "url": "./emojis/Flags/flag-honduras_1f1ed-1f1f3.webp"
+    },
+    {
+        "id": "emoji_2qjx98j13",
+        "name": "flag-croatia_1f1ed-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1f7",
+        "url": "./emojis/Flags/flag-croatia_1f1ed-1f1f7.webp"
+    },
+    {
+        "id": "emoji_gwepswrck",
+        "name": "flag-haiti_1f1ed-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1f9",
+        "url": "./emojis/Flags/flag-haiti_1f1ed-1f1f9.webp"
+    },
+    {
+        "id": "emoji_h5sh20ouw",
+        "name": "flag-hungary_1f1ed-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1ed-1f1fa",
+        "url": "./emojis/Flags/flag-hungary_1f1ed-1f1fa.webp"
+    },
+    {
+        "id": "emoji_3k86usdv8",
+        "name": "flag-canary-islands_1f1ee-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1e8",
+        "url": "./emojis/Flags/flag-canary-islands_1f1ee-1f1e8.webp"
+    },
+    {
+        "id": "emoji_mz43rl1a2",
+        "name": "flag-indonesia_1f1ee-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1e9",
+        "url": "./emojis/Flags/flag-indonesia_1f1ee-1f1e9.webp"
+    },
+    {
+        "id": "emoji_31cgkkrbt",
+        "name": "flag-ireland_1f1ee-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1ea",
+        "url": "./emojis/Flags/flag-ireland_1f1ee-1f1ea.webp"
+    },
+    {
+        "id": "emoji_6hudj9y1b",
+        "name": "flag-israel_1f1ee-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f1",
+        "url": "./emojis/Flags/flag-israel_1f1ee-1f1f1.webp"
+    },
+    {
+        "id": "emoji_nf80a9b4g",
+        "name": "flag-isle-of-man_1f1ee-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f2",
+        "url": "./emojis/Flags/flag-isle-of-man_1f1ee-1f1f2.webp"
+    },
+    {
+        "id": "emoji_taz5rbd9f",
+        "name": "flag-india_1f1ee-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f3",
+        "url": "./emojis/Flags/flag-india_1f1ee-1f1f3.webp"
+    },
+    {
+        "id": "emoji_9m2gp47c3",
+        "name": "flag-british-indian-ocean-territory_1f1ee-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f4",
+        "url": "./emojis/Flags/flag-british-indian-ocean-territory_1f1ee-1f1f4.webp"
+    },
+    {
+        "id": "emoji_p2na95u4x",
+        "name": "flag-iraq_1f1ee-1f1f6",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f6",
+        "url": "./emojis/Flags/flag-iraq_1f1ee-1f1f6.webp"
+    },
+    {
+        "id": "emoji_zhbi3oku0",
+        "name": "flag-iran_1f1ee-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f7",
+        "url": "./emojis/Flags/flag-iran_1f1ee-1f1f7.webp"
+    },
+    {
+        "id": "emoji_1ex3om0r2",
+        "name": "flag-iceland_1f1ee-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f8",
+        "url": "./emojis/Flags/flag-iceland_1f1ee-1f1f8.webp"
+    },
+    {
+        "id": "emoji_rehalvcvz",
+        "name": "flag-italy_1f1ee-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1ee-1f1f9",
+        "url": "./emojis/Flags/flag-italy_1f1ee-1f1f9.webp"
+    },
+    {
+        "id": "emoji_gu2qv9j0z",
+        "name": "flag-jersey_1f1ef-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1ef-1f1ea",
+        "url": "./emojis/Flags/flag-jersey_1f1ef-1f1ea.webp"
+    },
+    {
+        "id": "emoji_frvpn3pyk",
+        "name": "flag-jamaica_1f1ef-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1ef-1f1f2",
+        "url": "./emojis/Flags/flag-jamaica_1f1ef-1f1f2.webp"
+    },
+    {
+        "id": "emoji_kyfchb6cs",
+        "name": "flag-jordan_1f1ef-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1ef-1f1f4",
+        "url": "./emojis/Flags/flag-jordan_1f1ef-1f1f4.webp"
+    },
+    {
+        "id": "emoji_6ni9gaqwa",
+        "name": "flag-japan_1f1ef-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1ef-1f1f5",
+        "url": "./emojis/Flags/flag-japan_1f1ef-1f1f5.webp"
+    },
+    {
+        "id": "emoji_xg6du5jo0",
+        "name": "flag-kenya_1f1f0-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1ea",
+        "url": "./emojis/Flags/flag-kenya_1f1f0-1f1ea.webp"
+    },
+    {
+        "id": "emoji_wlj0d4m81",
+        "name": "flag-kyrgyzstan_1f1f0-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1ec",
+        "url": "./emojis/Flags/flag-kyrgyzstan_1f1f0-1f1ec.webp"
+    },
+    {
+        "id": "emoji_zrmejmak6",
+        "name": "flag-cambodia_1f1f0-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1ed",
+        "url": "./emojis/Flags/flag-cambodia_1f1f0-1f1ed.webp"
+    },
+    {
+        "id": "emoji_08rou4sbt",
+        "name": "flag-kiribati_1f1f0-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1ee",
+        "url": "./emojis/Flags/flag-kiribati_1f1f0-1f1ee.webp"
+    },
+    {
+        "id": "emoji_h7dgnsn8g",
+        "name": "flag-comoros_1f1f0-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1f2",
+        "url": "./emojis/Flags/flag-comoros_1f1f0-1f1f2.webp"
+    },
+    {
+        "id": "emoji_fokc214mj",
+        "name": "flag-st-kitts-nevis_1f1f0-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1f3",
+        "url": "./emojis/Flags/flag-st-kitts-nevis_1f1f0-1f1f3.webp"
+    },
+    {
+        "id": "emoji_2lfgz3hya",
+        "name": "flag-north-korea_1f1f0-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1f5",
+        "url": "./emojis/Flags/flag-north-korea_1f1f0-1f1f5.webp"
+    },
+    {
+        "id": "emoji_578er5i7x",
+        "name": "flag-south-korea_1f1f0-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1f7",
+        "url": "./emojis/Flags/flag-south-korea_1f1f0-1f1f7.webp"
+    },
+    {
+        "id": "emoji_86b0el29i",
+        "name": "flag-kuwait_1f1f0-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1fc",
+        "url": "./emojis/Flags/flag-kuwait_1f1f0-1f1fc.webp"
+    },
+    {
+        "id": "emoji_inahkdpgz",
+        "name": "flag-cayman-islands_1f1f0-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1fe",
+        "url": "./emojis/Flags/flag-cayman-islands_1f1f0-1f1fe.webp"
+    },
+    {
+        "id": "emoji_k2s45azgc",
+        "name": "flag-kazakhstan_1f1f0-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1f0-1f1ff",
+        "url": "./emojis/Flags/flag-kazakhstan_1f1f0-1f1ff.webp"
+    },
+    {
+        "id": "emoji_8dua8yfk0",
+        "name": "flag-laos_1f1f1-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1e6",
+        "url": "./emojis/Flags/flag-laos_1f1f1-1f1e6.webp"
+    },
+    {
+        "id": "emoji_ddr8s3tg3",
+        "name": "flag-lebanon_1f1f1-1f1e7",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1e7",
+        "url": "./emojis/Flags/flag-lebanon_1f1f1-1f1e7.webp"
+    },
+    {
+        "id": "emoji_ku3h849l4",
+        "name": "flag-st-lucia_1f1f1-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1e8",
+        "url": "./emojis/Flags/flag-st-lucia_1f1f1-1f1e8.webp"
+    },
+    {
+        "id": "emoji_f7v45qox4",
+        "name": "flag-liechtenstein_1f1f1-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1ee",
+        "url": "./emojis/Flags/flag-liechtenstein_1f1f1-1f1ee.webp"
+    },
+    {
+        "id": "emoji_ymjnx8bxu",
+        "name": "flag-sri-lanka_1f1f1-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1f0",
+        "url": "./emojis/Flags/flag-sri-lanka_1f1f1-1f1f0.webp"
+    },
+    {
+        "id": "emoji_ydaeo08d9",
+        "name": "flag-liberia_1f1f1-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1f7",
+        "url": "./emojis/Flags/flag-liberia_1f1f1-1f1f7.webp"
+    },
+    {
+        "id": "emoji_d683v2yq1",
+        "name": "flag-lesotho_1f1f1-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1f8",
+        "url": "./emojis/Flags/flag-lesotho_1f1f1-1f1f8.webp"
+    },
+    {
+        "id": "emoji_2aird9gaa",
+        "name": "flag-lithuania_1f1f1-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1f9",
+        "url": "./emojis/Flags/flag-lithuania_1f1f1-1f1f9.webp"
+    },
+    {
+        "id": "emoji_8dxpfvv65",
+        "name": "flag-luxembourg_1f1f1-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1fa",
+        "url": "./emojis/Flags/flag-luxembourg_1f1f1-1f1fa.webp"
+    },
+    {
+        "id": "emoji_5y3prfku4",
+        "name": "flag-latvia_1f1f1-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1fb",
+        "url": "./emojis/Flags/flag-latvia_1f1f1-1f1fb.webp"
+    },
+    {
+        "id": "emoji_iafck0m7u",
+        "name": "flag-libya_1f1f1-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1f1-1f1fe",
+        "url": "./emojis/Flags/flag-libya_1f1f1-1f1fe.webp"
+    },
+    {
+        "id": "emoji_lqr70k5ds",
+        "name": "flag-morocco_1f1f2-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1e6",
+        "url": "./emojis/Flags/flag-morocco_1f1f2-1f1e6.webp"
+    },
+    {
+        "id": "emoji_zqc5uu8du",
+        "name": "flag-monaco_1f1f2-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1e8",
+        "url": "./emojis/Flags/flag-monaco_1f1f2-1f1e8.webp"
+    },
+    {
+        "id": "emoji_c7ovciwqj",
+        "name": "flag-moldova_1f1f2-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1e9",
+        "url": "./emojis/Flags/flag-moldova_1f1f2-1f1e9.webp"
+    },
+    {
+        "id": "emoji_cw8pziav2",
+        "name": "flag-montenegro_1f1f2-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1ea",
+        "url": "./emojis/Flags/flag-montenegro_1f1f2-1f1ea.webp"
+    },
+    {
+        "id": "emoji_b8m7ox32g",
+        "name": "flag-st-martin_1f1f2-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1eb",
+        "url": "./emojis/Flags/flag-st-martin_1f1f2-1f1eb.webp"
+    },
+    {
+        "id": "emoji_no77tyzvf",
+        "name": "flag-madagascar_1f1f2-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1ec",
+        "url": "./emojis/Flags/flag-madagascar_1f1f2-1f1ec.webp"
+    },
+    {
+        "id": "emoji_j00awrejd",
+        "name": "flag-marshall-islands_1f1f2-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1ed",
+        "url": "./emojis/Flags/flag-marshall-islands_1f1f2-1f1ed.webp"
+    },
+    {
+        "id": "emoji_64sw5npv7",
+        "name": "flag-north-macedonia_1f1f2-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f0",
+        "url": "./emojis/Flags/flag-north-macedonia_1f1f2-1f1f0.webp"
+    },
+    {
+        "id": "emoji_mvlvp9rwx",
+        "name": "flag-mali_1f1f2-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f1",
+        "url": "./emojis/Flags/flag-mali_1f1f2-1f1f1.webp"
+    },
+    {
+        "id": "emoji_3lw9saxy9",
+        "name": "flag-myanmar-burma_1f1f2-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f2",
+        "url": "./emojis/Flags/flag-myanmar-burma_1f1f2-1f1f2.webp"
+    },
+    {
+        "id": "emoji_yj93rc84a",
+        "name": "flag-mongolia_1f1f2-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f3",
+        "url": "./emojis/Flags/flag-mongolia_1f1f2-1f1f3.webp"
+    },
+    {
+        "id": "emoji_2i3payd7g",
+        "name": "flag-macao-sar-china_1f1f2-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f4",
+        "url": "./emojis/Flags/flag-macao-sar-china_1f1f2-1f1f4.webp"
+    },
+    {
+        "id": "emoji_9bpefufi1",
+        "name": "flag-northern-mariana-islands_1f1f2-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f5",
+        "url": "./emojis/Flags/flag-northern-mariana-islands_1f1f2-1f1f5.webp"
+    },
+    {
+        "id": "emoji_tub4urcj2",
+        "name": "flag-martinique_1f1f2-1f1f6",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f6",
+        "url": "./emojis/Flags/flag-martinique_1f1f2-1f1f6.webp"
+    },
+    {
+        "id": "emoji_hgm9upc8g",
+        "name": "flag-mauritania_1f1f2-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f7",
+        "url": "./emojis/Flags/flag-mauritania_1f1f2-1f1f7.webp"
+    },
+    {
+        "id": "emoji_2h7djdkei",
+        "name": "flag-montserrat_1f1f2-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f8",
+        "url": "./emojis/Flags/flag-montserrat_1f1f2-1f1f8.webp"
+    },
+    {
+        "id": "emoji_mbymrik21",
+        "name": "flag-malta_1f1f2-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1f9",
+        "url": "./emojis/Flags/flag-malta_1f1f2-1f1f9.webp"
+    },
+    {
+        "id": "emoji_wkzpvlszl",
+        "name": "flag-mauritius_1f1f2-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1fa",
+        "url": "./emojis/Flags/flag-mauritius_1f1f2-1f1fa.webp"
+    },
+    {
+        "id": "emoji_j88n2092l",
+        "name": "flag-maldives_1f1f2-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1fb",
+        "url": "./emojis/Flags/flag-maldives_1f1f2-1f1fb.webp"
+    },
+    {
+        "id": "emoji_ygcfyvle0",
+        "name": "flag-malawi_1f1f2-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1fc",
+        "url": "./emojis/Flags/flag-malawi_1f1f2-1f1fc.webp"
+    },
+    {
+        "id": "emoji_vgveh85ts",
+        "name": "flag-mexico_1f1f2-1f1fd",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1fd",
+        "url": "./emojis/Flags/flag-mexico_1f1f2-1f1fd.webp"
+    },
+    {
+        "id": "emoji_tjcfx08ol",
+        "name": "flag-malaysia_1f1f2-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1fe",
+        "url": "./emojis/Flags/flag-malaysia_1f1f2-1f1fe.webp"
+    },
+    {
+        "id": "emoji_g9j7sfzej",
+        "name": "flag-mozambique_1f1f2-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1f2-1f1ff",
+        "url": "./emojis/Flags/flag-mozambique_1f1f2-1f1ff.webp"
+    },
+    {
+        "id": "emoji_3o9whvr74",
+        "name": "flag-namibia_1f1f3-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1e6",
+        "url": "./emojis/Flags/flag-namibia_1f1f3-1f1e6.webp"
+    },
+    {
+        "id": "emoji_3jzlz1nwv",
+        "name": "flag-new-caledonia_1f1f3-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1e8",
+        "url": "./emojis/Flags/flag-new-caledonia_1f1f3-1f1e8.webp"
+    },
+    {
+        "id": "emoji_9t7jjuwb8",
+        "name": "flag-niger_1f1f3-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1ea",
+        "url": "./emojis/Flags/flag-niger_1f1f3-1f1ea.webp"
+    },
+    {
+        "id": "emoji_of5b9hc4m",
+        "name": "flag-norfolk-island_1f1f3-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1eb",
+        "url": "./emojis/Flags/flag-norfolk-island_1f1f3-1f1eb.webp"
+    },
+    {
+        "id": "emoji_w2ioswsba",
+        "name": "flag-nigeria_1f1f3-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1ec",
+        "url": "./emojis/Flags/flag-nigeria_1f1f3-1f1ec.webp"
+    },
+    {
+        "id": "emoji_h5f1qgsdr",
+        "name": "flag-nicaragua_1f1f3-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1ee",
+        "url": "./emojis/Flags/flag-nicaragua_1f1f3-1f1ee.webp"
+    },
+    {
+        "id": "emoji_43ijbsbk2",
+        "name": "flag-netherlands_1f1f3-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1f1",
+        "url": "./emojis/Flags/flag-netherlands_1f1f3-1f1f1.webp"
+    },
+    {
+        "id": "emoji_fn9n5j68a",
+        "name": "flag-norway_1f1f3-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1f4",
+        "url": "./emojis/Flags/flag-norway_1f1f3-1f1f4.webp"
+    },
+    {
+        "id": "emoji_x3uc2igwd",
+        "name": "flag-nepal_1f1f3-1f1f5",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1f5",
+        "url": "./emojis/Flags/flag-nepal_1f1f3-1f1f5.webp"
+    },
+    {
+        "id": "emoji_qcuyfamvq",
+        "name": "flag-nauru_1f1f3-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1f7",
+        "url": "./emojis/Flags/flag-nauru_1f1f3-1f1f7.webp"
+    },
+    {
+        "id": "emoji_4su64qefa",
+        "name": "flag-niue_1f1f3-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1fa",
+        "url": "./emojis/Flags/flag-niue_1f1f3-1f1fa.webp"
+    },
+    {
+        "id": "emoji_rq8omo4zx",
+        "name": "flag-new-zealand_1f1f3-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1f3-1f1ff",
+        "url": "./emojis/Flags/flag-new-zealand_1f1f3-1f1ff.webp"
+    },
+    {
+        "id": "emoji_xgokq6r7v",
+        "name": "flag-oman_1f1f4-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f4-1f1f2",
+        "url": "./emojis/Flags/flag-oman_1f1f4-1f1f2.webp"
+    },
+    {
+        "id": "emoji_syzdjcx2k",
+        "name": "flag-panama_1f1f5-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1e6",
+        "url": "./emojis/Flags/flag-panama_1f1f5-1f1e6.webp"
+    },
+    {
+        "id": "emoji_3kjhxskeh",
+        "name": "flag-peru_1f1f5-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1ea",
+        "url": "./emojis/Flags/flag-peru_1f1f5-1f1ea.webp"
+    },
+    {
+        "id": "emoji_ylebnqqw1",
+        "name": "flag-french-polynesia_1f1f5-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1eb",
+        "url": "./emojis/Flags/flag-french-polynesia_1f1f5-1f1eb.webp"
+    },
+    {
+        "id": "emoji_qdvs4xg23",
+        "name": "flag-papua-new-guinea_1f1f5-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1ec",
+        "url": "./emojis/Flags/flag-papua-new-guinea_1f1f5-1f1ec.webp"
+    },
+    {
+        "id": "emoji_4bj9exq0t",
+        "name": "flag-philippines_1f1f5-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1ed",
+        "url": "./emojis/Flags/flag-philippines_1f1f5-1f1ed.webp"
+    },
+    {
+        "id": "emoji_y9ywlgjfr",
+        "name": "flag-pakistan_1f1f5-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f0",
+        "url": "./emojis/Flags/flag-pakistan_1f1f5-1f1f0.webp"
+    },
+    {
+        "id": "emoji_jbvclhmkn",
+        "name": "flag-poland_1f1f5-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f1",
+        "url": "./emojis/Flags/flag-poland_1f1f5-1f1f1.webp"
+    },
+    {
+        "id": "emoji_k1is1ifkc",
+        "name": "flag-st-pierre-miquelon_1f1f5-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f2",
+        "url": "./emojis/Flags/flag-st-pierre-miquelon_1f1f5-1f1f2.webp"
+    },
+    {
+        "id": "emoji_4q1ezbt1k",
+        "name": "flag-pitcairn-islands_1f1f5-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f3",
+        "url": "./emojis/Flags/flag-pitcairn-islands_1f1f5-1f1f3.webp"
+    },
+    {
+        "id": "emoji_z5xzxlj6v",
+        "name": "flag-puerto-rico_1f1f5-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f7",
+        "url": "./emojis/Flags/flag-puerto-rico_1f1f5-1f1f7.webp"
+    },
+    {
+        "id": "emoji_8hq1grihl",
+        "name": "flag-palestinian-territories_1f1f5-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f8",
+        "url": "./emojis/Flags/flag-palestinian-territories_1f1f5-1f1f8.webp"
+    },
+    {
+        "id": "emoji_30h84pti1",
+        "name": "flag-portugal_1f1f5-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1f9",
+        "url": "./emojis/Flags/flag-portugal_1f1f5-1f1f9.webp"
+    },
+    {
+        "id": "emoji_rvuxyg5wk",
+        "name": "flag-palau_1f1f5-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1fc",
+        "url": "./emojis/Flags/flag-palau_1f1f5-1f1fc.webp"
+    },
+    {
+        "id": "emoji_174g7frag",
+        "name": "flag-paraguay_1f1f5-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1f5-1f1fe",
+        "url": "./emojis/Flags/flag-paraguay_1f1f5-1f1fe.webp"
+    },
+    {
+        "id": "emoji_vfjlmgxzl",
+        "name": "flag-qatar_1f1f6-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f6-1f1e6",
+        "url": "./emojis/Flags/flag-qatar_1f1f6-1f1e6.webp"
+    },
+    {
+        "id": "emoji_2o4s2os0v",
+        "name": "flag-reunion_1f1f7-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f7-1f1ea",
+        "url": "./emojis/Flags/flag-reunion_1f1f7-1f1ea.webp"
+    },
+    {
+        "id": "emoji_x771vlq2t",
+        "name": "flag-romania_1f1f7-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1f7-1f1f4",
+        "url": "./emojis/Flags/flag-romania_1f1f7-1f1f4.webp"
+    },
+    {
+        "id": "emoji_zilqrupsg",
+        "name": "flag-serbia_1f1f7-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1f7-1f1f8",
+        "url": "./emojis/Flags/flag-serbia_1f1f7-1f1f8.webp"
+    },
+    {
+        "id": "emoji_jav3f76vt",
+        "name": "flag-russia_1f1f7-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1f7-1f1fa",
+        "url": "./emojis/Flags/flag-russia_1f1f7-1f1fa.webp"
+    },
+    {
+        "id": "emoji_4sf9wmdpu",
+        "name": "flag-rwanda_1f1f7-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1f7-1f1fc",
+        "url": "./emojis/Flags/flag-rwanda_1f1f7-1f1fc.webp"
+    },
+    {
+        "id": "emoji_s5fbmpcpr",
+        "name": "flag-saudi-arabia_1f1f8-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1e6",
+        "url": "./emojis/Flags/flag-saudi-arabia_1f1f8-1f1e6.webp"
+    },
+    {
+        "id": "emoji_11veqt5v7",
+        "name": "flag-solomon-islands_1f1f8-1f1e7",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1e7",
+        "url": "./emojis/Flags/flag-solomon-islands_1f1f8-1f1e7.webp"
+    },
+    {
+        "id": "emoji_c71f2rb4l",
+        "name": "flag-seychelles_1f1f8-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1e8",
+        "url": "./emojis/Flags/flag-seychelles_1f1f8-1f1e8.webp"
+    },
+    {
+        "id": "emoji_q9krrddr5",
+        "name": "flag-sudan_1f1f8-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1e9",
+        "url": "./emojis/Flags/flag-sudan_1f1f8-1f1e9.webp"
+    },
+    {
+        "id": "emoji_azh1018yh",
+        "name": "flag-sweden_1f1f8-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ea",
+        "url": "./emojis/Flags/flag-sweden_1f1f8-1f1ea.webp"
+    },
+    {
+        "id": "emoji_uuq7f45yj",
+        "name": "flag-singapore_1f1f8-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ec",
+        "url": "./emojis/Flags/flag-singapore_1f1f8-1f1ec.webp"
+    },
+    {
+        "id": "emoji_01f1zmjwq",
+        "name": "flag-st-helena_1f1f8-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ed",
+        "url": "./emojis/Flags/flag-st-helena_1f1f8-1f1ed.webp"
+    },
+    {
+        "id": "emoji_g5xskhfy2",
+        "name": "flag-slovenia_1f1f8-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ee",
+        "url": "./emojis/Flags/flag-slovenia_1f1f8-1f1ee.webp"
+    },
+    {
+        "id": "emoji_8gmh50pz4",
+        "name": "flag-svalbard-jan-mayen_1f1f8-1f1ef",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ef",
+        "url": "./emojis/Flags/flag-svalbard-jan-mayen_1f1f8-1f1ef.webp"
+    },
+    {
+        "id": "emoji_qs3ug7o67",
+        "name": "flag-slovakia_1f1f8-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f0",
+        "url": "./emojis/Flags/flag-slovakia_1f1f8-1f1f0.webp"
+    },
+    {
+        "id": "emoji_r3ecf49p8",
+        "name": "flag-sierra-leone_1f1f8-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f1",
+        "url": "./emojis/Flags/flag-sierra-leone_1f1f8-1f1f1.webp"
+    },
+    {
+        "id": "emoji_6whmvxmxt",
+        "name": "flag-san-marino_1f1f8-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f2",
+        "url": "./emojis/Flags/flag-san-marino_1f1f8-1f1f2.webp"
+    },
+    {
+        "id": "emoji_c67yho20z",
+        "name": "flag-senegal_1f1f8-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f3",
+        "url": "./emojis/Flags/flag-senegal_1f1f8-1f1f3.webp"
+    },
+    {
+        "id": "emoji_eqglegr1h",
+        "name": "flag-somalia_1f1f8-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f4",
+        "url": "./emojis/Flags/flag-somalia_1f1f8-1f1f4.webp"
+    },
+    {
+        "id": "emoji_5domxkryk",
+        "name": "flag-suriname_1f1f8-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f7",
+        "url": "./emojis/Flags/flag-suriname_1f1f8-1f1f7.webp"
+    },
+    {
+        "id": "emoji_z4ue79uad",
+        "name": "flag-south-sudan_1f1f8-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f8",
+        "url": "./emojis/Flags/flag-south-sudan_1f1f8-1f1f8.webp"
+    },
+    {
+        "id": "emoji_9iwdciaxk",
+        "name": "flag-sao-tome-principe_1f1f8-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1f9",
+        "url": "./emojis/Flags/flag-sao-tome-principe_1f1f8-1f1f9.webp"
+    },
+    {
+        "id": "emoji_5ssjihjw1",
+        "name": "flag-el-salvador_1f1f8-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1fb",
+        "url": "./emojis/Flags/flag-el-salvador_1f1f8-1f1fb.webp"
+    },
+    {
+        "id": "emoji_lztmmfiz4",
+        "name": "flag-sint-maarten_1f1f8-1f1fd",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1fd",
+        "url": "./emojis/Flags/flag-sint-maarten_1f1f8-1f1fd.webp"
+    },
+    {
+        "id": "emoji_8596khp1q",
+        "name": "flag-syria_1f1f8-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1fe",
+        "url": "./emojis/Flags/flag-syria_1f1f8-1f1fe.webp"
+    },
+    {
+        "id": "emoji_ziovkguxx",
+        "name": "flag-eswatini_1f1f8-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1f8-1f1ff",
+        "url": "./emojis/Flags/flag-eswatini_1f1f8-1f1ff.webp"
+    },
+    {
+        "id": "emoji_5iehl54tr",
+        "name": "flag-tristan-da-cunha_1f1f9-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1e6",
+        "url": "./emojis/Flags/flag-tristan-da-cunha_1f1f9-1f1e6.webp"
+    },
+    {
+        "id": "emoji_o7p09veaj",
+        "name": "flag-turks-caicos-islands_1f1f9-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1e8",
+        "url": "./emojis/Flags/flag-turks-caicos-islands_1f1f9-1f1e8.webp"
+    },
+    {
+        "id": "emoji_6ru4ki3db",
+        "name": "flag-chad_1f1f9-1f1e9",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1e9",
+        "url": "./emojis/Flags/flag-chad_1f1f9-1f1e9.webp"
+    },
+    {
+        "id": "emoji_fiwz67xuu",
+        "name": "flag-french-southern-territories_1f1f9-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1eb",
+        "url": "./emojis/Flags/flag-french-southern-territories_1f1f9-1f1eb.webp"
+    },
+    {
+        "id": "emoji_vlo7bez0s",
+        "name": "flag-togo_1f1f9-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1ec",
+        "url": "./emojis/Flags/flag-togo_1f1f9-1f1ec.webp"
+    },
+    {
+        "id": "emoji_rf0klwu6z",
+        "name": "flag-thailand_1f1f9-1f1ed",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1ed",
+        "url": "./emojis/Flags/flag-thailand_1f1f9-1f1ed.webp"
+    },
+    {
+        "id": "emoji_zw6gl6l5e",
+        "name": "flag-tajikistan_1f1f9-1f1ef",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1ef",
+        "url": "./emojis/Flags/flag-tajikistan_1f1f9-1f1ef.webp"
+    },
+    {
+        "id": "emoji_4u9rk8btk",
+        "name": "flag-tokelau_1f1f9-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f0",
+        "url": "./emojis/Flags/flag-tokelau_1f1f9-1f1f0.webp"
+    },
+    {
+        "id": "emoji_24h65i34p",
+        "name": "flag-timor-leste_1f1f9-1f1f1",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f1",
+        "url": "./emojis/Flags/flag-timor-leste_1f1f9-1f1f1.webp"
+    },
+    {
+        "id": "emoji_3waxj12j6",
+        "name": "flag-turkmenistan_1f1f9-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f2",
+        "url": "./emojis/Flags/flag-turkmenistan_1f1f9-1f1f2.webp"
+    },
+    {
+        "id": "emoji_ve2cenwlu",
+        "name": "flag-tunisia_1f1f9-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f3",
+        "url": "./emojis/Flags/flag-tunisia_1f1f9-1f1f3.webp"
+    },
+    {
+        "id": "emoji_oojhaf2vk",
+        "name": "flag-tonga_1f1f9-1f1f4",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f4",
+        "url": "./emojis/Flags/flag-tonga_1f1f9-1f1f4.webp"
+    },
+    {
+        "id": "emoji_8gj2767mi",
+        "name": "flag-turkey_1f1f9-1f1f7",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f7",
+        "url": "./emojis/Flags/flag-turkey_1f1f9-1f1f7.webp"
+    },
+    {
+        "id": "emoji_s4di2zxuf",
+        "name": "flag-trinidad-tobago_1f1f9-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1f9",
+        "url": "./emojis/Flags/flag-trinidad-tobago_1f1f9-1f1f9.webp"
+    },
+    {
+        "id": "emoji_a7kh0x8s8",
+        "name": "flag-tuvalu_1f1f9-1f1fb",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1fb",
+        "url": "./emojis/Flags/flag-tuvalu_1f1f9-1f1fb.webp"
+    },
+    {
+        "id": "emoji_3h8xspr1w",
+        "name": "flag-taiwan_1f1f9-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1fc",
+        "url": "./emojis/Flags/flag-taiwan_1f1f9-1f1fc.webp"
+    },
+    {
+        "id": "emoji_mx4xps2ft",
+        "name": "flag-tanzania_1f1f9-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1f9-1f1ff",
+        "url": "./emojis/Flags/flag-tanzania_1f1f9-1f1ff.webp"
+    },
+    {
+        "id": "emoji_9m6smrp53",
+        "name": "flag-ukraine_1f1fa-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1e6",
+        "url": "./emojis/Flags/flag-ukraine_1f1fa-1f1e6.webp"
+    },
+    {
+        "id": "emoji_yeaauoc36",
+        "name": "flag-uganda_1f1fa-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1ec",
+        "url": "./emojis/Flags/flag-uganda_1f1fa-1f1ec.webp"
+    },
+    {
+        "id": "emoji_91dr7i0g5",
+        "name": "flag-us-outlying-islands_1f1fa-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1f2",
+        "url": "./emojis/Flags/flag-us-outlying-islands_1f1fa-1f1f2.webp"
+    },
+    {
+        "id": "emoji_ph0etmw1p",
+        "name": "flag-united-nations_1f1fa-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1f3",
+        "url": "./emojis/Flags/flag-united-nations_1f1fa-1f1f3.webp"
+    },
+    {
+        "id": "emoji_qui0mbt64",
+        "name": "flag-united-states_1f1fa-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1f8",
+        "url": "./emojis/Flags/flag-united-states_1f1fa-1f1f8.webp"
+    },
+    {
+        "id": "emoji_56801ju5o",
+        "name": "flag-uruguay_1f1fa-1f1fe",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1fe",
+        "url": "./emojis/Flags/flag-uruguay_1f1fa-1f1fe.webp"
+    },
+    {
+        "id": "emoji_xrhosudt2",
+        "name": "flag-uzbekistan_1f1fa-1f1ff",
+        "category": "Flags",
+        "unicode": "1f1fa-1f1ff",
+        "url": "./emojis/Flags/flag-uzbekistan_1f1fa-1f1ff.webp"
+    },
+    {
+        "id": "emoji_zgy9sei0e",
+        "name": "flag-vatican-city_1f1fb-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1e6",
+        "url": "./emojis/Flags/flag-vatican-city_1f1fb-1f1e6.webp"
+    },
+    {
+        "id": "emoji_1ufz4gboe",
+        "name": "flag-st-vincent-grenadines_1f1fb-1f1e8",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1e8",
+        "url": "./emojis/Flags/flag-st-vincent-grenadines_1f1fb-1f1e8.webp"
+    },
+    {
+        "id": "emoji_f64smamcw",
+        "name": "flag-venezuela_1f1fb-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1ea",
+        "url": "./emojis/Flags/flag-venezuela_1f1fb-1f1ea.webp"
+    },
+    {
+        "id": "emoji_9jzpngshg",
+        "name": "flag-british-virgin-islands_1f1fb-1f1ec",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1ec",
+        "url": "./emojis/Flags/flag-british-virgin-islands_1f1fb-1f1ec.webp"
+    },
+    {
+        "id": "emoji_wj7qcydh6",
+        "name": "flag-us-virgin-islands_1f1fb-1f1ee",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1ee",
+        "url": "./emojis/Flags/flag-us-virgin-islands_1f1fb-1f1ee.webp"
+    },
+    {
+        "id": "emoji_xqi2mryje",
+        "name": "flag-vietnam_1f1fb-1f1f3",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1f3",
+        "url": "./emojis/Flags/flag-vietnam_1f1fb-1f1f3.webp"
+    },
+    {
+        "id": "emoji_9390xmkkk",
+        "name": "flag-vanuatu_1f1fb-1f1fa",
+        "category": "Flags",
+        "unicode": "1f1fb-1f1fa",
+        "url": "./emojis/Flags/flag-vanuatu_1f1fb-1f1fa.webp"
+    },
+    {
+        "id": "emoji_g09zxoawp",
+        "name": "flag-wallis-futuna_1f1fc-1f1eb",
+        "category": "Flags",
+        "unicode": "1f1fc-1f1eb",
+        "url": "./emojis/Flags/flag-wallis-futuna_1f1fc-1f1eb.webp"
+    },
+    {
+        "id": "emoji_fuiddrqiz",
+        "name": "flag-samoa_1f1fc-1f1f8",
+        "category": "Flags",
+        "unicode": "1f1fc-1f1f8",
+        "url": "./emojis/Flags/flag-samoa_1f1fc-1f1f8.webp"
+    },
+    {
+        "id": "emoji_zo8czv47g",
+        "name": "flag-kosovo_1f1fd-1f1f0",
+        "category": "Flags",
+        "unicode": "1f1fd-1f1f0",
+        "url": "./emojis/Flags/flag-kosovo_1f1fd-1f1f0.webp"
+    },
+    {
+        "id": "emoji_up44g1ezw",
+        "name": "flag-yemen_1f1fe-1f1ea",
+        "category": "Flags",
+        "unicode": "1f1fe-1f1ea",
+        "url": "./emojis/Flags/flag-yemen_1f1fe-1f1ea.webp"
+    },
+    {
+        "id": "emoji_juqxp8rcl",
+        "name": "flag-mayotte_1f1fe-1f1f9",
+        "category": "Flags",
+        "unicode": "1f1fe-1f1f9",
+        "url": "./emojis/Flags/flag-mayotte_1f1fe-1f1f9.webp"
+    },
+    {
+        "id": "emoji_ewplz2mbg",
+        "name": "flag-south-africa_1f1ff-1f1e6",
+        "category": "Flags",
+        "unicode": "1f1ff-1f1e6",
+        "url": "./emojis/Flags/flag-south-africa_1f1ff-1f1e6.webp"
+    },
+    {
+        "id": "emoji_ppsuj88gi",
+        "name": "flag-zambia_1f1ff-1f1f2",
+        "category": "Flags",
+        "unicode": "1f1ff-1f1f2",
+        "url": "./emojis/Flags/flag-zambia_1f1ff-1f1f2.webp"
+    },
+    {
+        "id": "emoji_zr62489iy",
+        "name": "flag-zimbabwe_1f1ff-1f1fc",
+        "category": "Flags",
+        "unicode": "1f1ff-1f1fc",
+        "url": "./emojis/Flags/flag-zimbabwe_1f1ff-1f1fc.webp"
+    },
+    {
+        "id": "emoji_s8hlj3zt4",
+        "name": "flag-england_1f3f4-e0067-e0062-e0065-e006e-e0067-e007f",
+        "category": "Flags",
+        "unicode": "1f3f4-e0067-e0062-e0065-e006e-e0067-e007f",
+        "url": "./emojis/Flags/flag-england_1f3f4-e0067-e0062-e0065-e006e-e0067-e007f.webp"
+    },
+    {
+        "id": "emoji_n0veaw232",
+        "name": "flag-scotland_1f3f4-e0067-e0062-e0073-e0063-e0074-e007f",
+        "category": "Flags",
+        "unicode": "1f3f4-e0067-e0062-e0073-e0063-e0074-e007f",
+        "url": "./emojis/Flags/flag-scotland_1f3f4-e0067-e0062-e0073-e0063-e0074-e007f.webp"
+    },
+    {
+        "id": "emoji_q6nk9nu1r",
+        "name": "flag-wales_1f3f4-e0067-e0062-e0077-e006c-e0073-e007f",
+        "category": "Flags",
+        "unicode": "1f3f4-e0067-e0062-e0077-e006c-e0073-e007f",
+        "url": "./emojis/Flags/flag-wales_1f3f4-e0067-e0062-e0077-e006c-e0073-e007f.webp"
+    }
+]

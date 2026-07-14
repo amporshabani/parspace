@@ -1,0 +1,961 @@
+[
+    {
+        "id": "emoji_w4ezkzxvj",
+        "name": "globe-showing-europe-africa_1f30d",
+        "category": "Travel & Places",
+        "unicode": "1f30d",
+        "url": "./emojis/Travel & Places/globe-showing-europe-africa_1f30d.webp"
+    },
+    {
+        "id": "emoji_1fvwmfw6v",
+        "name": "globe-showing-americas_1f30e",
+        "category": "Travel & Places",
+        "unicode": "1f30e",
+        "url": "./emojis/Travel & Places/globe-showing-americas_1f30e.webp"
+    },
+    {
+        "id": "emoji_9c71k7f3c",
+        "name": "globe-showing-asia-australia_1f30f",
+        "category": "Travel & Places",
+        "unicode": "1f30f",
+        "url": "./emojis/Travel & Places/globe-showing-asia-australia_1f30f.webp"
+    },
+    {
+        "id": "emoji_lfae6dli6",
+        "name": "globe-with-meridians_1f310",
+        "category": "Travel & Places",
+        "unicode": "1f310",
+        "url": "./emojis/Travel & Places/globe-with-meridians_1f310.webp"
+    },
+    {
+        "id": "emoji_o2f8ypqq8",
+        "name": "world-map_1f5fa-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f5fa-fe0f",
+        "url": "./emojis/Travel & Places/world-map_1f5fa-fe0f.webp"
+    },
+    {
+        "id": "emoji_5u0blgw81",
+        "name": "map-of-japan_1f5fe",
+        "category": "Travel & Places",
+        "unicode": "1f5fe",
+        "url": "./emojis/Travel & Places/map-of-japan_1f5fe.webp"
+    },
+    {
+        "id": "emoji_lesewkuzl",
+        "name": "compass_1f9ed",
+        "category": "Travel & Places",
+        "unicode": "1f9ed",
+        "url": "./emojis/Travel & Places/compass_1f9ed.webp"
+    },
+    {
+        "id": "emoji_7fthl033z",
+        "name": "snow-capped-mountain_1f3d4-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d4-fe0f",
+        "url": "./emojis/Travel & Places/snow-capped-mountain_1f3d4-fe0f.webp"
+    },
+    {
+        "id": "emoji_rut5iojos",
+        "name": "mountain_26f0-fe0f",
+        "category": "Travel & Places",
+        "unicode": "26f0-fe0f",
+        "url": "./emojis/Travel & Places/mountain_26f0-fe0f.webp"
+    },
+    {
+        "id": "emoji_pgp0m58ha",
+        "name": "volcano_1f30b",
+        "category": "Travel & Places",
+        "unicode": "1f30b",
+        "url": "./emojis/Travel & Places/volcano_1f30b.webp"
+    },
+    {
+        "id": "emoji_ms5fln5qm",
+        "name": "mount-fuji_1f5fb",
+        "category": "Travel & Places",
+        "unicode": "1f5fb",
+        "url": "./emojis/Travel & Places/mount-fuji_1f5fb.webp"
+    },
+    {
+        "id": "emoji_0kj7tvezx",
+        "name": "camping_1f3d5-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d5-fe0f",
+        "url": "./emojis/Travel & Places/camping_1f3d5-fe0f.webp"
+    },
+    {
+        "id": "emoji_ev59lmo4c",
+        "name": "beach-with-umbrella_1f3d6-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d6-fe0f",
+        "url": "./emojis/Travel & Places/beach-with-umbrella_1f3d6-fe0f.webp"
+    },
+    {
+        "id": "emoji_98ncvk4zz",
+        "name": "desert_1f3dc-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3dc-fe0f",
+        "url": "./emojis/Travel & Places/desert_1f3dc-fe0f.webp"
+    },
+    {
+        "id": "emoji_lzy9rciel",
+        "name": "desert-island_1f3dd-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3dd-fe0f",
+        "url": "./emojis/Travel & Places/desert-island_1f3dd-fe0f.webp"
+    },
+    {
+        "id": "emoji_5jsd14ofi",
+        "name": "national-park_1f3de-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3de-fe0f",
+        "url": "./emojis/Travel & Places/national-park_1f3de-fe0f.webp"
+    },
+    {
+        "id": "emoji_wg3rq3lxn",
+        "name": "stadium_1f3df-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3df-fe0f",
+        "url": "./emojis/Travel & Places/stadium_1f3df-fe0f.webp"
+    },
+    {
+        "id": "emoji_4lfg6sf17",
+        "name": "classical-building_1f3db-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3db-fe0f",
+        "url": "./emojis/Travel & Places/classical-building_1f3db-fe0f.webp"
+    },
+    {
+        "id": "emoji_bprh7x7f3",
+        "name": "building-construction_1f3d7-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d7-fe0f",
+        "url": "./emojis/Travel & Places/building-construction_1f3d7-fe0f.webp"
+    },
+    {
+        "id": "emoji_8maltsyus",
+        "name": "brick_1f9f1",
+        "category": "Travel & Places",
+        "unicode": "1f9f1",
+        "url": "./emojis/Travel & Places/brick_1f9f1.webp"
+    },
+    {
+        "id": "emoji_85xtq49x3",
+        "name": "hut_1f6d6",
+        "category": "Travel & Places",
+        "unicode": "1f6d6",
+        "url": "./emojis/Travel & Places/hut_1f6d6.webp"
+    },
+    {
+        "id": "emoji_ntpbnyjnk",
+        "name": "houses_1f3d8-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d8-fe0f",
+        "url": "./emojis/Travel & Places/houses_1f3d8-fe0f.webp"
+    },
+    {
+        "id": "emoji_11dgcg8na",
+        "name": "derelict-house_1f3da-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3da-fe0f",
+        "url": "./emojis/Travel & Places/derelict-house_1f3da-fe0f.webp"
+    },
+    {
+        "id": "emoji_5xwt6m4gu",
+        "name": "house_1f3e0",
+        "category": "Travel & Places",
+        "unicode": "1f3e0",
+        "url": "./emojis/Travel & Places/house_1f3e0.webp"
+    },
+    {
+        "id": "emoji_fr9zh7t2v",
+        "name": "house-with-garden_1f3e1",
+        "category": "Travel & Places",
+        "unicode": "1f3e1",
+        "url": "./emojis/Travel & Places/house-with-garden_1f3e1.webp"
+    },
+    {
+        "id": "emoji_dt99ark70",
+        "name": "office-building_1f3e2",
+        "category": "Travel & Places",
+        "unicode": "1f3e2",
+        "url": "./emojis/Travel & Places/office-building_1f3e2.webp"
+    },
+    {
+        "id": "emoji_qqt5p8mfc",
+        "name": "japanese-post-office_1f3e3",
+        "category": "Travel & Places",
+        "unicode": "1f3e3",
+        "url": "./emojis/Travel & Places/japanese-post-office_1f3e3.webp"
+    },
+    {
+        "id": "emoji_lctk9m0gg",
+        "name": "post-office_1f3e4",
+        "category": "Travel & Places",
+        "unicode": "1f3e4",
+        "url": "./emojis/Travel & Places/post-office_1f3e4.webp"
+    },
+    {
+        "id": "emoji_jdxrpyfxs",
+        "name": "hospital_1f3e5",
+        "category": "Travel & Places",
+        "unicode": "1f3e5",
+        "url": "./emojis/Travel & Places/hospital_1f3e5.webp"
+    },
+    {
+        "id": "emoji_1vmlo2k6m",
+        "name": "bank_1f3e6",
+        "category": "Travel & Places",
+        "unicode": "1f3e6",
+        "url": "./emojis/Travel & Places/bank_1f3e6.webp"
+    },
+    {
+        "id": "emoji_b2bbl2vhx",
+        "name": "hotel_1f3e8",
+        "category": "Travel & Places",
+        "unicode": "1f3e8",
+        "url": "./emojis/Travel & Places/hotel_1f3e8.webp"
+    },
+    {
+        "id": "emoji_syymu69cx",
+        "name": "love-hotel_1f3e9",
+        "category": "Travel & Places",
+        "unicode": "1f3e9",
+        "url": "./emojis/Travel & Places/love-hotel_1f3e9.webp"
+    },
+    {
+        "id": "emoji_edcde9bud",
+        "name": "convenience-store_1f3ea",
+        "category": "Travel & Places",
+        "unicode": "1f3ea",
+        "url": "./emojis/Travel & Places/convenience-store_1f3ea.webp"
+    },
+    {
+        "id": "emoji_x49g0lkmv",
+        "name": "school_1f3eb",
+        "category": "Travel & Places",
+        "unicode": "1f3eb",
+        "url": "./emojis/Travel & Places/school_1f3eb.webp"
+    },
+    {
+        "id": "emoji_l1czvhyt0",
+        "name": "department-store_1f3ec",
+        "category": "Travel & Places",
+        "unicode": "1f3ec",
+        "url": "./emojis/Travel & Places/department-store_1f3ec.webp"
+    },
+    {
+        "id": "emoji_4bl8peu9v",
+        "name": "factory_1f3ed",
+        "category": "Travel & Places",
+        "unicode": "1f3ed",
+        "url": "./emojis/Travel & Places/factory_1f3ed.webp"
+    },
+    {
+        "id": "emoji_cu5ahv2er",
+        "name": "japanese-castle_1f3ef",
+        "category": "Travel & Places",
+        "unicode": "1f3ef",
+        "url": "./emojis/Travel & Places/japanese-castle_1f3ef.webp"
+    },
+    {
+        "id": "emoji_dfysg4oqz",
+        "name": "castle_1f3f0",
+        "category": "Travel & Places",
+        "unicode": "1f3f0",
+        "url": "./emojis/Travel & Places/castle_1f3f0.webp"
+    },
+    {
+        "id": "emoji_m80qxmjqv",
+        "name": "wedding_1f492",
+        "category": "Travel & Places",
+        "unicode": "1f492",
+        "url": "./emojis/Travel & Places/wedding_1f492.webp"
+    },
+    {
+        "id": "emoji_afgv544n6",
+        "name": "tokyo-tower_1f5fc",
+        "category": "Travel & Places",
+        "unicode": "1f5fc",
+        "url": "./emojis/Travel & Places/tokyo-tower_1f5fc.webp"
+    },
+    {
+        "id": "emoji_gqfewvzli",
+        "name": "statue-of-liberty_1f5fd",
+        "category": "Travel & Places",
+        "unicode": "1f5fd",
+        "url": "./emojis/Travel & Places/statue-of-liberty_1f5fd.webp"
+    },
+    {
+        "id": "emoji_5ry1krwom",
+        "name": "church_26ea",
+        "category": "Travel & Places",
+        "unicode": "26ea",
+        "url": "./emojis/Travel & Places/church_26ea.webp"
+    },
+    {
+        "id": "emoji_w1xzweo68",
+        "name": "mosque_1f54c",
+        "category": "Travel & Places",
+        "unicode": "1f54c",
+        "url": "./emojis/Travel & Places/mosque_1f54c.webp"
+    },
+    {
+        "id": "emoji_tsw0oxhq4",
+        "name": "hindu-temple_1f6d5",
+        "category": "Travel & Places",
+        "unicode": "1f6d5",
+        "url": "./emojis/Travel & Places/hindu-temple_1f6d5.webp"
+    },
+    {
+        "id": "emoji_56ae4b511",
+        "name": "synagogue_1f54d",
+        "category": "Travel & Places",
+        "unicode": "1f54d",
+        "url": "./emojis/Travel & Places/synagogue_1f54d.webp"
+    },
+    {
+        "id": "emoji_ebe9vubvh",
+        "name": "shinto-shrine_26e9-fe0f",
+        "category": "Travel & Places",
+        "unicode": "26e9-fe0f",
+        "url": "./emojis/Travel & Places/shinto-shrine_26e9-fe0f.webp"
+    },
+    {
+        "id": "emoji_oicqjqy3f",
+        "name": "kaaba_1f54b",
+        "category": "Travel & Places",
+        "unicode": "1f54b",
+        "url": "./emojis/Travel & Places/kaaba_1f54b.webp"
+    },
+    {
+        "id": "emoji_2asvt0xmc",
+        "name": "fountain_26f2",
+        "category": "Travel & Places",
+        "unicode": "26f2",
+        "url": "./emojis/Travel & Places/fountain_26f2.webp"
+    },
+    {
+        "id": "emoji_zkhxlc75f",
+        "name": "tent_26fa",
+        "category": "Travel & Places",
+        "unicode": "26fa",
+        "url": "./emojis/Travel & Places/tent_26fa.webp"
+    },
+    {
+        "id": "emoji_c870zovqf",
+        "name": "foggy_1f301",
+        "category": "Travel & Places",
+        "unicode": "1f301",
+        "url": "./emojis/Travel & Places/foggy_1f301.webp"
+    },
+    {
+        "id": "emoji_fmtqni93j",
+        "name": "night-with-stars_1f303",
+        "category": "Travel & Places",
+        "unicode": "1f303",
+        "url": "./emojis/Travel & Places/night-with-stars_1f303.webp"
+    },
+    {
+        "id": "emoji_7l85e4d4r",
+        "name": "cityscape_1f3d9-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3d9-fe0f",
+        "url": "./emojis/Travel & Places/cityscape_1f3d9-fe0f.webp"
+    },
+    {
+        "id": "emoji_z1sb47ms1",
+        "name": "sunrise-over-mountains_1f304",
+        "category": "Travel & Places",
+        "unicode": "1f304",
+        "url": "./emojis/Travel & Places/sunrise-over-mountains_1f304.webp"
+    },
+    {
+        "id": "emoji_st436f8gk",
+        "name": "sunrise_1f305",
+        "category": "Travel & Places",
+        "unicode": "1f305",
+        "url": "./emojis/Travel & Places/sunrise_1f305.webp"
+    },
+    {
+        "id": "emoji_mmd3amev8",
+        "name": "cityscape-at-dusk_1f306",
+        "category": "Travel & Places",
+        "unicode": "1f306",
+        "url": "./emojis/Travel & Places/cityscape-at-dusk_1f306.webp"
+    },
+    {
+        "id": "emoji_waltbkwd1",
+        "name": "sunset_1f307",
+        "category": "Travel & Places",
+        "unicode": "1f307",
+        "url": "./emojis/Travel & Places/sunset_1f307.webp"
+    },
+    {
+        "id": "emoji_dawxv5ng8",
+        "name": "bridge-at-night_1f309",
+        "category": "Travel & Places",
+        "unicode": "1f309",
+        "url": "./emojis/Travel & Places/bridge-at-night_1f309.webp"
+    },
+    {
+        "id": "emoji_kbv782vpw",
+        "name": "hot-springs_2668-fe0f",
+        "category": "Travel & Places",
+        "unicode": "2668-fe0f",
+        "url": "./emojis/Travel & Places/hot-springs_2668-fe0f.webp"
+    },
+    {
+        "id": "emoji_7qdmpi5c3",
+        "name": "carousel-horse_1f3a0",
+        "category": "Travel & Places",
+        "unicode": "1f3a0",
+        "url": "./emojis/Travel & Places/carousel-horse_1f3a0.webp"
+    },
+    {
+        "id": "emoji_5ufvx4z6q",
+        "name": "playground-slide_1f6dd",
+        "category": "Travel & Places",
+        "unicode": "1f6dd",
+        "url": "./emojis/Travel & Places/playground-slide_1f6dd.webp"
+    },
+    {
+        "id": "emoji_ckhkvb7pc",
+        "name": "ferris-wheel_1f3a1",
+        "category": "Travel & Places",
+        "unicode": "1f3a1",
+        "url": "./emojis/Travel & Places/ferris-wheel_1f3a1.webp"
+    },
+    {
+        "id": "emoji_77bqim8m0",
+        "name": "roller-coaster_1f3a2",
+        "category": "Travel & Places",
+        "unicode": "1f3a2",
+        "url": "./emojis/Travel & Places/roller-coaster_1f3a2.webp"
+    },
+    {
+        "id": "emoji_vo23rj3u3",
+        "name": "barber-pole_1f488",
+        "category": "Travel & Places",
+        "unicode": "1f488",
+        "url": "./emojis/Travel & Places/barber-pole_1f488.webp"
+    },
+    {
+        "id": "emoji_fg68q2q2p",
+        "name": "circus-tent_1f3aa",
+        "category": "Travel & Places",
+        "unicode": "1f3aa",
+        "url": "./emojis/Travel & Places/circus-tent_1f3aa.webp"
+    },
+    {
+        "id": "emoji_noy1l7k1x",
+        "name": "locomotive_1f682",
+        "category": "Travel & Places",
+        "unicode": "1f682",
+        "url": "./emojis/Travel & Places/locomotive_1f682.webp"
+    },
+    {
+        "id": "emoji_gx4w9h3qz",
+        "name": "railway-car_1f683",
+        "category": "Travel & Places",
+        "unicode": "1f683",
+        "url": "./emojis/Travel & Places/railway-car_1f683.webp"
+    },
+    {
+        "id": "emoji_1wbqui6x2",
+        "name": "high-speed-train_1f684",
+        "category": "Travel & Places",
+        "unicode": "1f684",
+        "url": "./emojis/Travel & Places/high-speed-train_1f684.webp"
+    },
+    {
+        "id": "emoji_27cp35rva",
+        "name": "bullet-train_1f685",
+        "category": "Travel & Places",
+        "unicode": "1f685",
+        "url": "./emojis/Travel & Places/bullet-train_1f685.webp"
+    },
+    {
+        "id": "emoji_nxxu1xjgb",
+        "name": "train_1f686",
+        "category": "Travel & Places",
+        "unicode": "1f686",
+        "url": "./emojis/Travel & Places/train_1f686.webp"
+    },
+    {
+        "id": "emoji_zwnzzxzow",
+        "name": "metro_1f687",
+        "category": "Travel & Places",
+        "unicode": "1f687",
+        "url": "./emojis/Travel & Places/metro_1f687.webp"
+    },
+    {
+        "id": "emoji_j4y486b6u",
+        "name": "light-rail_1f688",
+        "category": "Travel & Places",
+        "unicode": "1f688",
+        "url": "./emojis/Travel & Places/light-rail_1f688.webp"
+    },
+    {
+        "id": "emoji_5t130o98o",
+        "name": "station_1f689",
+        "category": "Travel & Places",
+        "unicode": "1f689",
+        "url": "./emojis/Travel & Places/station_1f689.webp"
+    },
+    {
+        "id": "emoji_759fd1gcu",
+        "name": "tram_1f68a",
+        "category": "Travel & Places",
+        "unicode": "1f68a",
+        "url": "./emojis/Travel & Places/tram_1f68a.webp"
+    },
+    {
+        "id": "emoji_80oqt562y",
+        "name": "monorail_1f69d",
+        "category": "Travel & Places",
+        "unicode": "1f69d",
+        "url": "./emojis/Travel & Places/monorail_1f69d.webp"
+    },
+    {
+        "id": "emoji_zbdel7sbf",
+        "name": "mountain-railway_1f69e",
+        "category": "Travel & Places",
+        "unicode": "1f69e",
+        "url": "./emojis/Travel & Places/mountain-railway_1f69e.webp"
+    },
+    {
+        "id": "emoji_6kih3pbza",
+        "name": "tram-car_1f68b",
+        "category": "Travel & Places",
+        "unicode": "1f68b",
+        "url": "./emojis/Travel & Places/tram-car_1f68b.webp"
+    },
+    {
+        "id": "emoji_2b1y5nrv9",
+        "name": "bus_1f68c",
+        "category": "Travel & Places",
+        "unicode": "1f68c",
+        "url": "./emojis/Travel & Places/bus_1f68c.webp"
+    },
+    {
+        "id": "emoji_kbb541jls",
+        "name": "oncoming-bus_1f68d",
+        "category": "Travel & Places",
+        "unicode": "1f68d",
+        "url": "./emojis/Travel & Places/oncoming-bus_1f68d.webp"
+    },
+    {
+        "id": "emoji_ij965c3ty",
+        "name": "trolleybus_1f68e",
+        "category": "Travel & Places",
+        "unicode": "1f68e",
+        "url": "./emojis/Travel & Places/trolleybus_1f68e.webp"
+    },
+    {
+        "id": "emoji_3jfdo782k",
+        "name": "minibus_1f690",
+        "category": "Travel & Places",
+        "unicode": "1f690",
+        "url": "./emojis/Travel & Places/minibus_1f690.webp"
+    },
+    {
+        "id": "emoji_ba00tk603",
+        "name": "ambulance_1f691",
+        "category": "Travel & Places",
+        "unicode": "1f691",
+        "url": "./emojis/Travel & Places/ambulance_1f691.webp"
+    },
+    {
+        "id": "emoji_hjm0oq0nw",
+        "name": "fire-engine_1f692",
+        "category": "Travel & Places",
+        "unicode": "1f692",
+        "url": "./emojis/Travel & Places/fire-engine_1f692.webp"
+    },
+    {
+        "id": "emoji_hxfaats51",
+        "name": "police-car_1f693",
+        "category": "Travel & Places",
+        "unicode": "1f693",
+        "url": "./emojis/Travel & Places/police-car_1f693.webp"
+    },
+    {
+        "id": "emoji_fmqq9ewq6",
+        "name": "oncoming-police-car_1f694",
+        "category": "Travel & Places",
+        "unicode": "1f694",
+        "url": "./emojis/Travel & Places/oncoming-police-car_1f694.webp"
+    },
+    {
+        "id": "emoji_wliykjmwv",
+        "name": "taxi_1f695",
+        "category": "Travel & Places",
+        "unicode": "1f695",
+        "url": "./emojis/Travel & Places/taxi_1f695.webp"
+    },
+    {
+        "id": "emoji_xafxh4ojv",
+        "name": "oncoming-taxi_1f696",
+        "category": "Travel & Places",
+        "unicode": "1f696",
+        "url": "./emojis/Travel & Places/oncoming-taxi_1f696.webp"
+    },
+    {
+        "id": "emoji_1ue1g64co",
+        "name": "automobile_1f697",
+        "category": "Travel & Places",
+        "unicode": "1f697",
+        "url": "./emojis/Travel & Places/automobile_1f697.webp"
+    },
+    {
+        "id": "emoji_qrnav5sc9",
+        "name": "oncoming-automobile_1f698",
+        "category": "Travel & Places",
+        "unicode": "1f698",
+        "url": "./emojis/Travel & Places/oncoming-automobile_1f698.webp"
+    },
+    {
+        "id": "emoji_4etnowj8k",
+        "name": "sport-utility-vehicle_1f699",
+        "category": "Travel & Places",
+        "unicode": "1f699",
+        "url": "./emojis/Travel & Places/sport-utility-vehicle_1f699.webp"
+    },
+    {
+        "id": "emoji_5zqkgjfr1",
+        "name": "pickup-truck_1f6fb",
+        "category": "Travel & Places",
+        "unicode": "1f6fb",
+        "url": "./emojis/Travel & Places/pickup-truck_1f6fb.webp"
+    },
+    {
+        "id": "emoji_agzechnja",
+        "name": "delivery-truck_1f69a",
+        "category": "Travel & Places",
+        "unicode": "1f69a",
+        "url": "./emojis/Travel & Places/delivery-truck_1f69a.webp"
+    },
+    {
+        "id": "emoji_9wxiysr95",
+        "name": "articulated-lorry_1f69b",
+        "category": "Travel & Places",
+        "unicode": "1f69b",
+        "url": "./emojis/Travel & Places/articulated-lorry_1f69b.webp"
+    },
+    {
+        "id": "emoji_sm717zdbl",
+        "name": "tractor_1f69c",
+        "category": "Travel & Places",
+        "unicode": "1f69c",
+        "url": "./emojis/Travel & Places/tractor_1f69c.webp"
+    },
+    {
+        "id": "emoji_iynn9mtcc",
+        "name": "racing-car_1f3ce-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3ce-fe0f",
+        "url": "./emojis/Travel & Places/racing-car_1f3ce-fe0f.webp"
+    },
+    {
+        "id": "emoji_rlj9l3uxg",
+        "name": "motorcycle_1f3cd-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f3cd-fe0f",
+        "url": "./emojis/Travel & Places/motorcycle_1f3cd-fe0f.webp"
+    },
+    {
+        "id": "emoji_16ygnex5p",
+        "name": "motor-scooter_1f6f5",
+        "category": "Travel & Places",
+        "unicode": "1f6f5",
+        "url": "./emojis/Travel & Places/motor-scooter_1f6f5.webp"
+    },
+    {
+        "id": "emoji_67pmkx0fu",
+        "name": "manual-wheelchair_1f9bd",
+        "category": "Travel & Places",
+        "unicode": "1f9bd",
+        "url": "./emojis/Travel & Places/manual-wheelchair_1f9bd.webp"
+    },
+    {
+        "id": "emoji_x2trfdscp",
+        "name": "motorized-wheelchair_1f9bc",
+        "category": "Travel & Places",
+        "unicode": "1f9bc",
+        "url": "./emojis/Travel & Places/motorized-wheelchair_1f9bc.webp"
+    },
+    {
+        "id": "emoji_rcue6g5xm",
+        "name": "auto-rickshaw_1f6fa",
+        "category": "Travel & Places",
+        "unicode": "1f6fa",
+        "url": "./emojis/Travel & Places/auto-rickshaw_1f6fa.webp"
+    },
+    {
+        "id": "emoji_lhadvjdnv",
+        "name": "bicycle_1f6b2",
+        "category": "Travel & Places",
+        "unicode": "1f6b2",
+        "url": "./emojis/Travel & Places/bicycle_1f6b2.webp"
+    },
+    {
+        "id": "emoji_8395eui18",
+        "name": "kick-scooter_1f6f4",
+        "category": "Travel & Places",
+        "unicode": "1f6f4",
+        "url": "./emojis/Travel & Places/kick-scooter_1f6f4.webp"
+    },
+    {
+        "id": "emoji_olir04c0p",
+        "name": "skateboard_1f6f9",
+        "category": "Travel & Places",
+        "unicode": "1f6f9",
+        "url": "./emojis/Travel & Places/skateboard_1f6f9.webp"
+    },
+    {
+        "id": "emoji_awm9o7wds",
+        "name": "roller-skate_1f6fc",
+        "category": "Travel & Places",
+        "unicode": "1f6fc",
+        "url": "./emojis/Travel & Places/roller-skate_1f6fc.webp"
+    },
+    {
+        "id": "emoji_0we8bycw2",
+        "name": "bus-stop_1f68f",
+        "category": "Travel & Places",
+        "unicode": "1f68f",
+        "url": "./emojis/Travel & Places/bus-stop_1f68f.webp"
+    },
+    {
+        "id": "emoji_zvg9hr1e2",
+        "name": "motorway_1f6e3-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6e3-fe0f",
+        "url": "./emojis/Travel & Places/motorway_1f6e3-fe0f.webp"
+    },
+    {
+        "id": "emoji_6hrn9ufg6",
+        "name": "railway-track_1f6e4-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6e4-fe0f",
+        "url": "./emojis/Travel & Places/railway-track_1f6e4-fe0f.webp"
+    },
+    {
+        "id": "emoji_urexjr11q",
+        "name": "oil-drum_1f6e2-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6e2-fe0f",
+        "url": "./emojis/Travel & Places/oil-drum_1f6e2-fe0f.webp"
+    },
+    {
+        "id": "emoji_hjhnknq4g",
+        "name": "fuel-pump_26fd",
+        "category": "Travel & Places",
+        "unicode": "26fd",
+        "url": "./emojis/Travel & Places/fuel-pump_26fd.webp"
+    },
+    {
+        "id": "emoji_khdihhunx",
+        "name": "wheel_1f6de",
+        "category": "Travel & Places",
+        "unicode": "1f6de",
+        "url": "./emojis/Travel & Places/wheel_1f6de.webp"
+    },
+    {
+        "id": "emoji_y1m0c2dij",
+        "name": "police-car-light_1f6a8",
+        "category": "Travel & Places",
+        "unicode": "1f6a8",
+        "url": "./emojis/Travel & Places/police-car-light_1f6a8.webp"
+    },
+    {
+        "id": "emoji_qnzw886j2",
+        "name": "horizontal-traffic-light_1f6a5",
+        "category": "Travel & Places",
+        "unicode": "1f6a5",
+        "url": "./emojis/Travel & Places/horizontal-traffic-light_1f6a5.webp"
+    },
+    {
+        "id": "emoji_6lo8af5r2",
+        "name": "vertical-traffic-light_1f6a6",
+        "category": "Travel & Places",
+        "unicode": "1f6a6",
+        "url": "./emojis/Travel & Places/vertical-traffic-light_1f6a6.webp"
+    },
+    {
+        "id": "emoji_784nrhtlg",
+        "name": "stop-sign_1f6d1",
+        "category": "Travel & Places",
+        "unicode": "1f6d1",
+        "url": "./emojis/Travel & Places/stop-sign_1f6d1.webp"
+    },
+    {
+        "id": "emoji_teopve9mb",
+        "name": "construction_1f6a7",
+        "category": "Travel & Places",
+        "unicode": "1f6a7",
+        "url": "./emojis/Travel & Places/construction_1f6a7.webp"
+    },
+    {
+        "id": "emoji_5op1rmql1",
+        "name": "anchor_2693",
+        "category": "Travel & Places",
+        "unicode": "2693",
+        "url": "./emojis/Travel & Places/anchor_2693.webp"
+    },
+    {
+        "id": "emoji_lfvpcszy4",
+        "name": "ring-buoy_1f6df",
+        "category": "Travel & Places",
+        "unicode": "1f6df",
+        "url": "./emojis/Travel & Places/ring-buoy_1f6df.webp"
+    },
+    {
+        "id": "emoji_aivdlpv3e",
+        "name": "sailboat_26f5",
+        "category": "Travel & Places",
+        "unicode": "26f5",
+        "url": "./emojis/Travel & Places/sailboat_26f5.webp"
+    },
+    {
+        "id": "emoji_0el5op39x",
+        "name": "canoe_1f6f6",
+        "category": "Travel & Places",
+        "unicode": "1f6f6",
+        "url": "./emojis/Travel & Places/canoe_1f6f6.webp"
+    },
+    {
+        "id": "emoji_qjn3a2bih",
+        "name": "speedboat_1f6a4",
+        "category": "Travel & Places",
+        "unicode": "1f6a4",
+        "url": "./emojis/Travel & Places/speedboat_1f6a4.webp"
+    },
+    {
+        "id": "emoji_uplrz09g9",
+        "name": "passenger-ship_1f6f3-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6f3-fe0f",
+        "url": "./emojis/Travel & Places/passenger-ship_1f6f3-fe0f.webp"
+    },
+    {
+        "id": "emoji_byudtf8jb",
+        "name": "ferry_26f4-fe0f",
+        "category": "Travel & Places",
+        "unicode": "26f4-fe0f",
+        "url": "./emojis/Travel & Places/ferry_26f4-fe0f.webp"
+    },
+    {
+        "id": "emoji_gw92ail77",
+        "name": "motor-boat_1f6e5-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6e5-fe0f",
+        "url": "./emojis/Travel & Places/motor-boat_1f6e5-fe0f.webp"
+    },
+    {
+        "id": "emoji_rkkeufu20",
+        "name": "ship_1f6a2",
+        "category": "Travel & Places",
+        "unicode": "1f6a2",
+        "url": "./emojis/Travel & Places/ship_1f6a2.webp"
+    },
+    {
+        "id": "emoji_1f4d2fnhd",
+        "name": "airplane_2708-fe0f",
+        "category": "Travel & Places",
+        "unicode": "2708-fe0f",
+        "url": "./emojis/Travel & Places/airplane_2708-fe0f.webp"
+    },
+    {
+        "id": "emoji_p78o8k09e",
+        "name": "small-airplane_1f6e9-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6e9-fe0f",
+        "url": "./emojis/Travel & Places/small-airplane_1f6e9-fe0f.webp"
+    },
+    {
+        "id": "emoji_vngjg63ui",
+        "name": "airplane-departure_1f6eb",
+        "category": "Travel & Places",
+        "unicode": "1f6eb",
+        "url": "./emojis/Travel & Places/airplane-departure_1f6eb.webp"
+    },
+    {
+        "id": "emoji_z2q23coce",
+        "name": "airplane-arrival_1f6ec",
+        "category": "Travel & Places",
+        "unicode": "1f6ec",
+        "url": "./emojis/Travel & Places/airplane-arrival_1f6ec.webp"
+    },
+    {
+        "id": "emoji_169he1qxq",
+        "name": "parachute_1fa82",
+        "category": "Travel & Places",
+        "unicode": "1fa82",
+        "url": "./emojis/Travel & Places/parachute_1fa82.webp"
+    },
+    {
+        "id": "emoji_zzoac7t26",
+        "name": "seat_1f4ba",
+        "category": "Travel & Places",
+        "unicode": "1f4ba",
+        "url": "./emojis/Travel & Places/seat_1f4ba.webp"
+    },
+    {
+        "id": "emoji_5bmucv60g",
+        "name": "helicopter_1f681",
+        "category": "Travel & Places",
+        "unicode": "1f681",
+        "url": "./emojis/Travel & Places/helicopter_1f681.webp"
+    },
+    {
+        "id": "emoji_89fdj7a9k",
+        "name": "suspension-railway_1f69f",
+        "category": "Travel & Places",
+        "unicode": "1f69f",
+        "url": "./emojis/Travel & Places/suspension-railway_1f69f.webp"
+    },
+    {
+        "id": "emoji_6twd2oqzc",
+        "name": "mountain-cableway_1f6a0",
+        "category": "Travel & Places",
+        "unicode": "1f6a0",
+        "url": "./emojis/Travel & Places/mountain-cableway_1f6a0.webp"
+    },
+    {
+        "id": "emoji_tcxjx25q4",
+        "name": "aerial-tramway_1f6a1",
+        "category": "Travel & Places",
+        "unicode": "1f6a1",
+        "url": "./emojis/Travel & Places/aerial-tramway_1f6a1.webp"
+    },
+    {
+        "id": "emoji_h0e89w5jr",
+        "name": "satellite_1f6f0-fe0f",
+        "category": "Travel & Places",
+        "unicode": "1f6f0-fe0f",
+        "url": "./emojis/Travel & Places/satellite_1f6f0-fe0f.webp"
+    },
+    {
+        "id": "emoji_w8x77omd6",
+        "name": "rocket_1f680",
+        "category": "Travel & Places",
+        "unicode": "1f680",
+        "url": "./emojis/Travel & Places/rocket_1f680.webp"
+    },
+    {
+        "id": "emoji_1fajhsxvi",
+        "name": "flying-saucer_1f6f8",
+        "category": "Travel & Places",
+        "unicode": "1f6f8",
+        "url": "./emojis/Travel & Places/flying-saucer_1f6f8.webp"
+    },
+    {
+        "id": "emoji_e6iiqqe9m",
+        "name": "moai_1f5ff",
+        "category": "Travel & Places",
+        "unicode": "1f5ff",
+        "url": "./emojis/Travel & Places/moai_1f5ff.webp"
+    }
+]

@@ -1,0 +1,2095 @@
+[
+    {
+        "id": "emoji_w4w31qfik",
+        "name": "bellhop-bell_1f6ce-fe0f",
+        "category": "Objects",
+        "unicode": "1f6ce-fe0f",
+        "url": "./emojis/Objects/bellhop-bell_1f6ce-fe0f.webp"
+    },
+    {
+        "id": "emoji_9ijag7i4i",
+        "name": "luggage_1f9f3",
+        "category": "Objects",
+        "unicode": "1f9f3",
+        "url": "./emojis/Objects/luggage_1f9f3.webp"
+    },
+    {
+        "id": "emoji_qp5h5x3ua",
+        "name": "hourglass-done_231b",
+        "category": "Objects",
+        "unicode": "231b",
+        "url": "./emojis/Objects/hourglass-done_231b.webp"
+    },
+    {
+        "id": "emoji_ceg3wxq1y",
+        "name": "hourglass-not-done_23f3",
+        "category": "Objects",
+        "unicode": "23f3",
+        "url": "./emojis/Objects/hourglass-not-done_23f3.webp"
+    },
+    {
+        "id": "emoji_4dnjn5rwq",
+        "name": "watch_231a",
+        "category": "Objects",
+        "unicode": "231a",
+        "url": "./emojis/Objects/watch_231a.webp"
+    },
+    {
+        "id": "emoji_r4qrn1dbb",
+        "name": "alarm-clock_23f0",
+        "category": "Objects",
+        "unicode": "23f0",
+        "url": "./emojis/Objects/alarm-clock_23f0.webp"
+    },
+    {
+        "id": "emoji_dj679hhnn",
+        "name": "stopwatch_23f1-fe0f",
+        "category": "Objects",
+        "unicode": "23f1-fe0f",
+        "url": "./emojis/Objects/stopwatch_23f1-fe0f.webp"
+    },
+    {
+        "id": "emoji_o7g3mnl87",
+        "name": "timer-clock_23f2-fe0f",
+        "category": "Objects",
+        "unicode": "23f2-fe0f",
+        "url": "./emojis/Objects/timer-clock_23f2-fe0f.webp"
+    },
+    {
+        "id": "emoji_az6sk5zzb",
+        "name": "mantelpiece-clock_1f570-fe0f",
+        "category": "Objects",
+        "unicode": "1f570-fe0f",
+        "url": "./emojis/Objects/mantelpiece-clock_1f570-fe0f.webp"
+    },
+    {
+        "id": "emoji_3c5vmyshm",
+        "name": "twelve-oclock_1f55b",
+        "category": "Objects",
+        "unicode": "1f55b",
+        "url": "./emojis/Objects/twelve-oclock_1f55b.webp"
+    },
+    {
+        "id": "emoji_i4fduai9e",
+        "name": "twelve-thirty_1f567",
+        "category": "Objects",
+        "unicode": "1f567",
+        "url": "./emojis/Objects/twelve-thirty_1f567.webp"
+    },
+    {
+        "id": "emoji_bub9b0mk8",
+        "name": "one-oclock_1f550",
+        "category": "Objects",
+        "unicode": "1f550",
+        "url": "./emojis/Objects/one-oclock_1f550.webp"
+    },
+    {
+        "id": "emoji_av5ja3ofg",
+        "name": "one-thirty_1f55c",
+        "category": "Objects",
+        "unicode": "1f55c",
+        "url": "./emojis/Objects/one-thirty_1f55c.webp"
+    },
+    {
+        "id": "emoji_0hyzaguv9",
+        "name": "two-oclocktime_1f551",
+        "category": "Objects",
+        "unicode": "1f551",
+        "url": "./emojis/Objects/two-oclocktime_1f551.webp"
+    },
+    {
+        "id": "emoji_97nnek0d6",
+        "name": "two-thirty_1f55d",
+        "category": "Objects",
+        "unicode": "1f55d",
+        "url": "./emojis/Objects/two-thirty_1f55d.webp"
+    },
+    {
+        "id": "emoji_afa1rga7p",
+        "name": "three-oclock_1f552",
+        "category": "Objects",
+        "unicode": "1f552",
+        "url": "./emojis/Objects/three-oclock_1f552.webp"
+    },
+    {
+        "id": "emoji_oj5c1vteg",
+        "name": "three-thirty_1f55e",
+        "category": "Objects",
+        "unicode": "1f55e",
+        "url": "./emojis/Objects/three-thirty_1f55e.webp"
+    },
+    {
+        "id": "emoji_lzijh20an",
+        "name": "four-oclock_1f553",
+        "category": "Objects",
+        "unicode": "1f553",
+        "url": "./emojis/Objects/four-oclock_1f553.webp"
+    },
+    {
+        "id": "emoji_r46ob2vcj",
+        "name": "four-thirty_1f55f",
+        "category": "Objects",
+        "unicode": "1f55f",
+        "url": "./emojis/Objects/four-thirty_1f55f.webp"
+    },
+    {
+        "id": "emoji_rx6xu7jgn",
+        "name": "five-oclock_1f554",
+        "category": "Objects",
+        "unicode": "1f554",
+        "url": "./emojis/Objects/five-oclock_1f554.webp"
+    },
+    {
+        "id": "emoji_gz71aty1r",
+        "name": "five-thirty_1f560",
+        "category": "Objects",
+        "unicode": "1f560",
+        "url": "./emojis/Objects/five-thirty_1f560.webp"
+    },
+    {
+        "id": "emoji_7mgxwofm4",
+        "name": "six-oclock_1f555",
+        "category": "Objects",
+        "unicode": "1f555",
+        "url": "./emojis/Objects/six-oclock_1f555.webp"
+    },
+    {
+        "id": "emoji_simbjjp0g",
+        "name": "six-thirty_1f561",
+        "category": "Objects",
+        "unicode": "1f561",
+        "url": "./emojis/Objects/six-thirty_1f561.webp"
+    },
+    {
+        "id": "emoji_5tsjmkqgt",
+        "name": "seven-oclock_1f556",
+        "category": "Objects",
+        "unicode": "1f556",
+        "url": "./emojis/Objects/seven-oclock_1f556.webp"
+    },
+    {
+        "id": "emoji_h2aindjq6",
+        "name": "seven-thirty_1f562",
+        "category": "Objects",
+        "unicode": "1f562",
+        "url": "./emojis/Objects/seven-thirty_1f562.webp"
+    },
+    {
+        "id": "emoji_va44s9lo5",
+        "name": "eight-oclock_1f557",
+        "category": "Objects",
+        "unicode": "1f557",
+        "url": "./emojis/Objects/eight-oclock_1f557.webp"
+    },
+    {
+        "id": "emoji_1qulsxkry",
+        "name": "eight-thirty_1f563",
+        "category": "Objects",
+        "unicode": "1f563",
+        "url": "./emojis/Objects/eight-thirty_1f563.webp"
+    },
+    {
+        "id": "emoji_hbb7ue8os",
+        "name": "nine-oclock_1f558",
+        "category": "Objects",
+        "unicode": "1f558",
+        "url": "./emojis/Objects/nine-oclock_1f558.webp"
+    },
+    {
+        "id": "emoji_5e7fjgg2r",
+        "name": "nine-thirty_1f564",
+        "category": "Objects",
+        "unicode": "1f564",
+        "url": "./emojis/Objects/nine-thirty_1f564.webp"
+    },
+    {
+        "id": "emoji_qbjv8rkvw",
+        "name": "ten-oclock_1f559",
+        "category": "Objects",
+        "unicode": "1f559",
+        "url": "./emojis/Objects/ten-oclock_1f559.webp"
+    },
+    {
+        "id": "emoji_j57ful4di",
+        "name": "ten-thirty_1f565",
+        "category": "Objects",
+        "unicode": "1f565",
+        "url": "./emojis/Objects/ten-thirty_1f565.webp"
+    },
+    {
+        "id": "emoji_hi70u3mf8",
+        "name": "eleven-oclock_1f55a",
+        "category": "Objects",
+        "unicode": "1f55a",
+        "url": "./emojis/Objects/eleven-oclock_1f55a.webp"
+    },
+    {
+        "id": "emoji_l2e5fvgyd",
+        "name": "eleven-thirty_1f566",
+        "category": "Objects",
+        "unicode": "1f566",
+        "url": "./emojis/Objects/eleven-thirty_1f566.webp"
+    },
+    {
+        "id": "emoji_7mv6crdfk",
+        "name": "thermometer_1f321-fe0f",
+        "category": "Objects",
+        "unicode": "1f321-fe0f",
+        "url": "./emojis/Objects/thermometer_1f321-fe0f.webp"
+    },
+    {
+        "id": "emoji_ga29tsw0i",
+        "name": "ribbon_1f380",
+        "category": "Objects",
+        "unicode": "1f380",
+        "url": "./emojis/Objects/ribbon_1f380.webp"
+    },
+    {
+        "id": "emoji_dmelo2zmn",
+        "name": "reminder-ribbon_1f397-fe0f",
+        "category": "Objects",
+        "unicode": "1f397-fe0f",
+        "url": "./emojis/Objects/reminder-ribbon_1f397-fe0f.webp"
+    },
+    {
+        "id": "emoji_ytkhyfntk",
+        "name": "teddy-bear_1f9f8",
+        "category": "Objects",
+        "unicode": "1f9f8",
+        "url": "./emojis/Objects/teddy-bear_1f9f8.webp"
+    },
+    {
+        "id": "emoji_8jqgcwyxy",
+        "name": "thread_1f9f5",
+        "category": "Objects",
+        "unicode": "1f9f5",
+        "url": "./emojis/Objects/thread_1f9f5.webp"
+    },
+    {
+        "id": "emoji_duflwn07o",
+        "name": "sewing-needle_1faa1",
+        "category": "Objects",
+        "unicode": "1faa1",
+        "url": "./emojis/Objects/sewing-needle_1faa1.webp"
+    },
+    {
+        "id": "emoji_to13ha4rm",
+        "name": "yarn_1f9f6",
+        "category": "Objects",
+        "unicode": "1f9f6",
+        "url": "./emojis/Objects/yarn_1f9f6.webp"
+    },
+    {
+        "id": "emoji_9m0ps0rxc",
+        "name": "knot_1faa2",
+        "category": "Objects",
+        "unicode": "1faa2",
+        "url": "./emojis/Objects/knot_1faa2.webp"
+    },
+    {
+        "id": "emoji_diazu7kni",
+        "name": "glasses_1f453",
+        "category": "Objects",
+        "unicode": "1f453",
+        "url": "./emojis/Objects/glasses_1f453.webp"
+    },
+    {
+        "id": "emoji_3e2k2y1mk",
+        "name": "sunglasses_1f576-fe0f",
+        "category": "Objects",
+        "unicode": "1f576-fe0f",
+        "url": "./emojis/Objects/sunglasses_1f576-fe0f.webp"
+    },
+    {
+        "id": "emoji_yzhd4dtne",
+        "name": "goggles_1f97d",
+        "category": "Objects",
+        "unicode": "1f97d",
+        "url": "./emojis/Objects/goggles_1f97d.webp"
+    },
+    {
+        "id": "emoji_owd7pj18u",
+        "name": "lab-coat_1f97c",
+        "category": "Objects",
+        "unicode": "1f97c",
+        "url": "./emojis/Objects/lab-coat_1f97c.webp"
+    },
+    {
+        "id": "emoji_pl6lpt7w2",
+        "name": "safety-vest_1f9ba",
+        "category": "Objects",
+        "unicode": "1f9ba",
+        "url": "./emojis/Objects/safety-vest_1f9ba.webp"
+    },
+    {
+        "id": "emoji_pdd9182lr",
+        "name": "necktie_1f454",
+        "category": "Objects",
+        "unicode": "1f454",
+        "url": "./emojis/Objects/necktie_1f454.webp"
+    },
+    {
+        "id": "emoji_o3rak64tc",
+        "name": "t-shirt_1f455",
+        "category": "Objects",
+        "unicode": "1f455",
+        "url": "./emojis/Objects/t-shirt_1f455.webp"
+    },
+    {
+        "id": "emoji_vdccjjhq1",
+        "name": "jeans_1f456",
+        "category": "Objects",
+        "unicode": "1f456",
+        "url": "./emojis/Objects/jeans_1f456.webp"
+    },
+    {
+        "id": "emoji_3snz1z1ll",
+        "name": "scarf_1f9e3",
+        "category": "Objects",
+        "unicode": "1f9e3",
+        "url": "./emojis/Objects/scarf_1f9e3.webp"
+    },
+    {
+        "id": "emoji_9b9ye0ku3",
+        "name": "gloves_1f9e4",
+        "category": "Objects",
+        "unicode": "1f9e4",
+        "url": "./emojis/Objects/gloves_1f9e4.webp"
+    },
+    {
+        "id": "emoji_dv163fszi",
+        "name": "coat_1f9e5",
+        "category": "Objects",
+        "unicode": "1f9e5",
+        "url": "./emojis/Objects/coat_1f9e5.webp"
+    },
+    {
+        "id": "emoji_i5py36j9x",
+        "name": "socks_1f9e6",
+        "category": "Objects",
+        "unicode": "1f9e6",
+        "url": "./emojis/Objects/socks_1f9e6.webp"
+    },
+    {
+        "id": "emoji_45xprjk4a",
+        "name": "dress_1f457",
+        "category": "Objects",
+        "unicode": "1f457",
+        "url": "./emojis/Objects/dress_1f457.webp"
+    },
+    {
+        "id": "emoji_3nft8df4j",
+        "name": "kimono_1f458",
+        "category": "Objects",
+        "unicode": "1f458",
+        "url": "./emojis/Objects/kimono_1f458.webp"
+    },
+    {
+        "id": "emoji_3ly96dhpf",
+        "name": "sari_1f97b",
+        "category": "Objects",
+        "unicode": "1f97b",
+        "url": "./emojis/Objects/sari_1f97b.webp"
+    },
+    {
+        "id": "emoji_7np48js9e",
+        "name": "one-piece-swimsuit_1fa71",
+        "category": "Objects",
+        "unicode": "1fa71",
+        "url": "./emojis/Objects/one-piece-swimsuit_1fa71.webp"
+    },
+    {
+        "id": "emoji_vg72y9r81",
+        "name": "briefs_1fa72",
+        "category": "Objects",
+        "unicode": "1fa72",
+        "url": "./emojis/Objects/briefs_1fa72.webp"
+    },
+    {
+        "id": "emoji_cv5x5rou2",
+        "name": "shorts_1fa73",
+        "category": "Objects",
+        "unicode": "1fa73",
+        "url": "./emojis/Objects/shorts_1fa73.webp"
+    },
+    {
+        "id": "emoji_6ikz11xv1",
+        "name": "bikini_1f459",
+        "category": "Objects",
+        "unicode": "1f459",
+        "url": "./emojis/Objects/bikini_1f459.webp"
+    },
+    {
+        "id": "emoji_ox797ur5b",
+        "name": "womans-clothes_1f45a",
+        "category": "Objects",
+        "unicode": "1f45a",
+        "url": "./emojis/Objects/womans-clothes_1f45a.webp"
+    },
+    {
+        "id": "emoji_7erdgrar0",
+        "name": "folding-hand-fan_1faad",
+        "category": "Objects",
+        "unicode": "1faad",
+        "url": "./emojis/Objects/folding-hand-fan_1faad.webp"
+    },
+    {
+        "id": "emoji_y71sjwvqw",
+        "name": "purse_1f45b",
+        "category": "Objects",
+        "unicode": "1f45b",
+        "url": "./emojis/Objects/purse_1f45b.webp"
+    },
+    {
+        "id": "emoji_cecuks90y",
+        "name": "handbag_1f45c",
+        "category": "Objects",
+        "unicode": "1f45c",
+        "url": "./emojis/Objects/handbag_1f45c.webp"
+    },
+    {
+        "id": "emoji_e8fxboooa",
+        "name": "clutch-bag_1f45d",
+        "category": "Objects",
+        "unicode": "1f45d",
+        "url": "./emojis/Objects/clutch-bag_1f45d.webp"
+    },
+    {
+        "id": "emoji_2tfw9sbyt",
+        "name": "shopping-bags_1f6cd-fe0f",
+        "category": "Objects",
+        "unicode": "1f6cd-fe0f",
+        "url": "./emojis/Objects/shopping-bags_1f6cd-fe0f.webp"
+    },
+    {
+        "id": "emoji_unwabx6w1",
+        "name": "backpack_1f392",
+        "category": "Objects",
+        "unicode": "1f392",
+        "url": "./emojis/Objects/backpack_1f392.webp"
+    },
+    {
+        "id": "emoji_w8m7xvibp",
+        "name": "thong-sandal_1fa74",
+        "category": "Objects",
+        "unicode": "1fa74",
+        "url": "./emojis/Objects/thong-sandal_1fa74.webp"
+    },
+    {
+        "id": "emoji_ixpalxof0",
+        "name": "mans-shoe_1f45e",
+        "category": "Objects",
+        "unicode": "1f45e",
+        "url": "./emojis/Objects/mans-shoe_1f45e.webp"
+    },
+    {
+        "id": "emoji_bblwnigdo",
+        "name": "running-shoe_1f45f",
+        "category": "Objects",
+        "unicode": "1f45f",
+        "url": "./emojis/Objects/running-shoe_1f45f.webp"
+    },
+    {
+        "id": "emoji_hipt2ix95",
+        "name": "hiking-boot_1f97e",
+        "category": "Objects",
+        "unicode": "1f97e",
+        "url": "./emojis/Objects/hiking-boot_1f97e.webp"
+    },
+    {
+        "id": "emoji_xmiztc7z8",
+        "name": "flat-shoe_1f97f",
+        "category": "Objects",
+        "unicode": "1f97f",
+        "url": "./emojis/Objects/flat-shoe_1f97f.webp"
+    },
+    {
+        "id": "emoji_4qsadqn5s",
+        "name": "high-heeled-shoe_1f460",
+        "category": "Objects",
+        "unicode": "1f460",
+        "url": "./emojis/Objects/high-heeled-shoe_1f460.webp"
+    },
+    {
+        "id": "emoji_aq3bnx1ao",
+        "name": "womans-sandal_1f461",
+        "category": "Objects",
+        "unicode": "1f461",
+        "url": "./emojis/Objects/womans-sandal_1f461.webp"
+    },
+    {
+        "id": "emoji_xj32qf2k9",
+        "name": "ballet-shoes_1fa70",
+        "category": "Objects",
+        "unicode": "1fa70",
+        "url": "./emojis/Objects/ballet-shoes_1fa70.webp"
+    },
+    {
+        "id": "emoji_7uuccu5fq",
+        "name": "womans-boot_1f462",
+        "category": "Objects",
+        "unicode": "1f462",
+        "url": "./emojis/Objects/womans-boot_1f462.webp"
+    },
+    {
+        "id": "emoji_00ejk6gv4",
+        "name": "hair-pick_1faae",
+        "category": "Objects",
+        "unicode": "1faae",
+        "url": "./emojis/Objects/hair-pick_1faae.webp"
+    },
+    {
+        "id": "emoji_al48dyf0i",
+        "name": "crown_1f451",
+        "category": "Objects",
+        "unicode": "1f451",
+        "url": "./emojis/Objects/crown_1f451.webp"
+    },
+    {
+        "id": "emoji_ji28kq5cw",
+        "name": "womans-hat_1f452",
+        "category": "Objects",
+        "unicode": "1f452",
+        "url": "./emojis/Objects/womans-hat_1f452.webp"
+    },
+    {
+        "id": "emoji_ramjjaa4w",
+        "name": "top-hat_1f3a9",
+        "category": "Objects",
+        "unicode": "1f3a9",
+        "url": "./emojis/Objects/top-hat_1f3a9.webp"
+    },
+    {
+        "id": "emoji_jk9mlmcfh",
+        "name": "graduation-cap_1f393",
+        "category": "Objects",
+        "unicode": "1f393",
+        "url": "./emojis/Objects/graduation-cap_1f393.webp"
+    },
+    {
+        "id": "emoji_1qvqkityj",
+        "name": "billed-cap_1f9e2",
+        "category": "Objects",
+        "unicode": "1f9e2",
+        "url": "./emojis/Objects/billed-cap_1f9e2.webp"
+    },
+    {
+        "id": "emoji_65pasy8yu",
+        "name": "military-helmet_1fa96",
+        "category": "Objects",
+        "unicode": "1fa96",
+        "url": "./emojis/Objects/military-helmet_1fa96.webp"
+    },
+    {
+        "id": "emoji_kkp41gvd3",
+        "name": "rescue-workers-helmet_26d1-fe0f",
+        "category": "Objects",
+        "unicode": "26d1-fe0f",
+        "url": "./emojis/Objects/rescue-workers-helmet_26d1-fe0f.webp"
+    },
+    {
+        "id": "emoji_adt06ug4a",
+        "name": "prayer-beads_1f4ff",
+        "category": "Objects",
+        "unicode": "1f4ff",
+        "url": "./emojis/Objects/prayer-beads_1f4ff.webp"
+    },
+    {
+        "id": "emoji_y1tpnmlfp",
+        "name": "lipstick_1f484",
+        "category": "Objects",
+        "unicode": "1f484",
+        "url": "./emojis/Objects/lipstick_1f484.webp"
+    },
+    {
+        "id": "emoji_jqzn48kz4",
+        "name": "ring_1f48d",
+        "category": "Objects",
+        "unicode": "1f48d",
+        "url": "./emojis/Objects/ring_1f48d.webp"
+    },
+    {
+        "id": "emoji_r3ik35u7g",
+        "name": "gem-stone_1f48e",
+        "category": "Objects",
+        "unicode": "1f48e",
+        "url": "./emojis/Objects/gem-stone_1f48e.webp"
+    },
+    {
+        "id": "emoji_ro5rme097",
+        "name": "muted-speaker_1f507",
+        "category": "Objects",
+        "unicode": "1f507",
+        "url": "./emojis/Objects/muted-speaker_1f507.webp"
+    },
+    {
+        "id": "emoji_bn1w0b6xr",
+        "name": "speaker-low-volume_1f508",
+        "category": "Objects",
+        "unicode": "1f508",
+        "url": "./emojis/Objects/speaker-low-volume_1f508.webp"
+    },
+    {
+        "id": "emoji_5ruc5pvnw",
+        "name": "speaker-medium-volume_1f509",
+        "category": "Objects",
+        "unicode": "1f509",
+        "url": "./emojis/Objects/speaker-medium-volume_1f509.webp"
+    },
+    {
+        "id": "emoji_y6wncwowv",
+        "name": "speaker-high-volume_1f50a",
+        "category": "Objects",
+        "unicode": "1f50a",
+        "url": "./emojis/Objects/speaker-high-volume_1f50a.webp"
+    },
+    {
+        "id": "emoji_u5k1srht8",
+        "name": "loudspeaker_1f4e2",
+        "category": "Objects",
+        "unicode": "1f4e2",
+        "url": "./emojis/Objects/loudspeaker_1f4e2.webp"
+    },
+    {
+        "id": "emoji_jfsx24zea",
+        "name": "megaphone_1f4e3",
+        "category": "Objects",
+        "unicode": "1f4e3",
+        "url": "./emojis/Objects/megaphone_1f4e3.webp"
+    },
+    {
+        "id": "emoji_mim3w7mm2",
+        "name": "postal-horn_1f4ef",
+        "category": "Objects",
+        "unicode": "1f4ef",
+        "url": "./emojis/Objects/postal-horn_1f4ef.webp"
+    },
+    {
+        "id": "emoji_isf3h8c89",
+        "name": "bell_1f514",
+        "category": "Objects",
+        "unicode": "1f514",
+        "url": "./emojis/Objects/bell_1f514.webp"
+    },
+    {
+        "id": "emoji_h1a8izp1p",
+        "name": "bell-with-slash_1f515",
+        "category": "Objects",
+        "unicode": "1f515",
+        "url": "./emojis/Objects/bell-with-slash_1f515.webp"
+    },
+    {
+        "id": "emoji_o206j6b3t",
+        "name": "musical-score_1f3bc",
+        "category": "Objects",
+        "unicode": "1f3bc",
+        "url": "./emojis/Objects/musical-score_1f3bc.webp"
+    },
+    {
+        "id": "emoji_il7ph5hio",
+        "name": "musical-note_1f3b5",
+        "category": "Objects",
+        "unicode": "1f3b5",
+        "url": "./emojis/Objects/musical-note_1f3b5.webp"
+    },
+    {
+        "id": "emoji_zbhhxl2pm",
+        "name": "musical-notes_1f3b6",
+        "category": "Objects",
+        "unicode": "1f3b6",
+        "url": "./emojis/Objects/musical-notes_1f3b6.webp"
+    },
+    {
+        "id": "emoji_57wcbrh3v",
+        "name": "studio-microphone_1f399-fe0f",
+        "category": "Objects",
+        "unicode": "1f399-fe0f",
+        "url": "./emojis/Objects/studio-microphone_1f399-fe0f.webp"
+    },
+    {
+        "id": "emoji_6oix66tr0",
+        "name": "level-slider_1f39a-fe0f",
+        "category": "Objects",
+        "unicode": "1f39a-fe0f",
+        "url": "./emojis/Objects/level-slider_1f39a-fe0f.webp"
+    },
+    {
+        "id": "emoji_fcmdnw9wl",
+        "name": "control-knobs_1f39b-fe0f",
+        "category": "Objects",
+        "unicode": "1f39b-fe0f",
+        "url": "./emojis/Objects/control-knobs_1f39b-fe0f.webp"
+    },
+    {
+        "id": "emoji_24icp3n8y",
+        "name": "microphone_1f3a4",
+        "category": "Objects",
+        "unicode": "1f3a4",
+        "url": "./emojis/Objects/microphone_1f3a4.webp"
+    },
+    {
+        "id": "emoji_ebm53fkbq",
+        "name": "headphone_1f3a7",
+        "category": "Objects",
+        "unicode": "1f3a7",
+        "url": "./emojis/Objects/headphone_1f3a7.webp"
+    },
+    {
+        "id": "emoji_jw9cyidso",
+        "name": "radio_1f4fb",
+        "category": "Objects",
+        "unicode": "1f4fb",
+        "url": "./emojis/Objects/radio_1f4fb.webp"
+    },
+    {
+        "id": "emoji_voyo6osex",
+        "name": "saxophone_1f3b7",
+        "category": "Objects",
+        "unicode": "1f3b7",
+        "url": "./emojis/Objects/saxophone_1f3b7.webp"
+    },
+    {
+        "id": "emoji_p8q8377cv",
+        "name": "accordion_1fa97",
+        "category": "Objects",
+        "unicode": "1fa97",
+        "url": "./emojis/Objects/accordion_1fa97.webp"
+    },
+    {
+        "id": "emoji_0lp7l5l9a",
+        "name": "guitar_1f3b8",
+        "category": "Objects",
+        "unicode": "1f3b8",
+        "url": "./emojis/Objects/guitar_1f3b8.webp"
+    },
+    {
+        "id": "emoji_cres4a8r3",
+        "name": "musical-keyboard_1f3b9",
+        "category": "Objects",
+        "unicode": "1f3b9",
+        "url": "./emojis/Objects/musical-keyboard_1f3b9.webp"
+    },
+    {
+        "id": "emoji_gh6qpnzb1",
+        "name": "trumpet_1f3ba",
+        "category": "Objects",
+        "unicode": "1f3ba",
+        "url": "./emojis/Objects/trumpet_1f3ba.webp"
+    },
+    {
+        "id": "emoji_92iorpj0b",
+        "name": "violin_1f3bb",
+        "category": "Objects",
+        "unicode": "1f3bb",
+        "url": "./emojis/Objects/violin_1f3bb.webp"
+    },
+    {
+        "id": "emoji_dg2vodaal",
+        "name": "banjo_1fa95",
+        "category": "Objects",
+        "unicode": "1fa95",
+        "url": "./emojis/Objects/banjo_1fa95.webp"
+    },
+    {
+        "id": "emoji_z4pp1q19p",
+        "name": "drum_1f941",
+        "category": "Objects",
+        "unicode": "1f941",
+        "url": "./emojis/Objects/drum_1f941.webp"
+    },
+    {
+        "id": "emoji_hjm4titb8",
+        "name": "long-drum_1fa98",
+        "category": "Objects",
+        "unicode": "1fa98",
+        "url": "./emojis/Objects/long-drum_1fa98.webp"
+    },
+    {
+        "id": "emoji_5frlhh6ce",
+        "name": "maracas_1fa87",
+        "category": "Objects",
+        "unicode": "1fa87",
+        "url": "./emojis/Objects/maracas_1fa87.webp"
+    },
+    {
+        "id": "emoji_bpifcci8t",
+        "name": "flute_1fa88",
+        "category": "Objects",
+        "unicode": "1fa88",
+        "url": "./emojis/Objects/flute_1fa88.webp"
+    },
+    {
+        "id": "emoji_qr6p9xakg",
+        "name": "mobile-phone_1f4f1",
+        "category": "Objects",
+        "unicode": "1f4f1",
+        "url": "./emojis/Objects/mobile-phone_1f4f1.webp"
+    },
+    {
+        "id": "emoji_032uopvl1",
+        "name": "mobile-phone-with-arrow_1f4f2",
+        "category": "Objects",
+        "unicode": "1f4f2",
+        "url": "./emojis/Objects/mobile-phone-with-arrow_1f4f2.webp"
+    },
+    {
+        "id": "emoji_16sbhgra6",
+        "name": "telephone_260e-fe0f",
+        "category": "Objects",
+        "unicode": "260e-fe0f",
+        "url": "./emojis/Objects/telephone_260e-fe0f.webp"
+    },
+    {
+        "id": "emoji_6kuvg8uhy",
+        "name": "telephone-receiver_1f4de",
+        "category": "Objects",
+        "unicode": "1f4de",
+        "url": "./emojis/Objects/telephone-receiver_1f4de.webp"
+    },
+    {
+        "id": "emoji_r2ww1e6k5",
+        "name": "pager_1f4df",
+        "category": "Objects",
+        "unicode": "1f4df",
+        "url": "./emojis/Objects/pager_1f4df.webp"
+    },
+    {
+        "id": "emoji_rplx2evh3",
+        "name": "fax-machine_1f4e0",
+        "category": "Objects",
+        "unicode": "1f4e0",
+        "url": "./emojis/Objects/fax-machine_1f4e0.webp"
+    },
+    {
+        "id": "emoji_elukbpgre",
+        "name": "battery_1f50b",
+        "category": "Objects",
+        "unicode": "1f50b",
+        "url": "./emojis/Objects/battery_1f50b.webp"
+    },
+    {
+        "id": "emoji_sivbaappl",
+        "name": "low-battery_1faab",
+        "category": "Objects",
+        "unicode": "1faab",
+        "url": "./emojis/Objects/low-battery_1faab.webp"
+    },
+    {
+        "id": "emoji_i7rekv69k",
+        "name": "electric-plug_1f50c",
+        "category": "Objects",
+        "unicode": "1f50c",
+        "url": "./emojis/Objects/electric-plug_1f50c.webp"
+    },
+    {
+        "id": "emoji_f6l3l3dlt",
+        "name": "laptop_1f4bb",
+        "category": "Objects",
+        "unicode": "1f4bb",
+        "url": "./emojis/Objects/laptop_1f4bb.webp"
+    },
+    {
+        "id": "emoji_dlgzs7lyb",
+        "name": "desktop-computer_1f5a5-fe0f",
+        "category": "Objects",
+        "unicode": "1f5a5-fe0f",
+        "url": "./emojis/Objects/desktop-computer_1f5a5-fe0f.webp"
+    },
+    {
+        "id": "emoji_4li28x3vb",
+        "name": "printer_1f5a8-fe0f",
+        "category": "Objects",
+        "unicode": "1f5a8-fe0f",
+        "url": "./emojis/Objects/printer_1f5a8-fe0f.webp"
+    },
+    {
+        "id": "emoji_dv4z6k313",
+        "name": "keyboard_2328-fe0f",
+        "category": "Objects",
+        "unicode": "2328-fe0f",
+        "url": "./emojis/Objects/keyboard_2328-fe0f.webp"
+    },
+    {
+        "id": "emoji_73m54lbgi",
+        "name": "computer-mouse_1f5b1-fe0f",
+        "category": "Objects",
+        "unicode": "1f5b1-fe0f",
+        "url": "./emojis/Objects/computer-mouse_1f5b1-fe0f.webp"
+    },
+    {
+        "id": "emoji_0e6fzn3bb",
+        "name": "trackball_1f5b2-fe0f",
+        "category": "Objects",
+        "unicode": "1f5b2-fe0f",
+        "url": "./emojis/Objects/trackball_1f5b2-fe0f.webp"
+    },
+    {
+        "id": "emoji_zkisj9bj7",
+        "name": "computer-disk_1f4bd",
+        "category": "Objects",
+        "unicode": "1f4bd",
+        "url": "./emojis/Objects/computer-disk_1f4bd.webp"
+    },
+    {
+        "id": "emoji_jnvbelrpr",
+        "name": "floppy-disk_1f4be",
+        "category": "Objects",
+        "unicode": "1f4be",
+        "url": "./emojis/Objects/floppy-disk_1f4be.webp"
+    },
+    {
+        "id": "emoji_bylbmvvhi",
+        "name": "optical-disk_1f4bf",
+        "category": "Objects",
+        "unicode": "1f4bf",
+        "url": "./emojis/Objects/optical-disk_1f4bf.webp"
+    },
+    {
+        "id": "emoji_vse18g38c",
+        "name": "dvd_1f4c0",
+        "category": "Objects",
+        "unicode": "1f4c0",
+        "url": "./emojis/Objects/dvd_1f4c0.webp"
+    },
+    {
+        "id": "emoji_7y92qgiv1",
+        "name": "abacus_1f9ee",
+        "category": "Objects",
+        "unicode": "1f9ee",
+        "url": "./emojis/Objects/abacus_1f9ee.webp"
+    },
+    {
+        "id": "emoji_l2m7r5dzv",
+        "name": "movie-camera_1f3a5",
+        "category": "Objects",
+        "unicode": "1f3a5",
+        "url": "./emojis/Objects/movie-camera_1f3a5.webp"
+    },
+    {
+        "id": "emoji_9gfi04920",
+        "name": "film-frames_1f39e-fe0f",
+        "category": "Objects",
+        "unicode": "1f39e-fe0f",
+        "url": "./emojis/Objects/film-frames_1f39e-fe0f.webp"
+    },
+    {
+        "id": "emoji_fd7ne5bs9",
+        "name": "film-projector_1f4fd-fe0f",
+        "category": "Objects",
+        "unicode": "1f4fd-fe0f",
+        "url": "./emojis/Objects/film-projector_1f4fd-fe0f.webp"
+    },
+    {
+        "id": "emoji_0tkkuyd7s",
+        "name": "clapper-board_1f3ac",
+        "category": "Objects",
+        "unicode": "1f3ac",
+        "url": "./emojis/Objects/clapper-board_1f3ac.webp"
+    },
+    {
+        "id": "emoji_o2mgis149",
+        "name": "television_1f4fa",
+        "category": "Objects",
+        "unicode": "1f4fa",
+        "url": "./emojis/Objects/television_1f4fa.webp"
+    },
+    {
+        "id": "emoji_7ez15uve2",
+        "name": "camera_1f4f7",
+        "category": "Objects",
+        "unicode": "1f4f7",
+        "url": "./emojis/Objects/camera_1f4f7.webp"
+    },
+    {
+        "id": "emoji_7rx33if76",
+        "name": "camera-with-flash_1f4f8",
+        "category": "Objects",
+        "unicode": "1f4f8",
+        "url": "./emojis/Objects/camera-with-flash_1f4f8.webp"
+    },
+    {
+        "id": "emoji_rdohcidlj",
+        "name": "video-camera_1f4f9",
+        "category": "Objects",
+        "unicode": "1f4f9",
+        "url": "./emojis/Objects/video-camera_1f4f9.webp"
+    },
+    {
+        "id": "emoji_d9rgw6hls",
+        "name": "videocassette_1f4fc",
+        "category": "Objects",
+        "unicode": "1f4fc",
+        "url": "./emojis/Objects/videocassette_1f4fc.webp"
+    },
+    {
+        "id": "emoji_h6jrbwm5w",
+        "name": "magnifying-glass-tilted-left_1f50d",
+        "category": "Objects",
+        "unicode": "1f50d",
+        "url": "./emojis/Objects/magnifying-glass-tilted-left_1f50d.webp"
+    },
+    {
+        "id": "emoji_jn9actwme",
+        "name": "magnifying-glass-tilted-right_1f50e",
+        "category": "Objects",
+        "unicode": "1f50e",
+        "url": "./emojis/Objects/magnifying-glass-tilted-right_1f50e.webp"
+    },
+    {
+        "id": "emoji_xohh5bq1t",
+        "name": "candle_1f56f-fe0f",
+        "category": "Objects",
+        "unicode": "1f56f-fe0f",
+        "url": "./emojis/Objects/candle_1f56f-fe0f.webp"
+    },
+    {
+        "id": "emoji_uofz58e98",
+        "name": "light-bulb_1f4a1",
+        "category": "Objects",
+        "unicode": "1f4a1",
+        "url": "./emojis/Objects/light-bulb_1f4a1.webp"
+    },
+    {
+        "id": "emoji_weetcbnqf",
+        "name": "flashlight_1f526",
+        "category": "Objects",
+        "unicode": "1f526",
+        "url": "./emojis/Objects/flashlight_1f526.webp"
+    },
+    {
+        "id": "emoji_9x54qoqrn",
+        "name": "red-paper-lantern_1f3ee",
+        "category": "Objects",
+        "unicode": "1f3ee",
+        "url": "./emojis/Objects/red-paper-lantern_1f3ee.webp"
+    },
+    {
+        "id": "emoji_ob6nowysq",
+        "name": "diya-lamp_1fa94",
+        "category": "Objects",
+        "unicode": "1fa94",
+        "url": "./emojis/Objects/diya-lamp_1fa94.webp"
+    },
+    {
+        "id": "emoji_pj7spx3xd",
+        "name": "notebook-with-decorative-cover_1f4d4",
+        "category": "Objects",
+        "unicode": "1f4d4",
+        "url": "./emojis/Objects/notebook-with-decorative-cover_1f4d4.webp"
+    },
+    {
+        "id": "emoji_vxb0yw8wn",
+        "name": "closed-book_1f4d5",
+        "category": "Objects",
+        "unicode": "1f4d5",
+        "url": "./emojis/Objects/closed-book_1f4d5.webp"
+    },
+    {
+        "id": "emoji_55472uoea",
+        "name": "open-book_1f4d6",
+        "category": "Objects",
+        "unicode": "1f4d6",
+        "url": "./emojis/Objects/open-book_1f4d6.webp"
+    },
+    {
+        "id": "emoji_8gby1owid",
+        "name": "green-book_1f4d7",
+        "category": "Objects",
+        "unicode": "1f4d7",
+        "url": "./emojis/Objects/green-book_1f4d7.webp"
+    },
+    {
+        "id": "emoji_oa6dy83s4",
+        "name": "blue-book_1f4d8",
+        "category": "Objects",
+        "unicode": "1f4d8",
+        "url": "./emojis/Objects/blue-book_1f4d8.webp"
+    },
+    {
+        "id": "emoji_y6ot0e8v0",
+        "name": "orange-book_1f4d9",
+        "category": "Objects",
+        "unicode": "1f4d9",
+        "url": "./emojis/Objects/orange-book_1f4d9.webp"
+    },
+    {
+        "id": "emoji_ihidkg5b1",
+        "name": "books_1f4da",
+        "category": "Objects",
+        "unicode": "1f4da",
+        "url": "./emojis/Objects/books_1f4da.webp"
+    },
+    {
+        "id": "emoji_bnig1g6ah",
+        "name": "notebook_1f4d3",
+        "category": "Objects",
+        "unicode": "1f4d3",
+        "url": "./emojis/Objects/notebook_1f4d3.webp"
+    },
+    {
+        "id": "emoji_e00598279",
+        "name": "ledger_1f4d2",
+        "category": "Objects",
+        "unicode": "1f4d2",
+        "url": "./emojis/Objects/ledger_1f4d2.webp"
+    },
+    {
+        "id": "emoji_l6ohd1ket",
+        "name": "page-with-curl_1f4c3",
+        "category": "Objects",
+        "unicode": "1f4c3",
+        "url": "./emojis/Objects/page-with-curl_1f4c3.webp"
+    },
+    {
+        "id": "emoji_qncykwdw7",
+        "name": "scroll_1f4dc",
+        "category": "Objects",
+        "unicode": "1f4dc",
+        "url": "./emojis/Objects/scroll_1f4dc.webp"
+    },
+    {
+        "id": "emoji_3xw6nj1xg",
+        "name": "page-facing-up_1f4c4",
+        "category": "Objects",
+        "unicode": "1f4c4",
+        "url": "./emojis/Objects/page-facing-up_1f4c4.webp"
+    },
+    {
+        "id": "emoji_a22q1al5f",
+        "name": "newspaper_1f4f0",
+        "category": "Objects",
+        "unicode": "1f4f0",
+        "url": "./emojis/Objects/newspaper_1f4f0.webp"
+    },
+    {
+        "id": "emoji_ps1qc7pje",
+        "name": "rolled-up-newspaper_1f5de-fe0f",
+        "category": "Objects",
+        "unicode": "1f5de-fe0f",
+        "url": "./emojis/Objects/rolled-up-newspaper_1f5de-fe0f.webp"
+    },
+    {
+        "id": "emoji_msfkbax6c",
+        "name": "bookmark-tabs_1f4d1",
+        "category": "Objects",
+        "unicode": "1f4d1",
+        "url": "./emojis/Objects/bookmark-tabs_1f4d1.webp"
+    },
+    {
+        "id": "emoji_ki3rt8r0n",
+        "name": "bookmark_1f516",
+        "category": "Objects",
+        "unicode": "1f516",
+        "url": "./emojis/Objects/bookmark_1f516.webp"
+    },
+    {
+        "id": "emoji_ppo16ffav",
+        "name": "label_1f3f7-fe0f",
+        "category": "Objects",
+        "unicode": "1f3f7-fe0f",
+        "url": "./emojis/Objects/label_1f3f7-fe0f.webp"
+    },
+    {
+        "id": "emoji_ommd3t60z",
+        "name": "money-bag_1f4b0",
+        "category": "Objects",
+        "unicode": "1f4b0",
+        "url": "./emojis/Objects/money-bag_1f4b0.webp"
+    },
+    {
+        "id": "emoji_6prune3vq",
+        "name": "coin_1fa99",
+        "category": "Objects",
+        "unicode": "1fa99",
+        "url": "./emojis/Objects/coin_1fa99.webp"
+    },
+    {
+        "id": "emoji_03cx7kb28",
+        "name": "yen-banknote_1f4b4",
+        "category": "Objects",
+        "unicode": "1f4b4",
+        "url": "./emojis/Objects/yen-banknote_1f4b4.webp"
+    },
+    {
+        "id": "emoji_q5wmq7lky",
+        "name": "dollar-banknote_1f4b5",
+        "category": "Objects",
+        "unicode": "1f4b5",
+        "url": "./emojis/Objects/dollar-banknote_1f4b5.webp"
+    },
+    {
+        "id": "emoji_q2n81p4o7",
+        "name": "euro-banknote_1f4b6",
+        "category": "Objects",
+        "unicode": "1f4b6",
+        "url": "./emojis/Objects/euro-banknote_1f4b6.webp"
+    },
+    {
+        "id": "emoji_4750cjjmt",
+        "name": "pound-banknote_1f4b7",
+        "category": "Objects",
+        "unicode": "1f4b7",
+        "url": "./emojis/Objects/pound-banknote_1f4b7.webp"
+    },
+    {
+        "id": "emoji_c0lbbjzln",
+        "name": "money-with-wings_1f4b8",
+        "category": "Objects",
+        "unicode": "1f4b8",
+        "url": "./emojis/Objects/money-with-wings_1f4b8.webp"
+    },
+    {
+        "id": "emoji_p2vpk94tv",
+        "name": "credit-card_1f4b3",
+        "category": "Objects",
+        "unicode": "1f4b3",
+        "url": "./emojis/Objects/credit-card_1f4b3.webp"
+    },
+    {
+        "id": "emoji_pvm6uegor",
+        "name": "receipt_1f9fe",
+        "category": "Objects",
+        "unicode": "1f9fe",
+        "url": "./emojis/Objects/receipt_1f9fe.webp"
+    },
+    {
+        "id": "emoji_v2333sesl",
+        "name": "chart-increasing-with-yen_1f4b9",
+        "category": "Objects",
+        "unicode": "1f4b9",
+        "url": "./emojis/Objects/chart-increasing-with-yen_1f4b9.webp"
+    },
+    {
+        "id": "emoji_4sh0rhsfh",
+        "name": "envelope_2709-fe0f",
+        "category": "Objects",
+        "unicode": "2709-fe0f",
+        "url": "./emojis/Objects/envelope_2709-fe0f.webp"
+    },
+    {
+        "id": "emoji_25eiqbt9s",
+        "name": "e-mail_1f4e7",
+        "category": "Objects",
+        "unicode": "1f4e7",
+        "url": "./emojis/Objects/e-mail_1f4e7.webp"
+    },
+    {
+        "id": "emoji_38tpm1oxo",
+        "name": "incoming-envelope_1f4e8",
+        "category": "Objects",
+        "unicode": "1f4e8",
+        "url": "./emojis/Objects/incoming-envelope_1f4e8.webp"
+    },
+    {
+        "id": "emoji_ve402kgz6",
+        "name": "envelope-with-arrow_1f4e9",
+        "category": "Objects",
+        "unicode": "1f4e9",
+        "url": "./emojis/Objects/envelope-with-arrow_1f4e9.webp"
+    },
+    {
+        "id": "emoji_a1onzwr10",
+        "name": "outbox-tray_1f4e4",
+        "category": "Objects",
+        "unicode": "1f4e4",
+        "url": "./emojis/Objects/outbox-tray_1f4e4.webp"
+    },
+    {
+        "id": "emoji_quvfjask5",
+        "name": "inbox-tray_1f4e5",
+        "category": "Objects",
+        "unicode": "1f4e5",
+        "url": "./emojis/Objects/inbox-tray_1f4e5.webp"
+    },
+    {
+        "id": "emoji_jy6nhcmj0",
+        "name": "package_1f4e6",
+        "category": "Objects",
+        "unicode": "1f4e6",
+        "url": "./emojis/Objects/package_1f4e6.webp"
+    },
+    {
+        "id": "emoji_5m2szz34g",
+        "name": "closed-mailbox-with-raised-flag_1f4eb",
+        "category": "Objects",
+        "unicode": "1f4eb",
+        "url": "./emojis/Objects/closed-mailbox-with-raised-flag_1f4eb.webp"
+    },
+    {
+        "id": "emoji_k9pd2ph16",
+        "name": "closed-mailbox-with-lowered-flag_1f4ea",
+        "category": "Objects",
+        "unicode": "1f4ea",
+        "url": "./emojis/Objects/closed-mailbox-with-lowered-flag_1f4ea.webp"
+    },
+    {
+        "id": "emoji_kgpvigem5",
+        "name": "open-mailbox-with-raised-flag_1f4ec",
+        "category": "Objects",
+        "unicode": "1f4ec",
+        "url": "./emojis/Objects/open-mailbox-with-raised-flag_1f4ec.webp"
+    },
+    {
+        "id": "emoji_qksxqgur9",
+        "name": "open-mailbox-with-lowered-flag_1f4ed",
+        "category": "Objects",
+        "unicode": "1f4ed",
+        "url": "./emojis/Objects/open-mailbox-with-lowered-flag_1f4ed.webp"
+    },
+    {
+        "id": "emoji_io0kmy2gm",
+        "name": "postbox_1f4ee",
+        "category": "Objects",
+        "unicode": "1f4ee",
+        "url": "./emojis/Objects/postbox_1f4ee.webp"
+    },
+    {
+        "id": "emoji_41pf2trfe",
+        "name": "ballot-box-with-ballot_1f5f3-fe0f",
+        "category": "Objects",
+        "unicode": "1f5f3-fe0f",
+        "url": "./emojis/Objects/ballot-box-with-ballot_1f5f3-fe0f.webp"
+    },
+    {
+        "id": "emoji_b1vwsj6bu",
+        "name": "pencil_270f-fe0f",
+        "category": "Objects",
+        "unicode": "270f-fe0f",
+        "url": "./emojis/Objects/pencil_270f-fe0f.webp"
+    },
+    {
+        "id": "emoji_28hjx9sa9",
+        "name": "black-nib_2712-fe0f",
+        "category": "Objects",
+        "unicode": "2712-fe0f",
+        "url": "./emojis/Objects/black-nib_2712-fe0f.webp"
+    },
+    {
+        "id": "emoji_pwbost5l9",
+        "name": "fountain-pen_1f58b-fe0f",
+        "category": "Objects",
+        "unicode": "1f58b-fe0f",
+        "url": "./emojis/Objects/fountain-pen_1f58b-fe0f.webp"
+    },
+    {
+        "id": "emoji_k0zrcaiak",
+        "name": "pen_1f58a-fe0f",
+        "category": "Objects",
+        "unicode": "1f58a-fe0f",
+        "url": "./emojis/Objects/pen_1f58a-fe0f.webp"
+    },
+    {
+        "id": "emoji_igbklkpgx",
+        "name": "paintbrush_1f58c-fe0f",
+        "category": "Objects",
+        "unicode": "1f58c-fe0f",
+        "url": "./emojis/Objects/paintbrush_1f58c-fe0f.webp"
+    },
+    {
+        "id": "emoji_7dioymbtp",
+        "name": "crayon_1f58d-fe0f",
+        "category": "Objects",
+        "unicode": "1f58d-fe0f",
+        "url": "./emojis/Objects/crayon_1f58d-fe0f.webp"
+    },
+    {
+        "id": "emoji_w34dxtpo3",
+        "name": "memo_1f4dd",
+        "category": "Objects",
+        "unicode": "1f4dd",
+        "url": "./emojis/Objects/memo_1f4dd.webp"
+    },
+    {
+        "id": "emoji_h74uqmtl8",
+        "name": "briefcase_1f4bc",
+        "category": "Objects",
+        "unicode": "1f4bc",
+        "url": "./emojis/Objects/briefcase_1f4bc.webp"
+    },
+    {
+        "id": "emoji_5wn1d24vy",
+        "name": "file-folder_1f4c1",
+        "category": "Objects",
+        "unicode": "1f4c1",
+        "url": "./emojis/Objects/file-folder_1f4c1.webp"
+    },
+    {
+        "id": "emoji_cfsfjxb3h",
+        "name": "open-file-folder_1f4c2",
+        "category": "Objects",
+        "unicode": "1f4c2",
+        "url": "./emojis/Objects/open-file-folder_1f4c2.webp"
+    },
+    {
+        "id": "emoji_rt4xj7wda",
+        "name": "card-index-dividers_1f5c2-fe0f",
+        "category": "Objects",
+        "unicode": "1f5c2-fe0f",
+        "url": "./emojis/Objects/card-index-dividers_1f5c2-fe0f.webp"
+    },
+    {
+        "id": "emoji_hy2lrbnfd",
+        "name": "calendar_1f4c5",
+        "category": "Objects",
+        "unicode": "1f4c5",
+        "url": "./emojis/Objects/calendar_1f4c5.webp"
+    },
+    {
+        "id": "emoji_ztigyzdk8",
+        "name": "tear-off-calendar_1f4c6",
+        "category": "Objects",
+        "unicode": "1f4c6",
+        "url": "./emojis/Objects/tear-off-calendar_1f4c6.webp"
+    },
+    {
+        "id": "emoji_jvb2lf6ej",
+        "name": "spiral-notepad_1f5d2-fe0f",
+        "category": "Objects",
+        "unicode": "1f5d2-fe0f",
+        "url": "./emojis/Objects/spiral-notepad_1f5d2-fe0f.webp"
+    },
+    {
+        "id": "emoji_k57dum3fy",
+        "name": "spiral-calendar_1f5d3-fe0f",
+        "category": "Objects",
+        "unicode": "1f5d3-fe0f",
+        "url": "./emojis/Objects/spiral-calendar_1f5d3-fe0f.webp"
+    },
+    {
+        "id": "emoji_oiynzir76",
+        "name": "card-index_1f4c7",
+        "category": "Objects",
+        "unicode": "1f4c7",
+        "url": "./emojis/Objects/card-index_1f4c7.webp"
+    },
+    {
+        "id": "emoji_7b15p2g69",
+        "name": "chart-increasing_1f4c8",
+        "category": "Objects",
+        "unicode": "1f4c8",
+        "url": "./emojis/Objects/chart-increasing_1f4c8.webp"
+    },
+    {
+        "id": "emoji_osmgt5fw6",
+        "name": "chart-decreasing_1f4c9",
+        "category": "Objects",
+        "unicode": "1f4c9",
+        "url": "./emojis/Objects/chart-decreasing_1f4c9.webp"
+    },
+    {
+        "id": "emoji_ixillguph",
+        "name": "bar-chart_1f4ca",
+        "category": "Objects",
+        "unicode": "1f4ca",
+        "url": "./emojis/Objects/bar-chart_1f4ca.webp"
+    },
+    {
+        "id": "emoji_ofmgw4yua",
+        "name": "clipboard_1f4cb",
+        "category": "Objects",
+        "unicode": "1f4cb",
+        "url": "./emojis/Objects/clipboard_1f4cb.webp"
+    },
+    {
+        "id": "emoji_c32cg23mr",
+        "name": "pushpin_1f4cc",
+        "category": "Objects",
+        "unicode": "1f4cc",
+        "url": "./emojis/Objects/pushpin_1f4cc.webp"
+    },
+    {
+        "id": "emoji_nmuvl2rt6",
+        "name": "round-pushpin_1f4cd",
+        "category": "Objects",
+        "unicode": "1f4cd",
+        "url": "./emojis/Objects/round-pushpin_1f4cd.webp"
+    },
+    {
+        "id": "emoji_iqbqdixb3",
+        "name": "paperclip_1f4ce",
+        "category": "Objects",
+        "unicode": "1f4ce",
+        "url": "./emojis/Objects/paperclip_1f4ce.webp"
+    },
+    {
+        "id": "emoji_8i8fufbfy",
+        "name": "linked-paperclips_1f587-fe0f",
+        "category": "Objects",
+        "unicode": "1f587-fe0f",
+        "url": "./emojis/Objects/linked-paperclips_1f587-fe0f.webp"
+    },
+    {
+        "id": "emoji_kd1jxxeh4",
+        "name": "straight-ruler_1f4cf",
+        "category": "Objects",
+        "unicode": "1f4cf",
+        "url": "./emojis/Objects/straight-ruler_1f4cf.webp"
+    },
+    {
+        "id": "emoji_79uqheeff",
+        "name": "triangular-ruler_1f4d0",
+        "category": "Objects",
+        "unicode": "1f4d0",
+        "url": "./emojis/Objects/triangular-ruler_1f4d0.webp"
+    },
+    {
+        "id": "emoji_hfihmg679",
+        "name": "scissors_2702-fe0f",
+        "category": "Objects",
+        "unicode": "2702-fe0f",
+        "url": "./emojis/Objects/scissors_2702-fe0f.webp"
+    },
+    {
+        "id": "emoji_fccht6i5w",
+        "name": "card-file-box_1f5c3-fe0f",
+        "category": "Objects",
+        "unicode": "1f5c3-fe0f",
+        "url": "./emojis/Objects/card-file-box_1f5c3-fe0f.webp"
+    },
+    {
+        "id": "emoji_zypqpcf2m",
+        "name": "file-cabinet_1f5c4-fe0f",
+        "category": "Objects",
+        "unicode": "1f5c4-fe0f",
+        "url": "./emojis/Objects/file-cabinet_1f5c4-fe0f.webp"
+    },
+    {
+        "id": "emoji_tfyh81kay",
+        "name": "wastebasket_1f5d1-fe0f",
+        "category": "Objects",
+        "unicode": "1f5d1-fe0f",
+        "url": "./emojis/Objects/wastebasket_1f5d1-fe0f.webp"
+    },
+    {
+        "id": "emoji_z3bueu7k7",
+        "name": "locked_1f512",
+        "category": "Objects",
+        "unicode": "1f512",
+        "url": "./emojis/Objects/locked_1f512.webp"
+    },
+    {
+        "id": "emoji_i1nyd6cne",
+        "name": "unlocked_1f513",
+        "category": "Objects",
+        "unicode": "1f513",
+        "url": "./emojis/Objects/unlocked_1f513.webp"
+    },
+    {
+        "id": "emoji_uw1atkxo1",
+        "name": "locked-with-pen_1f50f",
+        "category": "Objects",
+        "unicode": "1f50f",
+        "url": "./emojis/Objects/locked-with-pen_1f50f.webp"
+    },
+    {
+        "id": "emoji_z1q8fjpu8",
+        "name": "locked-with-key_1f510",
+        "category": "Objects",
+        "unicode": "1f510",
+        "url": "./emojis/Objects/locked-with-key_1f510.webp"
+    },
+    {
+        "id": "emoji_5a260sfn3",
+        "name": "key_1f511",
+        "category": "Objects",
+        "unicode": "1f511",
+        "url": "./emojis/Objects/key_1f511.webp"
+    },
+    {
+        "id": "emoji_v2dryzqdr",
+        "name": "old-key_1f5dd-fe0f",
+        "category": "Objects",
+        "unicode": "1f5dd-fe0f",
+        "url": "./emojis/Objects/old-key_1f5dd-fe0f.webp"
+    },
+    {
+        "id": "emoji_yv2qe3cd4",
+        "name": "hammer_1f528",
+        "category": "Objects",
+        "unicode": "1f528",
+        "url": "./emojis/Objects/hammer_1f528.webp"
+    },
+    {
+        "id": "emoji_utrdr84gl",
+        "name": "axe_1fa93",
+        "category": "Objects",
+        "unicode": "1fa93",
+        "url": "./emojis/Objects/axe_1fa93.webp"
+    },
+    {
+        "id": "emoji_2fdbyjyn0",
+        "name": "pick_26cf-fe0f",
+        "category": "Objects",
+        "unicode": "26cf-fe0f",
+        "url": "./emojis/Objects/pick_26cf-fe0f.webp"
+    },
+    {
+        "id": "emoji_tasgmyng2",
+        "name": "hammer-and-pick_2692-fe0f",
+        "category": "Objects",
+        "unicode": "2692-fe0f",
+        "url": "./emojis/Objects/hammer-and-pick_2692-fe0f.webp"
+    },
+    {
+        "id": "emoji_8gooyrt4o",
+        "name": "hammer-and-wrench_1f6e0-fe0f",
+        "category": "Objects",
+        "unicode": "1f6e0-fe0f",
+        "url": "./emojis/Objects/hammer-and-wrench_1f6e0-fe0f.webp"
+    },
+    {
+        "id": "emoji_m5rfstlh8",
+        "name": "dagger_1f5e1-fe0f",
+        "category": "Objects",
+        "unicode": "1f5e1-fe0f",
+        "url": "./emojis/Objects/dagger_1f5e1-fe0f.webp"
+    },
+    {
+        "id": "emoji_om99a17km",
+        "name": "crossed-swords_2694-fe0f",
+        "category": "Objects",
+        "unicode": "2694-fe0f",
+        "url": "./emojis/Objects/crossed-swords_2694-fe0f.webp"
+    },
+    {
+        "id": "emoji_tbbmz1efj",
+        "name": "bomb_1f4a3",
+        "category": "Objects",
+        "unicode": "1f4a3",
+        "url": "./emojis/Objects/bomb_1f4a3.webp"
+    },
+    {
+        "id": "emoji_z483uxkcs",
+        "name": "boomerang_1fa83",
+        "category": "Objects",
+        "unicode": "1fa83",
+        "url": "./emojis/Objects/boomerang_1fa83.webp"
+    },
+    {
+        "id": "emoji_tlzql6cko",
+        "name": "bow-and-arrow_1f3f9",
+        "category": "Objects",
+        "unicode": "1f3f9",
+        "url": "./emojis/Objects/bow-and-arrow_1f3f9.webp"
+    },
+    {
+        "id": "emoji_l28mhmdc0",
+        "name": "shield_1f6e1-fe0f",
+        "category": "Objects",
+        "unicode": "1f6e1-fe0f",
+        "url": "./emojis/Objects/shield_1f6e1-fe0f.webp"
+    },
+    {
+        "id": "emoji_smnx27jvk",
+        "name": "carpentry-saw_1fa9a",
+        "category": "Objects",
+        "unicode": "1fa9a",
+        "url": "./emojis/Objects/carpentry-saw_1fa9a.webp"
+    },
+    {
+        "id": "emoji_q57cd5utc",
+        "name": "wrench_1f527",
+        "category": "Objects",
+        "unicode": "1f527",
+        "url": "./emojis/Objects/wrench_1f527.webp"
+    },
+    {
+        "id": "emoji_aj7jy20zu",
+        "name": "screwdriver_1fa9b",
+        "category": "Objects",
+        "unicode": "1fa9b",
+        "url": "./emojis/Objects/screwdriver_1fa9b.webp"
+    },
+    {
+        "id": "emoji_o7x6dxgyg",
+        "name": "nut-and-bolt_1f529",
+        "category": "Objects",
+        "unicode": "1f529",
+        "url": "./emojis/Objects/nut-and-bolt_1f529.webp"
+    },
+    {
+        "id": "emoji_3o6d7ckmn",
+        "name": "gear_2699-fe0f",
+        "category": "Objects",
+        "unicode": "2699-fe0f",
+        "url": "./emojis/Objects/gear_2699-fe0f.webp"
+    },
+    {
+        "id": "emoji_pmnqh6zub",
+        "name": "clamp_1f5dc-fe0f",
+        "category": "Objects",
+        "unicode": "1f5dc-fe0f",
+        "url": "./emojis/Objects/clamp_1f5dc-fe0f.webp"
+    },
+    {
+        "id": "emoji_azpo79syz",
+        "name": "balance-scale_2696-fe0f",
+        "category": "Objects",
+        "unicode": "2696-fe0f",
+        "url": "./emojis/Objects/balance-scale_2696-fe0f.webp"
+    },
+    {
+        "id": "emoji_gybh0r0zu",
+        "name": "white-cane_1f9af",
+        "category": "Objects",
+        "unicode": "1f9af",
+        "url": "./emojis/Objects/white-cane_1f9af.webp"
+    },
+    {
+        "id": "emoji_4yxrkqawd",
+        "name": "link_1f517",
+        "category": "Objects",
+        "unicode": "1f517",
+        "url": "./emojis/Objects/link_1f517.webp"
+    },
+    {
+        "id": "emoji_w02kcxl6z",
+        "name": "broken-chain_26d3-fe0f-200d-1f4a5",
+        "category": "Objects",
+        "unicode": "26d3-fe0f-200d-1f4a5",
+        "url": "./emojis/Objects/broken-chain_26d3-fe0f-200d-1f4a5.webp"
+    },
+    {
+        "id": "emoji_lgppkf95f",
+        "name": "chains_26d3-fe0f",
+        "category": "Objects",
+        "unicode": "26d3-fe0f",
+        "url": "./emojis/Objects/chains_26d3-fe0f.webp"
+    },
+    {
+        "id": "emoji_6vo432iwy",
+        "name": "hook_1fa9d",
+        "category": "Objects",
+        "unicode": "1fa9d",
+        "url": "./emojis/Objects/hook_1fa9d.webp"
+    },
+    {
+        "id": "emoji_suptsvdfb",
+        "name": "toolbox_1f9f0",
+        "category": "Objects",
+        "unicode": "1f9f0",
+        "url": "./emojis/Objects/toolbox_1f9f0.webp"
+    },
+    {
+        "id": "emoji_db1qysnxf",
+        "name": "magnet_1f9f2",
+        "category": "Objects",
+        "unicode": "1f9f2",
+        "url": "./emojis/Objects/magnet_1f9f2.webp"
+    },
+    {
+        "id": "emoji_554d51hwh",
+        "name": "ladder_1fa9c",
+        "category": "Objects",
+        "unicode": "1fa9c",
+        "url": "./emojis/Objects/ladder_1fa9c.webp"
+    },
+    {
+        "id": "emoji_mphmpw82y",
+        "name": "alembic_2697-fe0f",
+        "category": "Objects",
+        "unicode": "2697-fe0f",
+        "url": "./emojis/Objects/alembic_2697-fe0f.webp"
+    },
+    {
+        "id": "emoji_lhkowj5lt",
+        "name": "test-tube_1f9ea",
+        "category": "Objects",
+        "unicode": "1f9ea",
+        "url": "./emojis/Objects/test-tube_1f9ea.webp"
+    },
+    {
+        "id": "emoji_y14887vlc",
+        "name": "petri-dish_1f9eb",
+        "category": "Objects",
+        "unicode": "1f9eb",
+        "url": "./emojis/Objects/petri-dish_1f9eb.webp"
+    },
+    {
+        "id": "emoji_r94394qwn",
+        "name": "microscope_1f52c",
+        "category": "Objects",
+        "unicode": "1f52c",
+        "url": "./emojis/Objects/microscope_1f52c.webp"
+    },
+    {
+        "id": "emoji_vybvfn9tl",
+        "name": "telescope_1f52d",
+        "category": "Objects",
+        "unicode": "1f52d",
+        "url": "./emojis/Objects/telescope_1f52d.webp"
+    },
+    {
+        "id": "emoji_dhi0rmynm",
+        "name": "satellite-antenna_1f4e1",
+        "category": "Objects",
+        "unicode": "1f4e1",
+        "url": "./emojis/Objects/satellite-antenna_1f4e1.webp"
+    },
+    {
+        "id": "emoji_otvglz895",
+        "name": "syringe_1f489",
+        "category": "Objects",
+        "unicode": "1f489",
+        "url": "./emojis/Objects/syringe_1f489.webp"
+    },
+    {
+        "id": "emoji_j3qj5zsan",
+        "name": "pill_1f48a",
+        "category": "Objects",
+        "unicode": "1f48a",
+        "url": "./emojis/Objects/pill_1f48a.webp"
+    },
+    {
+        "id": "emoji_ye7i9zsbx",
+        "name": "adhesive-bandage_1fa79",
+        "category": "Objects",
+        "unicode": "1fa79",
+        "url": "./emojis/Objects/adhesive-bandage_1fa79.webp"
+    },
+    {
+        "id": "emoji_olasn2txx",
+        "name": "crutch_1fa7c",
+        "category": "Objects",
+        "unicode": "1fa7c",
+        "url": "./emojis/Objects/crutch_1fa7c.webp"
+    },
+    {
+        "id": "emoji_9m5b73jds",
+        "name": "stethoscope_1fa7a",
+        "category": "Objects",
+        "unicode": "1fa7a",
+        "url": "./emojis/Objects/stethoscope_1fa7a.webp"
+    },
+    {
+        "id": "emoji_826mqhu3r",
+        "name": "x-ray_1fa7b",
+        "category": "Objects",
+        "unicode": "1fa7b",
+        "url": "./emojis/Objects/x-ray_1fa7b.webp"
+    },
+    {
+        "id": "emoji_pq10k73am",
+        "name": "door_1f6aa",
+        "category": "Objects",
+        "unicode": "1f6aa",
+        "url": "./emojis/Objects/door_1f6aa.webp"
+    },
+    {
+        "id": "emoji_ecoru92b1",
+        "name": "mirror_1fa9e",
+        "category": "Objects",
+        "unicode": "1fa9e",
+        "url": "./emojis/Objects/mirror_1fa9e.webp"
+    },
+    {
+        "id": "emoji_87vdgtaft",
+        "name": "window_1fa9f",
+        "category": "Objects",
+        "unicode": "1fa9f",
+        "url": "./emojis/Objects/window_1fa9f.webp"
+    },
+    {
+        "id": "emoji_tryo148bw",
+        "name": "bed_1f6cf-fe0f",
+        "category": "Objects",
+        "unicode": "1f6cf-fe0f",
+        "url": "./emojis/Objects/bed_1f6cf-fe0f.webp"
+    },
+    {
+        "id": "emoji_0qeks5f4x",
+        "name": "couch-and-lamp_1f6cb-fe0f",
+        "category": "Objects",
+        "unicode": "1f6cb-fe0f",
+        "url": "./emojis/Objects/couch-and-lamp_1f6cb-fe0f.webp"
+    },
+    {
+        "id": "emoji_rcr11xudh",
+        "name": "chair_1fa91",
+        "category": "Objects",
+        "unicode": "1fa91",
+        "url": "./emojis/Objects/chair_1fa91.webp"
+    },
+    {
+        "id": "emoji_f9be32db1",
+        "name": "toilet_1f6bd",
+        "category": "Objects",
+        "unicode": "1f6bd",
+        "url": "./emojis/Objects/toilet_1f6bd.webp"
+    },
+    {
+        "id": "emoji_e3xlf2a7q",
+        "name": "plunger_1faa0",
+        "category": "Objects",
+        "unicode": "1faa0",
+        "url": "./emojis/Objects/plunger_1faa0.webp"
+    },
+    {
+        "id": "emoji_vjtouk7gf",
+        "name": "shower_1f6bf",
+        "category": "Objects",
+        "unicode": "1f6bf",
+        "url": "./emojis/Objects/shower_1f6bf.webp"
+    },
+    {
+        "id": "emoji_j9l0fvpen",
+        "name": "bathtub_1f6c1",
+        "category": "Objects",
+        "unicode": "1f6c1",
+        "url": "./emojis/Objects/bathtub_1f6c1.webp"
+    },
+    {
+        "id": "emoji_kxhje3mw5",
+        "name": "mouse-trap_1faa4",
+        "category": "Objects",
+        "unicode": "1faa4",
+        "url": "./emojis/Objects/mouse-trap_1faa4.webp"
+    },
+    {
+        "id": "emoji_5vlsy854b",
+        "name": "razor_1fa92",
+        "category": "Objects",
+        "unicode": "1fa92",
+        "url": "./emojis/Objects/razor_1fa92.webp"
+    },
+    {
+        "id": "emoji_04zvg9mkl",
+        "name": "lotion-bottle_1f9f4",
+        "category": "Objects",
+        "unicode": "1f9f4",
+        "url": "./emojis/Objects/lotion-bottle_1f9f4.webp"
+    },
+    {
+        "id": "emoji_luhldegwx",
+        "name": "safety-pin_1f9f7",
+        "category": "Objects",
+        "unicode": "1f9f7",
+        "url": "./emojis/Objects/safety-pin_1f9f7.webp"
+    },
+    {
+        "id": "emoji_8qhw8lhss",
+        "name": "broom_1f9f9",
+        "category": "Objects",
+        "unicode": "1f9f9",
+        "url": "./emojis/Objects/broom_1f9f9.webp"
+    },
+    {
+        "id": "emoji_tdtmqpod0",
+        "name": "basket_1f9fa",
+        "category": "Objects",
+        "unicode": "1f9fa",
+        "url": "./emojis/Objects/basket_1f9fa.webp"
+    },
+    {
+        "id": "emoji_zwszcdejg",
+        "name": "roll-of-paper_1f9fb",
+        "category": "Objects",
+        "unicode": "1f9fb",
+        "url": "./emojis/Objects/roll-of-paper_1f9fb.webp"
+    },
+    {
+        "id": "emoji_si7wmstcg",
+        "name": "bucket_1faa3",
+        "category": "Objects",
+        "unicode": "1faa3",
+        "url": "./emojis/Objects/bucket_1faa3.webp"
+    },
+    {
+        "id": "emoji_6kl71smkp",
+        "name": "soap_1f9fc",
+        "category": "Objects",
+        "unicode": "1f9fc",
+        "url": "./emojis/Objects/soap_1f9fc.webp"
+    },
+    {
+        "id": "emoji_5gq744mue",
+        "name": "bubbles_1fae7",
+        "category": "Objects",
+        "unicode": "1fae7",
+        "url": "./emojis/Objects/bubbles_1fae7.webp"
+    },
+    {
+        "id": "emoji_wte28xn8t",
+        "name": "toothbrush_1faa5",
+        "category": "Objects",
+        "unicode": "1faa5",
+        "url": "./emojis/Objects/toothbrush_1faa5.webp"
+    },
+    {
+        "id": "emoji_mu95sqyxo",
+        "name": "sponge_1f9fd",
+        "category": "Objects",
+        "unicode": "1f9fd",
+        "url": "./emojis/Objects/sponge_1f9fd.webp"
+    },
+    {
+        "id": "emoji_8o11e6q4k",
+        "name": "fire-extinguisher_1f9ef",
+        "category": "Objects",
+        "unicode": "1f9ef",
+        "url": "./emojis/Objects/fire-extinguisher_1f9ef.webp"
+    },
+    {
+        "id": "emoji_1cyf2t27p",
+        "name": "shopping-cart_1f6d2",
+        "category": "Objects",
+        "unicode": "1f6d2",
+        "url": "./emojis/Objects/shopping-cart_1f6d2.webp"
+    },
+    {
+        "id": "emoji_v0y9gmjxj",
+        "name": "cigarette_1f6ac",
+        "category": "Objects",
+        "unicode": "1f6ac",
+        "url": "./emojis/Objects/cigarette_1f6ac.webp"
+    },
+    {
+        "id": "emoji_1jevz30nt",
+        "name": "coffin_26b0-fe0f",
+        "category": "Objects",
+        "unicode": "26b0-fe0f",
+        "url": "./emojis/Objects/coffin_26b0-fe0f.webp"
+    },
+    {
+        "id": "emoji_e9k3804kr",
+        "name": "headstone_1faa6",
+        "category": "Objects",
+        "unicode": "1faa6",
+        "url": "./emojis/Objects/headstone_1faa6.webp"
+    },
+    {
+        "id": "emoji_ydbqctmzl",
+        "name": "funeral-urn_26b1-fe0f",
+        "category": "Objects",
+        "unicode": "26b1-fe0f",
+        "url": "./emojis/Objects/funeral-urn_26b1-fe0f.webp"
+    },
+    {
+        "id": "emoji_h5s9m8op9",
+        "name": "nazar-amulet_1f9ff",
+        "category": "Objects",
+        "unicode": "1f9ff",
+        "url": "./emojis/Objects/nazar-amulet_1f9ff.webp"
+    },
+    {
+        "id": "emoji_kauz55gja",
+        "name": "hamsa_1faac",
+        "category": "Objects",
+        "unicode": "1faac",
+        "url": "./emojis/Objects/hamsa_1faac.webp"
+    },
+    {
+        "id": "emoji_38km71dba",
+        "name": "placard_1faa7",
+        "category": "Objects",
+        "unicode": "1faa7",
+        "url": "./emojis/Objects/placard_1faa7.webp"
+    },
+    {
+        "id": "emoji_g3xhw56zt",
+        "name": "identification-card_1faaa",
+        "category": "Objects",
+        "unicode": "1faaa",
+        "url": "./emojis/Objects/identification-card_1faaa.webp"
+    }
+]
